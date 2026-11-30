@@ -454,7 +454,7 @@
   function targetT(now){
     const intro = reduce ? 1 : smooth(0, 1, (now-start)/5000);
     const base = 0.22 * intro;
-    const span = hero.offsetHeight - innerHeight;
+    const span = Math.max(1, hero.offsetHeight - innerHeight);
     return base + (1-base) * clamp(-hero.getBoundingClientRect().top / span);
   }
 
@@ -468,7 +468,9 @@
   }
 
   function draw(now){
-    t += (targetT(now) - t) * (reduce ? 1 : 0.06); window.__t = t;
+    if (!W || !H) return;  // onglet caché ou pas encore mis en page
+    const tt = targetT(now);
+    t = Number.isFinite(t) ? t + (tt - t) * (reduce ? 1 : 0.06) : tt; window.__t = t;
     const time = now/1000;
     if (!ready){ ctx.fillStyle = '#1a1410'; ctx.fillRect(0,0,W,H); return; }
     const sx = L.px(SUN[0]), sy = L.py(SUN[1]), hy = L.py(HZ), se = L.py(SEA_END);
@@ -585,6 +587,7 @@
   const start_ = () => { if (!running){ running = true; requestAnimationFrame(loop); } };
   new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) start_(); }).observe(hero);
   addEventListener('resize', resize);
+  if (window.ResizeObserver) new ResizeObserver(() => { if (cv.clientWidth !== W || cv.clientHeight !== H) resize(); }).observe(cv);
   resize(); start_();
 })();
 
