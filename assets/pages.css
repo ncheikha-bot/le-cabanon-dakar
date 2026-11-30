@@ -301,3 +301,7 @@ footer{border-top:1px solid rgba(201,164,108,.18)}
 .paper .btn-dark:hover{background:rgba(27,42,49,.06)}
 .paper .sun-note{background:var(--encre);color:#fff}
 .paper+.paper{border-top:1px solid rgba(27,42,49,.08)}
+
+/* Bandeau coucher du soleil, sous les boutons de l'accroche */
+.hero-intro .sunset-chip{position:static;display:inline-flex;margin-top:34px;opacity:1;animation:none;background:rgba(255,255,255,.04);text-align:left}
+@media (max-width:860px){.hero-intro .sunset-chip{margin-top:28px;font-size:12.5px}}

@@ -127,7 +127,6 @@
       <span class="eyebrow">Night falls · the table is set</span>
     </div>
     <div class="scroll-cue"><i></i>Bring the sun down</div>
-    <div class="sunset-chip" id="sunsetChip"><span class="dot"></span><span id="sunsetText" data-sunset>Tonight in Dakar, sunset at <strong>—</strong></span></div>
   </div>
 </section>
 
@@ -146,6 +145,7 @@
       <a class="btn btn-primary" href="https://wa.me/221000000000?text=Hello%20Le%20Cabanon%2C%20I%20would%20like%20to%20book%20a%20table."><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Book on WhatsApp</a>
       <a class="btn btn-ghost" href="menu.html">See the menu</a>
     </div>
+    <div class="sunset-chip" id="sunsetChip"><span class="dot"></span><span id="sunsetText" data-sunset>Tonight in Dakar, sunset at <strong>—</strong></span></div>
   </div>
 </section>
 
@@ -383,7 +383,6 @@
 (() => {
   const cv = document.getElementById('sky'), ctx = cv.getContext('2d');
   const hero = document.querySelector('.hero');
-  const chip = document.getElementById('sunsetChip');
   const logo = document.getElementById('nightLogo'), quote = document.getElementById('nightQuote');
   const night = document.getElementById('heroNight');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -574,7 +573,6 @@
     // Nuit tombée : le logo apparaît quand le soleil a disparu, puis la citation
     const lo = smooth(.86,.94,t), qo = smooth(.91,.99,t);
     logo.style.opacity = lo; logo.style.transform = `translateY(${(1-lo)*18}px) scale(${.94+.06*lo})`;
-    chip.style.filter = `opacity(${1 - smooth(.8,.88,t)})`;
     quote.style.opacity = qo; quote.style.transform = `translateY(${(1-qo)*14}px)`;
   }
   // L'animation ne tourne que lorsque le hero est visible (batterie, mobile)
