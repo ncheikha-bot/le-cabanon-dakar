@@ -361,15 +361,11 @@ def page_index():
     <div class="reveal">
       <span class="eyebrow">La carte</span>
       <h2>Ce que l'on sert <em>ce soir</em></h2>
-      <p>Une cuisine qui suit la pêche du jour et le marché : poissons grillés au feu de bois, fruits de mer, grands classiques du Sénégal revisités et desserts faits maison.</p>
+      <p>Une cuisine qui suit la pêche du jour et le marché : poissons et fruits de mer, grands classiques du Sénégal revisités et desserts faits maison.</p>
       <div class="mini">
-        <div>Le poisson du jour, grillé au feu de bois<span>16 500 FCFA</span></div>
-        <div>Langouste grillée, beurre citronné<span>32 000 FCFA</span></div>
-        <div>Thiéboudienne du Cabanon<span>12 500 FCFA</span></div>
-        <div>Le pain perdu du Cabanon<span>6 500 FCFA</span></div>
+        {ork_mini(HOME_DISHES)}
       </div>
       <a class="btn btn-dark" href="carte.html">Voir toute la carte</a>
-      <p class="tbc" style="margin-top:14px">Plats et prix d'exemple, à confirmer par le restaurant.</p>
     </div>
   </div>
 </section>
@@ -590,6 +586,19 @@ def ork_nav(nav_items, label, first_part=None):
     return f'<nav class="menu-nav" aria-label="{label}">' + head + ''.join(
         '<span class="nav-part">À boire</span>' if n is None else f'<a href="#{i}">{n}</a>' for i, n in nav_items) + '</nav>'
 
+HOME_DISHES = [r'^gambas grill.*plat', r'^pa[eë]lla.*2', r'thi[eé]bou', r'pain\s+perdu']   # aperçu de la carte sur l'accueil
+
+def ork_mini(patterns):
+    """Quelques plats de la carte Orkestro (nom + prix) pour l'aperçu de l'accueil."""
+    items = [i for c in ork_data().get('categories', []) for i in c['items'] if i.get('isAvailable') and i.get('price')]
+    out = []
+    for rx in patterns:
+        i = next((i for i in items if re.search(rx, ' '.join(i['name'].split()), re.I)), None)
+        if i:
+            name = ' '.join(i['name'].split()); ORK_STRINGS.add(name)
+            out.append(f'<div>{esc(name)}<span>{fcfa(i["price"])}</span></div>')
+    return ''.join(out)
+
 def page_carte():
     cats, nav_items, schema_secs, prev = ork_sections(lambda n: True, PHOTOS, ('le-cabanon-dakar-pain-de-campagne.jpg', 'Pain cuit chaque matin'), drinks_divider=True)
     p = dict(slug='carte', crumb='La carte', title="La carte du Cabanon · Restaurant bord de mer, Dakar",
@@ -604,7 +613,7 @@ def page_carte():
   <div class="wrap intro-cols">
     <div class="reveal"><span class="eyebrow">Notre cuisine</span><h2>La pêche du jour, <em>le marché du matin</em></h2></div>
     <div class="reveal">
-      <p>Chaque matin, la cuisine choisit ce qui arrive des pirogues de Ngor et de Soumbédioune : <strong>thiof, capitaine, dorade, langouste, gambas</strong>. Les légumes viennent des maraîchers des Niayes, les fruits de Casamance, le pain sort de notre four.</p>
+      <p>Chaque matin, la cuisine choisit ce qui arrive des pirogues de Ngor et de Soumbédioune : <strong>thiof, capitaine, dorade, badèche, gambas</strong>. Les légumes viennent des maraîchers des Niayes, les fruits de Casamance, le pain sort de notre four.</p>
       <p>La carte suit donc la mer et les saisons. Ce que vous lisez ici est la base de la maison ; demandez l'ardoise du jour à votre serveur.</p>
       <p class="sync-note"><span class="dot"></span>Carte et prix mis à jour automatiquement depuis la caisse du restaurant.</p>
     </div>
@@ -675,7 +684,7 @@ def page_vins():
       ], ('le-cabanon-dakar-trinquer-vin-blanc.jpg', 'Trinquer face à la mer'))
     nav = ork_nav(nav_items, 'Rubriques des vins')
     accords = [('Ceviché & tartare', 'Riesling, Chablis', "Un blanc sec et minéral qui prolonge l'iode."),
-               ('Poisson grillé', 'Sancerre blanc, Pinot noir léger', 'Le feu de bois appelle de la fraîcheur.'),
+               ('Poisson grillé', 'Sancerre blanc, Pinot noir léger', 'Le grill appelle de la fraîcheur.'),
                ('Gambas & paëlla', 'Chenin blanc, un rosé de Provence', 'Un blanc rond ou un rosé sec, selon la sauce.'),
                ('Thiébou dieune & mafé', 'Côtes du Rhône', 'Un rouge fruité qui tient tête aux épices.')]
     acc = ''.join(f'<div class="reveal"><span class="num">{i+1:02d}</span><h3>{a}</h3><p><strong>{b}</strong><br>{c}</p></div>' for i, (a, b, c) in enumerate(accords))
@@ -827,7 +836,7 @@ def page_fetes():
       <h2>Six temps <em>pour finir l'année</em></h2>
       <div class="course"><small>Mise en bouche</small><h3>Huître de la Somone, granité au bissap</h3><p>Et le pain de campagne sorti du four.</p></div>
       <div class="course"><small>Entrée</small><h3>Tartare de thiof, caviar de citron vert</h3><p>Mangue de Casamance, huile de baobab.</p></div>
-      <div class="course"><small>La mer</small><h3>Demi-langouste rôtie, beurre aux agrumes</h3><p>Risotto crémeux au gombo.</p></div>
+      <div class="course"><small>La mer</small><h3>Gambas rôties, beurre aux agrumes</h3><p>Risotto crémeux au gombo.</p></div>
       <div class="course"><small>La terre</small><h3>Filet de bœuf, jus au poivre de Selim</h3><p>Purée de patate douce, légumes glacés.</p></div>
       <div class="course"><small>Dessert</small><h3>Le pain perdu du Réveillon</h3><p>Brioche caramélisée, glace vanille Bourbon, éclats d'or.</p></div>
       <div class="course"><small>À minuit</small><h3>Mignardises et coupe de champagne</h3><p>Ou cocktail sans alcool, pour trinquer face à la mer.</p></div>
@@ -886,7 +895,7 @@ def page_cabanon():
           <dt>Type</dt><dd>Restaurant gastronomique en bord de mer, bar et terrasse</dd>
           <dt>Cuisine</dt><dd>Créative, produits de la mer et du marché, grands plats du Sénégal</dd>
           <dt>Chef</dt><dd>Daniel Garibaldi {TBC}</dd>
-          <dt>Spécialités</dt><dd>Poisson grillé au feu de bois, langouste, thiéboudienne, pain perdu, cocktails maison</dd>
+          <dt>Spécialités</dt><dd>Pêche du jour, gambas, thiébou dieune, pain perdu, cocktails maison</dd>
           <dt>Prix moyen</dt><dd>30 000 à 45 000 FCFA par personne, boissons comprises · formule du midi 15 000 FCFA {TBC}</dd>
           <dt>Horaires</dt><dd>Mardi au samedi, 12h – minuit · Dimanche, 12h – 20h · Fermé le lundi</dd>
           <dt>Adresse</dt><dd>Corniche des Almadies, Dakar, Sénégal · repère : pointe des Almadies {TBC} · <a href="{MAPS}">Itinéraire</a></dd>
