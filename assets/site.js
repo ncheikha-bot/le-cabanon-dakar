@@ -100,8 +100,7 @@
   }
 
   /* Heure du coucher du soleil à Dakar (NOAA simplifié) */
-  const sunEls = document.querySelectorAll('[data-sunset]');
-  if (sunEls.length){
+  if (document.querySelector('[data-sun]')){
     const LAT = 14.7456, LON = -17.5250, rad = Math.PI / 180;
     const sunset = date => {
       const y = date.getUTCFullYear(), N = Math.floor((Date.UTC(y, date.getUTCMonth(), date.getUTCDate()) - Date.UTC(y, 0, 0)) / 864e5);
@@ -113,12 +112,11 @@
     };
     const mm = d => String(d.getUTCMinutes()).padStart(2, '0');
     const fmt = EN ? d => `${(d.getUTCHours() + 11) % 12 + 1}:${mm(d)}${d.getUTCHours() < 12 ? 'am' : 'pm'}` : d => `${d.getUTCHours()}h${mm(d)}`;
-    const now = new Date(); let s = sunset(now), when = EN ? 'Tonight' : 'Ce soir';
-    if (now > s){ s = sunset(new Date(now.getTime() + 864e5)); when = EN ? 'Tomorrow' : 'Demain'; }
+    const now = new Date(); let s = sunset(now), when = EN ? 'Tonight in Dakar' : 'Ce soir à Dakar';
+    if (now > s){ s = sunset(new Date(now.getTime() + 864e5)); when = EN ? 'Tomorrow in Dakar' : 'Demain à Dakar'; }
     const table = new Date(s.getTime() - 45 * 60000);
-    sunEls.forEach(el => el.innerHTML = EN
-      ? `${when} in Dakar, sunset at <strong>${fmt(s)}</strong> · book your table for ${fmt(table)}`
-      : `${when} à Dakar, coucher du soleil à <strong>${fmt(s)}</strong> · réservez la table de ${fmt(table)}`);
+    const put = (sel, v) => document.querySelectorAll(sel).forEach(el => { el.textContent = v; });
+    put('[data-sun-when]', when); put('[data-sun-time]', fmt(s)); put('[data-sun-table]', fmt(table));
   }
 
   /* Réservation en ligne : créneaux, code WhatsApp et enregistrement chez Orkestro */

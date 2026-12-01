@@ -647,3 +647,29 @@ footer{border-top:1px solid rgba(201,164,108,.18)}
 .menu-part .eyebrow{color:var(--bougainvillier);display:block;margin-bottom:14px}
 @media (min-width:861px){.menu-nav{max-height:calc(100vh - 140px);overflow-y:auto;scrollbar-width:thin}}
 @media (max-width:860px){.menu-nav .nav-part{display:none}}
+
+/* ── Carte « coucher du soleil » ── */
+.sun-card{position:relative;display:grid;grid-template-columns:128px 1fr;align-items:center;gap:28px;max-width:640px;margin:44px auto 0;padding:20px 32px 20px 20px;border-radius:28px;text-align:left;color:#fff;overflow:hidden;
+  background:radial-gradient(120% 140% at 0% 100%,rgba(229,119,75,.28),transparent 55%),linear-gradient(160deg,rgba(255,255,255,.07),rgba(255,255,255,.02)),var(--encre);
+  border:1px solid rgba(226,199,150,.24);box-shadow:0 34px 70px -34px rgba(229,119,75,.55),inset 0 1px 0 rgba(255,255,255,.1)}
+.sun-art{position:relative;width:128px;height:128px;border-radius:20px;overflow:hidden;background:linear-gradient(180deg,#1A2B46 0%,#5B2F4F 48%,#C45A4A 78%,#F2A35E 100%)}
+.sun-art .sun{position:absolute;left:50%;top:38%;width:50px;height:50px;margin-left:-25px;border-radius:50%;background:radial-gradient(circle at 50% 42%,#FFF0C2,#FFC778 45%,#F08A4B 78%);box-shadow:0 0 34px 10px rgba(255,170,90,.55);animation:sundown 7s ease-in-out infinite alternate}
+.sun-art .sea{position:absolute;left:0;right:0;bottom:0;height:40%;background:repeating-linear-gradient(180deg,rgba(255,200,130,.32) 0 1px,transparent 1px 7px),linear-gradient(180deg,#123041,#081119);box-shadow:0 -1px 0 rgba(255,211,138,.75)}
+.sun-art .sea::before{content:"";position:absolute;left:50%;top:0;width:44px;height:100%;margin-left:-22px;background:linear-gradient(180deg,rgba(255,190,110,.55),transparent);filter:blur(4px)}
+@keyframes sundown{from{transform:translateY(-8px)}to{transform:translateY(14px)}}
+.sun-when{display:block;font:500 11px/1 var(--sans);letter-spacing:.26em;text-transform:uppercase;color:var(--laiton-clair)}
+.sun-time{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin:10px 0 0;font:300 clamp(44px,5.2vw,60px)/1 var(--serif)}
+.sun-time small{font:500 11px/1 var(--sans);letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.sun-msg{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.12);font-size:15px;line-height:1.55;color:rgba(255,255,255,.84)}
+.sun-msg strong{color:var(--laiton-clair);font-weight:600;white-space:nowrap}
+.sun-card.compact{margin:14px 0 0;max-width:none;grid-template-columns:96px 1fr;gap:20px;padding:16px 22px 16px 16px;border-radius:22px}
+.sun-card.compact .sun-art{width:96px;height:96px;border-radius:16px}
+.sun-card.compact .sun-art .sun{width:38px;height:38px;margin-left:-19px}
+.sun-card.compact .sun-time{font-size:44px}
+@media (max-width:560px){
+  .sun-card{grid-template-columns:84px 1fr;gap:18px;padding:16px 18px 16px 16px;border-radius:22px;margin-top:32px}
+  .sun-art,.sun-card.compact .sun-art{width:84px;height:84px;border-radius:15px}
+  .sun-art .sun,.sun-card.compact .sun-art .sun{width:34px;height:34px;margin-left:-17px}
+  .sun-time,.sun-card.compact .sun-time{font-size:40px;margin-top:8px}
+  .sun-msg{font-size:13.5px;margin-top:10px;padding-top:10px}
+}

@@ -1002,7 +1002,14 @@ def page_reserver():
         <a class="contact" href="{MAPS}">{I_PIN}<div><b>Itinéraire</b><span>Corniche des Almadies, Dakar</span></div></a>
         <a class="contact" href="mailto:contact@lecabanondakar.org">{I_MAIL}<div><b>E-mail</b><span>Pour les groupes et les devis {TBC}</span></div></a>
       </div>
-      <div class="sun-note"><span class="dot"></span><span data-sunset>Coucher du soleil à Dakar : —</span></div>
+      <div class="sun-card compact" data-sun>
+        <div class="sun-art" aria-hidden="true"><span class="sun"></span><span class="sea"></span></div>
+        <div class="sun-txt">
+          <span class="sun-when" data-sun-when>Ce soir à Dakar</span>
+          <p class="sun-time"><span data-sun-time>—</span><small>coucher du soleil</small></p>
+          <p class="sun-msg">Pour admirer ce magnifique coucher de soleil depuis notre terrasse, soyez au Cabanon avant <strong data-sun-table>—</strong>.</p>
+        </div>
+      </div>
       <div class="fiche" style="margin-top:14px">
         <dl>
           <dt>Mar – sam</dt><dd>12h – minuit</dd>
