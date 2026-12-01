@@ -5,13 +5,13 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Réserver une table · Le Cabanon Dakar, Almadies</title>
-<meta name="description" content="Réservez votre table au Cabanon Dakar par WhatsApp ou par téléphone. Horaires, accès sur la Corniche des Almadies et heure du coucher de soleil du jour.">
+<meta name="description" content="Réservez votre table au Cabanon Dakar en ligne, par WhatsApp ou par téléphone. Horaires, accès sur la Corniche des Almadies et heure du coucher de soleil du jour.">
 <link rel="canonical" href="https://www.lecabanondakar.org/reserver">
 <link rel="alternate" hreflang="fr" href="https://www.lecabanondakar.org/reserver">
 <link rel="alternate" hreflang="en" href="https://www.lecabanondakar.org/en/book">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Réserver une table · Le Cabanon Dakar, Almadies">
-<meta property="og:description" content="Réservez votre table au Cabanon Dakar par WhatsApp ou par téléphone. Horaires, accès sur la Corniche des Almadies et heure du coucher de soleil du jour.">
+<meta property="og:description" content="Réservez votre table au Cabanon Dakar en ligne, par WhatsApp ou par téléphone. Horaires, accès sur la Corniche des Almadies et heure du coucher de soleil du jour.">
 <meta property="og:image" content="images/coucher-soleil-1-palmiers-terrasse.jpg">
 <meta name="theme-color" content="#081119">
 <link rel="preload" as="image" href="images/coucher-soleil-1-palmiers-terrasse.jpg">
@@ -131,24 +131,41 @@
     <p class="crumbs"><a href="index.html">Accueil</a><span>/</span><span>Réserver</span></p>
     <span class="eyebrow">Déjeuner, heure dorée, dîner</span>
     <h1>Réserver <em>une table</em></h1>
-    <p class="lead">Un message WhatsApp suffit. Dites-nous quand vous venez, combien vous êtes et si vous voulez voir le coucher du soleil : on s'occupe du reste.</p>
+    <p class="lead">Choisissez votre jour et votre créneau en ligne, confirmé en quelques secondes. Vous préférez écrire ? WhatsApp reste à votre disposition.</p>
     
   </div>
 </section>
 
 <section class="light paper">
   <div class="wrap resa">
-    <form class="form reveal" id="resaForm">
+    <form class="form reveal" id="resaForm" data-api="https://le-cabanon.orkestro.sn" novalidate>
       <h2>Votre <em style="color:var(--bougainvillier)">réservation</em></h2>
-      <label>Nom<input name="nom" required autocomplete="name" placeholder="Votre nom"></label>
-      <label>Personnes<select name="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option>11</option><option>12</option><option>Plus de 12</option></select></label>
       <label>Date<input type="date" name="date" required></label>
-      <label>Heure<select name="heure"><option>12h00</option><option>12h30</option><option>13h00</option><option>13h30</option><option>14h00</option><option>17h00</option><option>17h30</option><option>18h00</option><option>18h30</option><option>19h00</option><option>19h30</option><option>20h00</option><option>20h30</option><option>21h00</option><option>21h30</option><option>22h00</option></select></label>
-      <label>Où ?<select name="zone"><option value="">Peu importe</option><option>En terrasse face à la mer</option><option>En salle</option><option>Au bar</option></select></label>
-      <label>Occasion<select name="occasion"><option value="">Aucune en particulier</option><option>Dîner en amoureux</option><option>Anniversaire</option><option>Demande en mariage</option><option>Repas d'affaires</option></select></label>
-      <label class="full">Message<textarea name="message" rows="3" placeholder="Allergies, chaise haute, surprise…"></textarea></label>
-      <div class="full"><button class="btn btn-primary" type="submit"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.9 2.1c.1.2.1.4 0 .5l-.4.6-.4.4c-.1.2-.3.3-.1.6.2.3.8 1.300 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.7-.1l2 1c.3.1.5.2.5.3.1.2.1.7-.1 1.3z"/></svg>Envoyer sur WhatsApp</button></div>
-      <p class="hint">Le formulaire prépare votre message ; il s'ouvre dans WhatsApp et vous l'envoyez. Nous confirmons pendant les heures de service. Au-delà de 12 personnes, voyez la page <a href="evenements.html">Événements</a>.</p>
+      <label>Personnes<select name="pers"><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option>9</option><option>10</option><option value="group">Plus de 10</option></select></label>
+      <div class="full slots" id="slots" aria-live="polite"><p class="slots-msg">Chargement des créneaux…</p></div>
+      <div class="full step-details" hidden>
+        <p class="pick" id="pickSummary"></p>
+        <div class="grid2">
+          <label>Nom<input name="nom" autocomplete="name" placeholder="Votre nom" minlength="2"></label>
+          <label>Numéro WhatsApp<input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="77 123 45 67"></label>
+          <label>Où ?<select name="zone"><option value="">Peu importe</option><option>En terrasse face à la mer</option><option>En salle</option><option>Au bar</option></select></label>
+          <label>Occasion<select name="occasion"><option value="">Aucune en particulier</option><option>Dîner en amoureux</option><option>Anniversaire</option><option>Demande en mariage</option><option>Repas d'affaires</option></select></label>
+          <label class="full">Message<textarea name="message" rows="3" placeholder="Allergies, chaise haute, surprise…"></textarea></label>
+        </div>
+        <button class="btn btn-primary" type="submit" data-act="details">Réserver ma table</button>
+      </div>
+      <div class="full step-code" hidden>
+        <p class="pick">Nous venons de vous envoyer un code sur WhatsApp. Saisissez-le pour confirmer.</p>
+        <label>Code reçu<input name="code" inputmode="numeric" autocomplete="one-time-code" maxlength="6" placeholder="1234"></label>
+        <div class="code-btns"><button class="btn btn-primary" type="submit" data-act="code">Confirmer</button><button class="linklike" type="button" data-resend>Renvoyer le code</button></div>
+      </div>
+      <div class="full step-done" hidden>
+        <p class="done-title">C'est noté, à bientôt au Cabanon.</p>
+        <p class="pick" id="doneSummary"></p>
+        <a class="btn btn-dark" id="doneLink" href="#" target="_blank" rel="noopener">Voir ma réservation</a>
+      </div>
+      <p class="full form-err" role="alert" hidden></p>
+      <p class="hint">Les créneaux affichés sont ceux encore libres. Un code WhatsApp confirme votre numéro. Au-delà de 10 personnes, voyez la page <a href="evenements.html">Événements</a>.</p>
     </form>
     <div class="reveal">
       <div class="contact-list">
@@ -175,7 +192,7 @@
     <div class="features">
       <div class="reveal"><span class="num">45′</span><h3>Pour le couchant</h3><p>Réservez 45 minutes avant le coucher du soleil pour en profiter de l'apéritif au dessert.</p></div>
       <div class="reveal"><span class="num">15′</span><h3>De tolérance</h3><p>Au-delà de 15 minutes de retard, prévenez-nous : la table peut être redonnée. <span class="tbc">[à confirmer]</span></p></div>
-      <div class="reveal"><span class="num">12+</span><h3>Groupes</h3><p>Au-delà de 12 personnes, nous préparons un menu de groupe. <a href="evenements.html">Événements →</a></p></div>
+      <div class="reveal"><span class="num">10+</span><h3>Groupes</h3><p>Au-delà de 10 personnes, nous préparons un menu de groupe. <a href="evenements.html">Événements →</a></p></div>
       <div class="reveal"><span class="num">31.12</span><h3>Réveillon</h3><p>Réservation avec acompte de 50 %. <a href="fetes.html">Le menu →</a></p></div>
     </div>
   </div>

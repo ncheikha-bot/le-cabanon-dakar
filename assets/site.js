@@ -121,23 +121,106 @@
       : `${when} à Dakar, coucher du soleil à <strong>${fmt(s)}</strong> · réservez la table de ${fmt(table)}`);
   }
 
-  /* Formulaire de réservation → message WhatsApp pré-rempli */
+  /* Réservation en ligne : créneaux, code WhatsApp et enregistrement chez Orkestro */
   const form = document.getElementById('resaForm');
   if (form){
-    const date = form.querySelector('[name=date]');
-    if (date) date.min = new Date().toISOString().slice(0, 10);
-    form.addEventListener('submit', e => {
-      e.preventDefault();
-      const f = Object.fromEntries(new FormData(form));
-      const d = f.date ? new Date(f.date + 'T12:00:00Z').toLocaleDateString(EN ? 'en-GB' : 'fr-FR', {weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC'}) : '';
-      const msg = EN
-        ? `Hello Le Cabanon, I would like to book a table for ${f.pers} on ${d} at ${f.heure}` +
-          (f.zone ? `, ${f.zone.toLowerCase()}` : '') + (f.occasion ? ` (${f.occasion.toLowerCase()})` : '') +
-          `. Name: ${f.nom}.` + (f.message ? ` ${f.message}` : '')
-        : `Bonjour Le Cabanon, je souhaite réserver une table pour ${f.pers} personne(s) le ${d} à ${f.heure}` +
-        (f.zone ? `, ${f.zone.toLowerCase()}` : '') + (f.occasion ? ` (${f.occasion.toLowerCase()})` : '') +
-        `. Nom : ${f.nom}.` + (f.message ? ` ${f.message}` : '');
-      window.open('https://wa.me/221000000000?text=' + encodeURIComponent(msg), '_blank', 'noopener');
+    const API = form.dataset.api;
+    const $ = sel => form.querySelector(sel);
+    const T = EN ? {
+      loading: 'Loading available times…', none: 'No table left on this day for this party size. Try another day.',
+      group: 'For more than 10 guests, we prepare a group menu.', groupLink: 'See events', lunch: 'Lunch', dinner: 'Evening',
+      offline: 'Online booking is opening soon. In the meantime, choose your time on our booking page or message us on WhatsApp.',
+      offlineBtn: 'Choose my time', name: 'Please enter your name.', phone: 'Please enter your WhatsApp number.', code: 'Please enter the code you received.',
+      wait: 'One moment…', fail: 'Booking is not possible right now. Please try again or message us on WhatsApp.', sent: 'New code sent.',
+      people: n => `${n} ${n > 1 ? 'guests' : 'guest'}`
+    } : {
+      loading: 'Chargement des créneaux…', none: 'Plus de table ce jour-là pour ce nombre de personnes. Essayez un autre jour.',
+      group: 'Au-delà de 10 personnes, nous préparons un menu de groupe.', groupLink: 'Voir les événements', lunch: 'Midi', dinner: 'Soir',
+      offline: 'La réservation en ligne ouvre bientôt. En attendant, choisissez votre créneau sur notre page de réservation ou écrivez-nous sur WhatsApp.',
+      offlineBtn: 'Choisir mon créneau', name: 'Indiquez votre nom.', phone: 'Indiquez votre numéro WhatsApp.', code: 'Saisissez le code reçu.',
+      wait: 'Un instant…', fail: 'Réservation impossible pour le moment. Réessayez ou écrivez-nous sur WhatsApp.', sent: 'Nouveau code envoyé.',
+      people: n => `${n} personne${n > 1 ? 's' : ''}`
+    };
+    const date = $('[name=date]'), pers = $('[name=pers]'), slots = $('#slots'), err = $('.form-err');
+    const steps = {details: $('.step-details'), code: $('.step-code'), done: $('.step-done')};
+    const show = name => Object.entries(steps).forEach(([k, el]) => { el.hidden = k !== name; });
+    const fail = msg => { err.textContent = msg || ''; err.hidden = !msg; };
+    const hm = t => { const [h, m] = t.split(':').map(Number); return EN ? `${(h + 11) % 12 + 1}:${String(m).padStart(2, '0')}${h < 12 ? 'am' : 'pm'}` : `${h}h${String(m).padStart(2, '0')}`; };
+    const today = new Date().toISOString().slice(0, 10);
+    date.min = today; date.value = today;
+    let time = null, req = 0;
+    const summary = () => {
+      const d = new Date(date.value + 'T12:00:00Z').toLocaleDateString(EN ? 'en-GB' : 'fr-FR', {weekday: 'long', day: 'numeric', month: 'long', timeZone: 'UTC'});
+      return `<strong>${d} · ${hm(time)} · ${T.people(+pers.value)}</strong>`;
+    };
+    const call = async (path, body) => {
+      const r = await fetch(API + path, body ? {method: 'POST', headers: {'Content-Type': 'application/json'}, body: JSON.stringify(body)} : {cache: 'no-store'});
+      const j = await r.json().catch(() => ({}));
+      if (!r.ok) throw Object.assign(new Error(j.message || T.fail), {api: true});
+      return j;
+    };
+    const offline = () => {
+      slots.innerHTML = `<p class="slots-msg">${T.offline}</p><p><a class="btn btn-primary" href="${API}/reserver" target="_blank" rel="noopener">${T.offlineBtn}</a></p>`;
+      show(null);
+    };
+    const load = async () => {
+      time = null; show(null); fail('');
+      if (pers.value === 'group'){ slots.innerHTML = `<p class="slots-msg">${T.group} <a href="${EN ? 'events.html' : 'evenements.html'}">${T.groupLink} →</a></p>`; return; }
+      const n = ++req;
+      slots.innerHTML = `<p class="slots-msg">${T.loading}</p>`;
+      let data;
+      try { data = await call(`/api/reservations/availability?date=${date.value}&partySize=${pers.value}`); }
+      catch (e){ if (n === req) e.api ? (slots.innerHTML = `<p class="slots-msg">${e.message}</p>`) : offline(); return; }
+      if (n !== req) return;
+      const list = (data.slots || []);
+      if (!list.some(x => x.available)){ slots.innerHTML = `<p class="slots-msg">${data.message || T.none}</p>`; return; }
+      const groups = {};
+      list.forEach(x => (groups[x.serviceName] = groups[x.serviceName] || []).push(x));
+      slots.innerHTML = Object.entries(groups).map(([g, xs]) => `<div class="slot-group"><b>${EN ? (/midi/i.test(g) ? T.lunch : /soir/i.test(g) ? T.dinner : g) : g}</b><div>` +
+        xs.map(x => `<button type="button" class="slot" data-t="${x.time}" aria-pressed="false"${x.available ? '' : ' disabled'}>${hm(x.time)}</button>`).join('') + '</div></div>').join('');
+    };
+    slots.addEventListener('click', e => {
+      const b = e.target.closest('.slot'); if (!b || b.disabled) return;
+      slots.querySelectorAll('.slot').forEach(x => x.setAttribute('aria-pressed', x === b));
+      time = b.dataset.t; fail('');
+      $('#pickSummary').innerHTML = summary();
+      show('details');
+      steps.details.scrollIntoView({behavior: 'smooth', block: 'nearest'});
     });
+    date.addEventListener('change', load); pers.addEventListener('change', load);
+
+    const busy = (btn, on) => { btn.disabled = on; if (on){ btn.dataset.label = btn.innerHTML; btn.textContent = T.wait; } else if (btn.dataset.label) btn.innerHTML = btn.dataset.label; };
+    const notes = () => { const f = Object.fromEntries(new FormData(form)); return [f.zone, f.occasion, f.message && f.message.trim()].filter(Boolean).join(' · ') || null; };
+    const book = async code => {
+      const f = Object.fromEntries(new FormData(form));
+      const r = await call('/api/reservations', {date: date.value, time, partySize: +pers.value, customerName: f.nom.trim(), customerPhone: f.tel.trim(), notes: notes(), code: code || null});
+      $('#doneSummary').innerHTML = summary();
+      $('#doneLink').href = `${API}/reservation/${r.token}`;
+      slots.querySelectorAll('.slot').forEach(x => x.disabled = true);
+      date.disabled = pers.disabled = true;
+      show('done');
+    };
+    const sendCode = () => call('/api/reservations/code', {phone: $('[name=tel]').value.trim()});
+    form.addEventListener('submit', async e => {
+      e.preventDefault(); fail('');
+      const act = e.submitter ? e.submitter.dataset.act : (steps.code.hidden ? 'details' : 'code');
+      const btn = form.querySelector(`[data-act=${act}]`);
+      const f = Object.fromEntries(new FormData(form));
+      if (act === 'details'){
+        if (!f.nom || f.nom.trim().length < 2) return fail(T.name);
+        if (!f.tel || f.tel.replace(/\D/g, '').length < 7) return fail(T.phone);
+        busy(btn, true);
+        try { const r = await sendCode(); if (r.required === false) await book(null); else { show('code'); if (r.debugCode) $('[name=code]').value = r.debugCode; $('[name=code]').focus(); } }
+        catch (x){ fail(x.api ? x.message : T.fail); }
+        busy(btn, false);
+      } else {
+        if (!/^\d{4,6}$/.test((f.code || '').trim())) return fail(T.code);
+        busy(btn, true);
+        try { await book(f.code.trim()); } catch (x){ fail(x.api ? x.message : T.fail); }
+        busy(btn, false);
+      }
+    });
+    $('[data-resend]').addEventListener('click', async () => { fail(''); try { await sendCode(); fail(T.sent); } catch (x){ fail(x.api ? x.message : T.fail); } });
+    load();
   }
 })();
