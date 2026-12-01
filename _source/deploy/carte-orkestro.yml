@@ -1,0 +1,34 @@
+# Copié dans .github/workflows/ du dépôt de test par _source/publier-test.sh.
+# Toutes les 30 minutes : relit la carte sur Orkestro, régénère le site et publie s'il y a un changement.
+name: Carte Orkestro
+on:
+  schedule:
+    - cron: '7,37 * * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: carte-orkestro
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Régénérer le site depuis Orkestro
+        run: python3 _source/build.py
+      - name: Site de test non indexé
+        run: |
+          for f in *.html en/*.html; do
+            grep -q 'name="robots"' "$f" || sed -i 's#<meta charset="utf-8">#<meta charset="utf-8">\n<meta name="robots" content="noindex, nofollow">#' "$f"
+          done
+      - name: Publier si la carte a changé
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then echo "Carte inchangée"; exit 0; fi
+          git commit -m "Carte synchronisée depuis Orkestro"
+          git push
+          gh api -X POST "repos/${GITHUB_REPOSITORY}/pages/builds" || true
