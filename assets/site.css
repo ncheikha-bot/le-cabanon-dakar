@@ -488,7 +488,7 @@ footer .nav-foot a[aria-current="page"]{color:var(--laiton-clair)}
   .fcard .lbl b{font-size:12px;letter-spacing:.2em}
   .fcard .lbl small{font-size:15px}
   .rhums{grid-template-columns:1fr}
-  .page-hero{height:clamp(460px,78svh,760px)}
+  .page-hero{height:auto;min-height:clamp(460px,78svh,760px);padding-top:118px}
   .page-hero .wrap{padding-bottom:110px}
   .teaser .img{aspect-ratio:4/3}
   .cta-band .btn-ghost{margin:10px 0 0}
