@@ -559,3 +559,53 @@ footer{border-top:1px solid rgba(201,164,108,.18)}
 /* Bandeau coucher du soleil, sous les boutons de l'accroche */
 .hero-intro .sunset-chip{position:static;display:inline-flex;margin-top:34px;opacity:1;animation:none;background:rgba(255,255,255,.04);text-align:left}
 @media (max-width:860px){.hero-intro .sunset-chip{margin-top:28px;font-size:12.5px}}
+
+/* ── Verre liquide (barre mobile, bouton réseaux, cookies) ── */
+.glass,.mobile-bar,.social-toggle,.social-list a,.cookie{
+  background:linear-gradient(160deg,rgba(255,255,255,.16) 0%,rgba(255,255,255,.05) 45%,rgba(255,255,255,.09) 100%),rgba(8,17,25,.46);
+  -webkit-backdrop-filter:blur(22px) saturate(180%);backdrop-filter:blur(22px) saturate(180%);
+  border:1px solid rgba(255,255,255,.22);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.38),inset 0 -1px 1px rgba(255,255,255,.08),0 12px 32px rgba(0,0,0,.32)}
+
+/* ── Bouton flottant réseaux sociaux ── */
+.social-fab{position:fixed;right:24px;bottom:24px;z-index:68;display:flex;flex-direction:column;align-items:center;gap:10px}
+.social-toggle{width:52px;height:52px;border-radius:50%;color:#fff;display:grid;place-items:center;cursor:pointer;transition:transform .35s cubic-bezier(.2,.7,.1,1)}
+.social-toggle svg{width:21px;height:21px;transition:transform .45s cubic-bezier(.2,.7,.1,1)}
+.social-toggle:hover{transform:scale(1.06)}
+.social-fab.open .social-toggle svg{transform:rotate(-90deg) scale(.92)}
+.social-list{list-style:none;display:flex;flex-direction:column;gap:10px;order:-1;pointer-events:none}
+.social-list a{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;color:#fff;opacity:0;transform:translateY(14px) scale(.6);transition:opacity .3s,transform .45s cubic-bezier(.2,.8,.2,1.2),background .3s}
+.social-list a:hover{background:rgba(179,36,94,.55)}
+.social-list svg{width:19px;height:19px}
+.social-fab.open .social-list{pointer-events:auto}
+.social-fab.open .social-list a{opacity:1;transform:none}
+.social-fab.open li:nth-child(4) a{transition-delay:0s}
+.social-fab.open li:nth-child(3) a{transition-delay:.05s}
+.social-fab.open li:nth-child(2) a{transition-delay:.1s}
+.social-fab.open li:nth-child(1) a{transition-delay:.15s}
+
+/* ── Bandeau cookies discret ── */
+.cookie{position:fixed;left:24px;bottom:24px;z-index:69;max-width:360px;padding:16px 18px;border-radius:18px;color:#fff;font-size:13.5px;line-height:1.55;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.1,1)}
+.cookie.show{opacity:1;transform:none}
+.cookie p{color:rgba(255,255,255,.86)}
+.cookie-btns{display:flex;gap:8px;margin-top:12px;justify-content:flex-end}
+.cookie-btns button{font:600 11px/1 var(--sans);letter-spacing:.14em;text-transform:uppercase;padding:10px 16px;border-radius:999px;cursor:pointer;color:#fff;background:transparent;border:1px solid rgba(255,255,255,.35)}
+.cookie-btns [data-consent=accept]{background:var(--bouga-fond);border-color:transparent}
+.cookie-link{background:none;border:0;color:inherit;font:inherit;text-decoration:underline;text-underline-offset:3px;cursor:pointer}
+.cookie-link:hover{color:#fff}
+.social-fab{transition:opacity .4s}
+
+@media (max-width:860px){
+  .mobile-bar{grid-template-columns:1.25fr 1fr 1fr;gap:4px;padding:5px;left:14px;right:14px;bottom:calc(14px + env(safe-area-inset-bottom));border-radius:26px;overflow:visible}
+  .mobile-bar a{border-radius:21px;padding:11px 0 10px;text-shadow:0 1px 8px rgba(0,0,0,.35);transition:background .3s,transform .2s}
+  .mobile-bar a:active{transform:scale(.96);background:rgba(255,255,255,.12)}
+  .mobile-bar a:first-child{background:linear-gradient(160deg,rgba(229,125,165,.55),rgba(179,36,94,.62));box-shadow:inset 0 1px 0 rgba(255,255,255,.35),0 4px 14px rgba(179,36,94,.35)}
+  .social-fab{right:14px;bottom:calc(92px + env(safe-area-inset-bottom))}
+  .social-toggle{width:46px;height:46px}
+  .social-list a{width:42px;height:42px}
+  body.cookie-on .social-fab{opacity:0;pointer-events:none}
+  .cookie{left:14px;right:14px;max-width:none;bottom:calc(92px + env(safe-area-inset-bottom))}
+}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){
+  .mobile-bar,.social-toggle,.social-list a,.cookie{background:rgba(8,17,25,.9)}
+}

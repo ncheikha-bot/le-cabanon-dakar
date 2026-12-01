@@ -19,6 +19,36 @@
     addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
   }
 
+  /* Bouton flottant : réseaux sociaux */
+  const fab = document.getElementById('socialFab');
+  if (fab){
+    const tg = fab.querySelector('.social-toggle');
+    const set = on => { fab.classList.toggle('open', on); tg.setAttribute('aria-expanded', on); };
+    tg.addEventListener('click', e => { e.stopPropagation(); set(!fab.classList.contains('open')); });
+    document.addEventListener('click', e => { if (!fab.contains(e.target)) set(false); });
+    addEventListener('keydown', e => { if (e.key === 'Escape') set(false); });
+  }
+
+  /* Cookies : choix mémorisé 6 mois ; window.cabanonConsent() pour brancher la mesure d'audience */
+  const box = document.getElementById('cookieBox');
+  if (box){
+    const KEY = 'cabanon-consent';
+    const read = () => { try { const v = JSON.parse(localStorage.getItem(KEY)); return v && Date.now() - v.t < 182 * 864e5 ? v.c : null; } catch (e) { return null; } };
+    const show = on => {
+      if (on){ box.hidden = false; requestAnimationFrame(() => box.classList.add('show')); }
+      else { box.classList.remove('show'); setTimeout(() => { box.hidden = true; }, 500); }
+      body.classList.toggle('cookie-on', on);
+    };
+    window.cabanonConsent = () => read() === 'accept';
+    box.querySelectorAll('[data-consent]').forEach(b => b.addEventListener('click', () => {
+      try { localStorage.setItem(KEY, JSON.stringify({c: b.dataset.consent, t: Date.now()})); } catch (e) {}
+      show(false);
+      document.dispatchEvent(new CustomEvent('cabanon:consent', {detail: b.dataset.consent}));
+    }));
+    document.querySelectorAll('[data-cookie-open]').forEach(b => b.addEventListener('click', () => show(true)));
+    if (!read()) setTimeout(() => show(true), 1800);
+  }
+
   /* Révélations au scroll */
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
