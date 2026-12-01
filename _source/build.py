@@ -534,20 +534,30 @@ def slugify(t):
 def esc(t):
     return (t or '').replace('&', '&amp;').replace('<', '&lt;').replace('>', '&gt;').replace('"', '&quot;')
 
-def page_carte():
-    data = orkestro_menu()
+_ORK = None
+def ork_data():
+    global _ORK
+    if _ORK is None: _ORK = orkestro_menu()
+    return _ORK
+
+WINES = re.compile(r'\b(champagnes?|vins?)\b', re.I)
+BAR = re.compile(r'\b(bar|cocktails?|mocktails?|spiritueux|softs?|bi[eè]res?|caf[eé]s?|coffee)\b', re.I)
+
+def ork_sections(keep, photos, base_photo, drinks_divider=False):
+    """Rubriques Orkestro retenues par keep(nom) → (html, sommaire, schema, preview)."""
+    data = ork_data()
     cfg = data.get('config', {})
     hidden = set(cfg.get('hiddenCategoryIds') or [])
     grey = cfg.get('unavailable', 'GREY') != 'HIDE'
     used, sections, schema_secs, nav_items = [], [], [], []
     def photo_key(name):
-        for rx, f, cap in PHOTOS:
+        for rx, f, cap in photos:
             if re.search(rx, name, re.I):
                 if f not in [u[0] for u in used]: used.append((f, cap))
                 return [u[0] for u in used].index(f) + 1   # 0 = photo d'accueil
         return None
     for c in data.get('categories', []):
-        if c['id'] in hidden: continue
+        if c['id'] in hidden or not keep(c['name']): continue
         drink = bool(DRINKS.search(c['name']))
         items = [i for i in c['items'] if (i.get('isAvailable') or grey) and i.get('price')]  # prix 0 = composant d'un menu
         if not items: continue
@@ -561,27 +571,32 @@ def page_carte():
             k = photo_key(name)
             if k is not None and first_photo is None: first_photo = used[k - 1]
             tags = [t.lower() for t in i.get('tags') or []]
-            off = not i.get('isAvailable')
-            h = dish(esc(name), fcfa(i['price']), esc(desc), k, sig=i.get('isChefSuggestion'), veg=any(t.startswith('végé') or t.startswith('vege') for t in tags))
-            if off: h = h.replace('<div class="dish"', '<div class="dish off"', 1).replace('</h4>', ' <span class="na">Indisponible</span></h4>', 1)
+            h = dish(esc(name), fcfa(i['price']), esc(desc), k, sig=i.get('isChefSuggestion'), veg=any(t.startswith(('végé', 'vege')) for t in tags))
+            if not i.get('isAvailable'): h = h.replace('<div class="dish"', '<div class="dish off"', 1).replace('</h4>', ' <span class="na">Indisponible</span></h4>', 1)
             dishes.append(h)
             it = {"@type": "MenuItem", "name": name, "offers": {"@type": "Offer", "price": i['price'], "priceCurrency": "XOF"}}
             if desc: it["description"] = desc
             sch.append(it)
-        if drink and not any(n[0] == 'a-boire' for n in nav_items):   # les boissons, après la cuisine
+        if drinks_divider and drink and not any(n[0] == 'a-boire' for n in nav_items):   # les boissons, après la cuisine
             sections.append('<div class="menu-part reveal" id="a-boire"><span class="eyebrow">L\'atelier du bar</span><h2><em>À boire</em></h2></div>')
             nav_items.append(('a-boire', None))
-        sections.append(cat(cid, esc(title), CAT_INTRO.get(title.lower(), ''), dishes, (first_photo[0], first_photo[1]) if first_photo else None))
+        sections.append(cat(cid, esc(title), CAT_INTRO.get(title.lower(), ''), dishes, first_photo))
         nav_items.append((cid, esc(title)))
         schema_secs.append({"@type": "MenuSection", "name": title, "hasMenuItem": sch})
+    return ''.join(sections), nav_items, schema_secs, preview([base_photo] + used)
+
+def ork_nav(nav_items, label, first_part=None):
+    head = f'<span class="nav-part">{first_part}</span>' if first_part else ''
+    return f'<nav class="menu-nav" aria-label="{label}">' + head + ''.join(
+        '<span class="nav-part">À boire</span>' if n is None else f'<a href="#{i}">{n}</a>' for i, n in nav_items) + '</nav>'
+
+def page_carte():
+    cats, nav_items, schema_secs, prev = ork_sections(lambda n: True, PHOTOS, ('le-cabanon-dakar-pain-de-campagne.jpg', 'Pain cuit chaque matin'), drinks_divider=True)
     p = dict(slug='carte', crumb='La carte', title="La carte du Cabanon · Restaurant bord de mer, Dakar",
              desc="Le menu du Cabanon Dakar, tenu à jour par le restaurant : petites assiettes, grill, saveurs d'Afrique, plats et desserts maison. Prix en FCFA.",
              og='le-cabanon-dakar-10-gambas-grillees.jpg', preload=['images/bg-gambas-large.jpg'],
              schema=[{"@context": "https://schema.org", "@type": "Menu", "name": "La carte du Cabanon", "inLanguage": "fr", "hasMenuSection": schema_secs}])
-    prev = preview([('le-cabanon-dakar-pain-de-campagne.jpg', 'Pain cuit chaque matin')] + used)
-    nav = '<nav class="menu-nav" aria-label="Rubriques de la carte"><span class="nav-part">À manger</span>' + ''.join(
-        '<span class="nav-part">À boire</span>' if n is None else f'<a href="#{i}">{n}</a>' for i, n in nav_items) + '</nav>'
-    cats = ''.join(sections)
+    nav = ork_nav(nav_items, 'Rubriques de la carte', 'À manger')
     body = page_hero('bg-gambas.jpg', 'Gambas grillées sur coulis de poivron, verre de vin blanc, servies au Cabanon', 'La carte',
         'La carte <em>du Cabanon</em>', "Une cuisine de la mer et du marché : petites assiettes à partager, grill, grands plats d'Afrique et desserts maison. Les prix sont en FCFA, service compris.",
         eyebrow='Déjeuner & dîner', ctas=btn_wa('Réserver une table') + '<a class="btn btn-ghost" href="bar.html">Le bar</a>', pos='center 55%', large='bg-gambas-large.jpg') + f'''
@@ -628,44 +643,11 @@ def page_bar():
       ('Coco & café', "Noix de coco torréfiée et grains de café. À prendre avec le dessert.", ['Gourmand', 'Torréfié']),
     ]
     rhums = ''.join(f'<article class="rhum reveal"><span class="n">N° {i+1:02d}</span><span class="px">4 500 FCFA</span><h3>{n}</h3><p>{d}</p><div class="notes">{"".join(f"<span>{t}</span>" for t in tags)}</div></article>' for i, (n, d, tags) in enumerate(rh))
-    prev = preview([
-      ('le-cabanon-dakar-cocktail-agrumes-grenadine.jpg', 'Cabanon Sunset'),
-      ('le-cabanon-dakar-cocktail-hibiscus-fleur.jpg', 'Bougainvillier'),
-      ('le-cabanon-dakar-cocktail-agrumes-ocean.jpg', 'Almadies Spritz'),
-      ('le-cabanon-dakar-cocktail-passion-soleil.jpg', 'Passion Corniche'),
-      ('le-cabanon-dakar-cocktail-concombre.jpg', 'Concombre & basilic'),
-      ('le-cabanon-dakar-cocktail-fraise.jpg', 'Fraise & poivre'),
-      ('le-cabanon-dakar-cocktail-rose-citronnelle.jpg', 'Rose & citronnelle'),
-      ('le-cabanon-dakar-virgin-mojito.jpg', 'Virgin mojito'),
-      ('le-cabanon-dakar-jus-vert-detox.jpg', 'Jus vert'),
-      ('le-cabanon-dakar-cocktail-rose-bois.jpg', 'Bissap maison'),
-      ('le-cabanon-dakar-23-cocktail-vue-mer.jpg', "Un verre à l'heure dorée"),
-    ])
-    nav = menu_nav([('rhums-carte', 'Rhums arrangés'), ('cocktails', 'Cocktails signature'), ('sans-alcool', 'Sans alcool'), ('bieres', 'Bières & softs')], 'Rubriques du bar')
-    cats = ''.join([
-      cat('rhums-carte', 'Rhums arrangés maison', '', [
-        dish('Le verre de rhum arrangé', '4 500 FCFA', 'Au choix parmi les six macérations du moment, servi sur glace ou nature.', 10),
-        dish('Dégustation de trois rhums', '12 000 FCFA', 'Trois petits verres, du plus fruité au plus épicé, avec quelques fruits secs.', 10, sig=True),
-        dish('Ti-punch arrangé', '5 000 FCFA', 'Rhum arrangé, citron vert, sucre de canne.', 0)]),
-      cat('cocktails', 'Cocktails signature', 'Créés au comptoir du Cabanon, servis en terrasse.', [
-        dish('Cabanon Sunset', '6 500 FCFA', 'Rhum mangue & piment, jus de passion, orange, trait de grenadine.', 0, sig=True),
-        dish('Bougainvillier', '6 500 FCFA', "Gin, sirop d'hibiscus maison, citron, tonic. Rose comme les fleurs de la terrasse.", 1),
-        dish('Almadies Spritz', '6 000 FCFA', 'Apéritif aux agrumes, prosecco, eau gazeuse, orange sanguine.', 2),
-        dish('Passion Corniche', '6 500 FCFA', 'Vodka, fruit de la passion, vanille, prosecco à part.', 3),
-        dish('Concombre & basilic', '6 000 FCFA', 'Gin, concombre, basilic frais, citron vert.', 4),
-        dish('Fraise & poivre', '6 000 FCFA', 'Rhum blanc, fraises écrasées, poivre noir, citron.', 5),
-        dish('Rose & citronnelle', '6 000 FCFA', 'Vodka, eau de rose, citronnelle infusée, pamplemousse.', 6)], ('le-cabanon-dakar-cocktail-passion-soleil.jpg', 'Cocktail aux fruits de la passion au soleil')),
-      cat('sans-alcool', 'Sans alcool', "Les mêmes soins, sans alcool.", [
-        dish('Virgin mojito', '4 000 FCFA', 'Menthe fraîche, citron vert, sucre de canne, eau gazeuse.', 7),
-        dish('Jus vert du Cabanon', '4 000 FCFA', 'Concombre, pomme, gingembre, menthe, citron.', 8),
-        dish('Bissap, bouye ou gingembre maison', '2 500 FCFA', 'Les trois jus du Sénégal, préparés chaque matin.', 9),
-        dish('Citronnade à la menthe', '2 500 FCFA', 'Citrons pressés, menthe, sucre de canne.', 8)], ('le-cabanon-dakar-virgin-mojito.jpg', 'Virgin mojito sur set de table Le Cabanon')),
-      cat('bieres', 'Bières, softs & boissons chaudes', '', [
-        dish('Bières locales', '2 500 FCFA', 'Gazelle, Flag.', None),
-        dish('Bières importées', '3 500 FCFA', 'Selon arrivage.', None),
-        dish('Sodas, eaux minérales', '1 500 FCFA', 'Eau plate ou gazeuse, sodas.', None),
-        dish('Café, thé, café Touba', '1 500 FCFA', 'Expresso, thé à la menthe, café Touba au poivre de Selim.', None)]),
-    ])
+    cats, nav_items, _, prev = ork_sections(BAR.search, [
+        (r'mojito', 'le-cabanon-dakar-virgin-mojito.jpg', 'Mojito'),
+        (r'spritz', 'le-cabanon-dakar-cocktail-agrumes-ocean.jpg', 'Spritz face à la mer'),
+      ], ('le-cabanon-dakar-23-cocktail-vue-mer.jpg', "Un verre à l'heure dorée"))
+    nav = ork_nav(nav_items, 'Rubriques du bar')
     body = page_hero('bg-cocktail-soleil.jpg', "Cocktail aux fruits de la passion sur une table en bois, ombre des palmes", 'Bar & rhums',
         'Bar et rhums arrangés <em>face à l\'océan</em>', "Une collection de rhums arrangés maison, des cocktails créés au comptoir et autant de soin pour les boissons sans alcool. À déguster quand le soleil touche l'Atlantique.",
         eyebrow='Le comptoir du Cabanon', ctas=btn_wa('Réserver pour l\'heure dorée', "Bonjour Le Cabanon, je souhaite réserver une table pour l'heure dorée.")) + f'''
@@ -683,7 +665,7 @@ def page_bar():
 <section class="dark">
   <div class="wrap menu-layout" data-preview>
     {nav}
-    <div>{cats}<p class="menu-note reveal">L'abus d'alcool est dangereux pour la santé. Nos boissons sans alcool sont préparées avec le même soin que les cocktails.</p></div>
+    <div><p class="sync-note reveal" style="margin-bottom:30px"><span class="dot"></span>Carte et prix mis à jour automatiquement depuis la caisse du restaurant.</p>{cats}<p class="menu-note reveal">L'abus d'alcool est dangereux pour la santé. Nos boissons sans alcool sont préparées avec le même soin que les cocktails.</p></div>
     {prev}
   </div>
 </section>
@@ -707,46 +689,14 @@ def page_vins():
     p = dict(slug='vins', crumb='Vins', title="Notre carte des vins · Le Cabanon Dakar",
              desc="La carte des vins du Cabanon Dakar : blancs, rosés, rouges et champagnes choisis pour la cuisine de la mer, au verre ou à la bouteille.",
              og='le-cabanon-dakar-vin-blanc-terrasse.jpg', preload=['images/bg-vin-blanc.jpg'])
-    V = lambda n, r, d, g, b, k: dish(f'{n}', prices(('Verre', g), ('Bouteille', b)) if g else prices(('Bouteille', b)), f'<em>{r}</em> · {d}', k)
-    prev = preview([
-      ('le-cabanon-dakar-vin-blanc-terrasse.jpg', 'Un riesling en terrasse'),
-      ('le-cabanon-dakar-trinquer-vin-blanc.jpg', 'Trinquer face à la mer'),
-      ('le-cabanon-dakar-19-pain-maison-vin-rouge.jpg', 'Un rouge, le pain maison'),
-      ('le-cabanon-dakar-10-gambas-grillees.jpg', 'Avec les gambas'),
-      ('le-cabanon-dakar-03-table-face-ocean.jpg', 'La table est mise'),
-    ])
-    nav = menu_nav([('verre', 'Au verre'), ('blancs', 'Blancs'), ('roses', 'Rosés'), ('rouges', 'Rouges'), ('bulles', 'Champagnes')], 'Rubriques des vins')
-    cats = ''.join([
-      cat('verre', 'Au verre', 'Une sélection qui change chaque mois.', [
-        dish('Blanc du moment', '<span class="price">4 500 FCFA</span>', 'Frais et minéral, pour le poisson.', 0),
-        dish('Rosé du moment', '<span class="price">4 500 FCFA</span>', 'Pâle et sec, pour l\'heure dorée.', 1),
-        dish('Rouge du moment', '<span class="price">5 000 FCFA</span>', 'Souple, à servir légèrement frais.', 2),
-        dish('Coupe de champagne', '<span class="price">9 000 FCFA</span>', 'Brut, pour fêter quelque chose.', 1)]),
-      cat('blancs', 'Vins blancs', '', [
-        V('Riesling', 'Alsace', 'Sec, citronné, idéal avec les huîtres et le tartare.', '5 500 FCFA', '32 000 FCFA', 0),
-        V('Chablis', 'Bourgogne', 'Minéral et tendu, pour le poisson grillé.', '7 000 FCFA', '42 000 FCFA', 3),
-        V('Sancerre', 'Loire', 'Sauvignon vif, agrumes, pour les gambas.', '', '45 000 FCFA', 3),
-        V('Chenin blanc', 'Stellenbosch, Afrique du Sud', 'Rond, notes de fruits jaunes, pour la langouste.', '4 500 FCFA', '26 000 FCFA', 0),
-        V('Côtes de Gascogne', 'Sud-Ouest', 'Léger et fruité, à l\'apéritif.', '4 000 FCFA', '22 000 FCFA', 1)], ('le-cabanon-dakar-vin-blanc-terrasse.jpg', 'Bouteille de vin blanc en terrasse')),
-      cat('roses', 'Vins rosés', '', [
-        V('Côtes de Provence', 'Provence', 'Pâle, sec, notes de pêche blanche.', '5 000 FCFA', '30 000 FCFA', 1),
-        V('Bandol rosé', 'Provence', 'Plus de structure, pour la paella.', '', '48 000 FCFA', 1),
-        V('Gris de Gris', 'Camargue', 'Très frais, pour la terrasse.', '4 500 FCFA', '25 000 FCFA', 1)]),
-      cat('rouges', 'Vins rouges', '', [
-        V('Saint-Émilion grand cru', 'Bordeaux', 'Merlot soyeux, pour le filet de bœuf.', '', '65 000 FCFA', 2),
-        V('Pinot noir', 'Bourgogne', 'Léger, se marie avec le thiof grillé.', '7 500 FCFA', '45 000 FCFA', 2),
-        V('Côtes du Rhône', 'Vallée du Rhône', 'Fruité et épicé, pour l\'agneau.', '5 000 FCFA', '28 000 FCFA', 2),
-        V('Pinotage', 'Afrique du Sud', 'Fruits noirs, fumé, pour le mafé.', '5 000 FCFA', '27 000 FCFA', 2),
-        V('Rioja crianza', 'Espagne', 'Vanillé, souple, pour la paella.', '', '34 000 FCFA', 2)], ('le-cabanon-dakar-19-pain-maison-vin-rouge.jpg', 'Pain maison et verre de vin rouge')),
-      cat('bulles', 'Champagnes & bulles', '', [
-        V('Prosecco', 'Vénétie', 'Fines bulles, pour le spritz ou seul.', '5 000 FCFA', '30 000 FCFA', 1),
-        V('Champagne brut', 'Champagne', 'Le classique de la maison.', '9 000 FCFA', '75 000 FCFA', 1),
-        V('Champagne rosé', 'Champagne', 'Pour les grandes occasions.', '', '95 000 FCFA', 1)]),
-    ])
-    accords = [('Huîtres & tartare', 'Riesling d\'Alsace, Chablis', 'Un blanc sec et minéral qui prolonge l\'iode.'),
-               ('Poisson grillé', 'Chablis, Pinot noir léger', 'Le feu de bois appelle de la fraîcheur.'),
-               ('Langouste & gambas', 'Chenin blanc, Sancerre', 'Un blanc rond ou vif, selon la sauce.'),
-               ('Thiéboudienne & mafé', 'Pinotage, Côtes du Rhône', 'Un rouge fruité qui tient tête aux épices.')]
+    cats, nav_items, _, prev = ork_sections(WINES.search, [
+        (r'riesling', 'le-cabanon-dakar-vin-blanc-terrasse.jpg', 'Un riesling en terrasse'),
+      ], ('le-cabanon-dakar-trinquer-vin-blanc.jpg', 'Trinquer face à la mer'))
+    nav = ork_nav(nav_items, 'Rubriques des vins')
+    accords = [('Ceviché & tartare', 'Riesling, Chablis', "Un blanc sec et minéral qui prolonge l'iode."),
+               ('Poisson grillé', 'Sancerre blanc, Pinot noir léger', 'Le feu de bois appelle de la fraîcheur.'),
+               ('Gambas & paëlla', 'Chenin blanc, un rosé de Provence', 'Un blanc rond ou un rosé sec, selon la sauce.'),
+               ('Thiébou dieune & mafé', 'Côtes du Rhône', 'Un rouge fruité qui tient tête aux épices.')]
     acc = ''.join(f'<div class="reveal"><span class="num">{i+1:02d}</span><h3>{a}</h3><p><strong>{b}</strong><br>{c}</p></div>' for i, (a, b, c) in enumerate(accords))
     body = page_hero('bg-vin-blanc.jpg', 'Bouteille de riesling sur une table en terrasse, feuillage tropical', 'Vins',
         'Notre carte <em>des vins</em>', "Des blancs minéraux pour le poisson, des rosés pour l'heure dorée, des rouges pour la viande et le Sénégal. Au verre ou à la bouteille.",
@@ -757,7 +707,7 @@ def page_vins():
     <div class="reveal">
       <p>Notre carte fait la part belle aux <strong>blancs secs et minéraux</strong> qui accompagnent la pêche du jour, aux <strong>rosés pâles</strong> de Provence pour l'apéritif, et à quelques rouges souples qui se boivent légèrement frais, comme il se doit sous les tropiques.</p>
       <p>Les vins sont conservés à température dans notre cave et servis au verre ou à la bouteille. Le personnel de salle vous conseille l'accord avec votre plat.</p>
-      <p class="tbc">Vins et prix d'exemple, à confirmer par le restaurant.</p>
+      <p class="sync-note"><span class="dot"></span>Carte et prix mis à jour automatiquement depuis la caisse du restaurant.</p>
     </div>
   </div>
 </section>
