@@ -269,16 +269,6 @@ def page_index():
              extra_js=f'\n<script>\n{hero_js}\n</script>')
     hero = hero.replace('href="#reserver"', f'href="{wa()}"').replace('href="#carte"', 'href="carte.html"')
     body = hero + f'''
-<!-- ═════════ PREUVES ═════════ -->
-<section class="proof" aria-label="Le Cabanon en chiffres">
-  <div class="wrap">
-    <div class="item"><div class="num">4,2<small style="font-size:.5em">/5</small></div><div class="lbl">sur 1 143 avis Google</div></div>
-    <div class="item"><div class="num">1<sup style="font-size:.45em">er</sup></div><div class="lbl">sur 30 restaurants en bord de mer, SénéGuide</div></div>
-    <div class="item"><div class="num">12h</div><div class="lbl">déjeuner, heure dorée et dîner, du mardi au dimanche</div></div>
-    <div class="item"><div class="num">0 m</div><div class="lbl">entre votre table et l'Atlantique</div></div>
-  </div>
-</section>
-
 <!-- ═════════ LA MAISON ═════════ -->
 <section class="light paper" id="maison">
   <div class="wrap maison">
