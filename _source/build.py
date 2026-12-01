@@ -263,7 +263,7 @@ def page_index():
     hero = open(os.path.join(SRC, 'hero.html')).read()
     hero_js = open(os.path.join(SRC, 'hero.js')).read()
     p = dict(slug='index', title="Le Cabanon · Restaurant bord de mer aux Almadies, Dakar",
-             desc="Cuisine créative et produits locaux face à l'océan, sur la Corniche des Almadies. Bar à rhums arrangés maison, carte des vins. Réservez votre table.",
+             desc="Cuisine créative et produits locaux face à l'océan, sur la Corniche des Almadies. Bar à cocktails, carte des vins. Réservez votre table.",
              og='coucher-soleil-6-table-gambas-rayons.jpg', crumb='Accueil', schema=[RESTAURANT],
              preload=['images/coucher-soleil-3-palmiers-soleil-horizon.jpg'],
              extra_js=f'\n<script>\n{hero_js}\n</script>')
@@ -286,7 +286,7 @@ def page_index():
       <span class="eyebrow">La maison</span>
       <h2>Une grande table <em>face à l'Atlantique</em></h2>
       <p>Posé sur la pointe des Almadies, à l'extrémité ouest de Dakar, <strong>le Cabanon est un restaurant gastronomique en bord de mer</strong>. Entre les bougainvilliers, les palmiers et le bois de la terrasse, chaque table regarde l'océan.</p>
-      <p>En cuisine, <strong>des produits locaux travaillés avec créativité</strong> : poissons et fruits de mer de la côte, légumes du Sénégal, pain cuit chaque matin et desserts maison, dont le pain perdu que nos habitués réclament. Au bar, une collection de <strong>rhums arrangés maison</strong> et une carte des vins pensée pour la mer.</p>
+      <p>En cuisine, <strong>des produits locaux travaillés avec créativité</strong> : poissons et fruits de mer de la côte, légumes du Sénégal, pain cuit chaque matin et desserts maison, dont le pain perdu que nos habitués réclament. Au bar, des <strong>cocktails et mocktails préparés au comptoir</strong> et une carte des vins pensée pour la mer.</p>
       <p>On vient pour un déjeuner les pieds presque dans l'eau, un dîner en amoureux, un repas d'affaires ou pour fêter quelque chose. On reste pour le coucher de soleil.</p>
       <a class="btn btn-dark" href="le-cabanon.html" style="margin-top:14px">Le Cabanon en bref</a>
     </div>
@@ -324,7 +324,7 @@ def page_index():
         <div class="img"><img src="images/coucher-soleil-6-table-gambas-rayons.jpg" alt="Gambas et table dressée face au coucher de soleil sur l'Atlantique, terrasse du Cabanon" loading="lazy"></div>
         <div class="hour">17h – 19h30</div>
         <h3>L'heure dorée</h3>
-        <p>Le moment du Cabanon : rhums arrangés, planches à partager et l'océan qui devient cuivre.</p>
+        <p>Le moment du Cabanon : un cocktail, des petites assiettes à partager et l'océan qui devient cuivre.</p>
       </article>
       <article class="moment reveal" style="transition-delay:.24s">
         <div class="img"><img src="images/le-cabanon-dakar-08-terrasse-tables-dressees.jpg" alt="Terrasse couverte du Cabanon, tables dressées en nappes blanches face à la mer" loading="lazy"></div>
@@ -347,7 +347,7 @@ def page_index():
     </div>
     <div class="fcards">
       <a class="fcard reveal" href="carte.html"><img src="images/le-cabanon-dakar-gambas-alloco.jpg" alt="Gambas grillées et alloco" loading="lazy"><span class="lbl"><b>La carte</b><small>La mer, la terre, le Sénégal</small></span></a>
-      <a class="fcard reveal" href="bar.html" style="transition-delay:.1s"><img src="images/le-cabanon-dakar-cocktail-passion-palmiers.jpg" alt="Cocktail aux fruits de la passion sous les palmiers" loading="lazy"><span class="lbl"><b>Le bar</b><small>Rhums arrangés maison</small></span></a>
+      <a class="fcard reveal" href="bar.html" style="transition-delay:.1s"><img src="images/le-cabanon-dakar-cocktail-passion-palmiers.jpg" alt="Cocktail aux fruits de la passion sous les palmiers" loading="lazy"><span class="lbl"><b>Le bar</b><small>Cocktails et mocktails</small></span></a>
       <a class="fcard reveal" href="vins.html" style="transition-delay:.2s"><img src="images/le-cabanon-dakar-vin-blanc-terrasse.jpg" alt="Bouteille de vin blanc en terrasse" loading="lazy"><span class="lbl"><b>Les vins</b><small>Une cave pensée pour la mer</small></span></a>
       <a class="fcard reveal" href="evenements.html" style="transition-delay:.3s"><img src="images/le-cabanon-dakar-evenement-table-fleurs-jardin.jpg" alt="Table de réception fleurie dans le jardin du Cabanon" loading="lazy"><span class="lbl"><b>Événements</b><small>Privatiser le Cabanon</small></span></a>
     </div>
@@ -380,13 +380,13 @@ def page_index():
     <div class="img reveal"><img src="images/le-cabanon-dakar-25-cocktail-agrumes-bougainvilliers.jpg" alt="Cocktail aux agrumes sous les bougainvilliers du Cabanon" loading="lazy"></div>
     <div class="reveal">
       <span class="eyebrow">Le bar</span>
-      <h2>Rhums arrangés <em>face à l'océan</em></h2>
-      <p>Nos rhums macèrent des semaines avec des fruits et des épices du Sénégal. Une collection maison à goûter au comptoir, en terrasse ou après le dîner.</p>
+      <h2>Des cocktails <em>face à l'océan</em></h2>
+      <p>Une vingtaine de cocktails et autant de mocktails préparés au comptoir, avec les fruits et les saveurs du Sénégal. À boire en terrasse, à l'heure où le soleil touche l'eau.</p>
       <div class="collection">
-        <div><b>Mangue & piment</b><span>Mangue kent, piment doux</span></div>
-        <div><b>Bissap & vanille</b><span>Fleur d'hibiscus, gousse de vanille</span></div>
-        <div><b>Gingembre & citron</b><span>Gingembre frais, citron vert</span></div>
-        <div><b>Bouye & cannelle</b><span>Pain de singe, cannelle</span></div>
+        <div><b>Mai Tai du Cabanon</b><span>Deux rhums, triple sec, orgeat</span></div>
+        <div><b>Mango Fire</b><span>Vodka, mangue, piment thaï</span></div>
+        <div><b>Caipi Maad</b><span>Cachaça, maad, citron</span></div>
+        <div><b>Teranga</b><span>Sans alcool : bouye, bissap, goyave</span></div>
       </div>
       <a class="btn btn-ghost" href="bar.html" style="margin-top:6px">La carte du bar</a>
     </div>
@@ -631,36 +631,17 @@ def page_carte():
 
 # ═════════════════════════════ BAR ═════════════════════════════
 def page_bar():
-    p = dict(slug='bar', crumb='Bar & rhums', title="Bar et rhums arrangés face à l'océan · Le Cabanon Dakar",
-             desc="Le bar du Cabanon aux Almadies : rhums arrangés maison, cocktails signature et sans alcool, à l'heure du coucher de soleil sur l'Atlantique.",
+    p = dict(slug='bar', crumb='Bar', title="Bar et cocktails face à l'océan · Le Cabanon Dakar",
+             desc="Le bar du Cabanon aux Almadies : cocktails, mocktails, spiritueux et bières, à l'heure du coucher de soleil sur l'Atlantique.",
              og='le-cabanon-dakar-23-cocktail-vue-mer.jpg', preload=['images/bg-cocktail-soleil.jpg'])
-    rh = [
-      ('Mangue & piment', 'Mangue kent mûrie au soleil, piment doux de Thiès. Le plus demandé.', ['Fruité', 'Épicé']),
-      ('Bissap & vanille', "Fleurs d'hibiscus séchées et gousse de vanille. Rouge profond, finale douce.", ['Floral', 'Doux']),
-      ('Gingembre & citron vert', 'Gingembre frais râpé, zestes de citron vert. Vif, idéal en digestif.', ['Vif', 'Épicé']),
-      ('Bouye & cannelle', "Pulpe de pain de singe et bâton de cannelle. Crémeux et réconfortant.", ['Rond', 'Boisé']),
-      ('Ananas & poivre de Selim', "Ananas pain de sucre et poivre de Selim, l'épice du café Touba.", ['Fruité', 'Poivré']),
-      ('Coco & café', "Noix de coco torréfiée et grains de café. À prendre avec le dessert.", ['Gourmand', 'Torréfié']),
-    ]
-    rhums = ''.join(f'<article class="rhum reveal"><span class="n">N° {i+1:02d}</span><span class="px">4 500 FCFA</span><h3>{n}</h3><p>{d}</p><div class="notes">{"".join(f"<span>{t}</span>" for t in tags)}</div></article>' for i, (n, d, tags) in enumerate(rh))
     cats, nav_items, _, prev = ork_sections(BAR.search, [
         (r'mojito', 'le-cabanon-dakar-virgin-mojito.jpg', 'Mojito'),
         (r'spritz', 'le-cabanon-dakar-cocktail-agrumes-ocean.jpg', 'Spritz face à la mer'),
       ], ('le-cabanon-dakar-23-cocktail-vue-mer.jpg', "Un verre à l'heure dorée"))
     nav = ork_nav(nav_items, 'Rubriques du bar')
-    body = page_hero('bg-cocktail-soleil.jpg', "Cocktail aux fruits de la passion sur une table en bois, ombre des palmes", 'Bar & rhums',
-        'Bar et rhums arrangés <em>face à l\'océan</em>', "Une collection de rhums arrangés maison, des cocktails créés au comptoir et autant de soin pour les boissons sans alcool. À déguster quand le soleil touche l'Atlantique.",
+    body = page_hero('bg-cocktail-soleil.jpg', "Cocktail aux fruits de la passion sur une table en bois, ombre des palmes", 'Bar',
+        'Bar et cocktails <em>face à l\'océan</em>', "Des cocktails préparés au comptoir, des mocktails faits avec autant de soin et une belle sélection de spiritueux. À déguster quand le soleil touche l'Atlantique.",
         eyebrow='Le comptoir du Cabanon', ctas=btn_wa('Réserver pour l\'heure dorée', "Bonjour Le Cabanon, je souhaite réserver une table pour l'heure dorée.")) + f'''
-<section class="dark">
-  <div class="wrap">
-    <div class="sec-head reveal">
-      <div><span class="eyebrow">La collection</span><h2>Six rhums, <em>des semaines de patience</em></h2></div>
-      <p>Chaque bocal macère au moins six semaines avec des fruits et des épices du Sénégal. La collection change avec les saisons : demandez au barman ce qui est prêt ce soir.</p>
-    </div>
-    <div class="rhums">{rhums}</div>
-    <p class="tbc reveal" style="color:var(--laiton-clair);margin-top:18px">Parfums et prix d'exemple, à confirmer par le restaurant.</p>
-  </div>
-</section>
 ''' + band('bg-trio-cocktails.jpg', 'Trois cocktails en terrasse face à la mer', f'<div class="intro reveal"><span class="eyebrow">L\'heure dorée · 17h – 19h30</span><p class="big">« Le comptoir s\'allume quand le soleil touche l\'eau. »</p><p>Arrivez avant le coucher du soleil : les tables du bord de terrasse partent vite.</p></div>') + f'''
 <section class="dark">
   <div class="wrap menu-layout" data-preview>
@@ -738,7 +719,7 @@ def page_evenements():
     F = [('le-cabanon-dakar-evenement-table-fleurs-jardin.jpg', 'Table de mariage fleurie dans le jardin', "Jusqu'à 120 invités", 'Mariages & cérémonies', "Cérémonie dans le jardin, cocktail face à la mer, dîner sous les guirlandes. Nous composons le menu et la décoration avec vous.", ['Cocktail, dîner assis ou buffet', 'Décoration florale sur mesure', 'Piste de danse et DJ sur demande']),
          ('le-cabanon-dakar-30-table-evenement-reception.jpg', 'Table dressée pour un dîner privé', '10 à 40 invités', 'Anniversaires & dîners privés', "Une partie de la terrasse ou la salle rien que pour vous, un menu dégustation et un gâteau maison.", ['Menu dégustation en 4 ou 5 services', 'Gâteau et mignardises maison', 'Accord mets et vins']),
          ('le-cabanon-dakar-evenement-table-terrasse.jpg', 'Grande table dressée sur la terrasse couverte', '20 à 120 invités', "Entreprises & fins d'année", "Déjeuners d'équipe, séminaires, repas de fin d'année et lancements de produit, avec facture et devis en 48 h.", ['Formules déjeuner ou dîner', 'Écran et sonorisation sur demande', 'Facturation entreprise']),
-         ('le-cabanon-dakar-28-chef-buffet-terrasse.jpg', 'Le chef devant son buffet en terrasse', "Jusqu'à 150 invités", 'Cocktails dînatoires & buffets', "Pièces salées et sucrées, buffet de la mer, stations de cuisine en direct animées par le chef.", ['Buffet de la mer et du Sénégal', 'Bar à rhums arrangés', 'Animation culinaire en direct'])]
+         ('le-cabanon-dakar-28-chef-buffet-terrasse.jpg', 'Le chef devant son buffet en terrasse', "Jusqu'à 150 invités", 'Cocktails dînatoires & buffets', "Pièces salées et sucrées, buffet de la mer, stations de cuisine en direct animées par le chef.", ['Buffet de la mer et du Sénégal', 'Bar à cocktails', 'Animation culinaire en direct'])]
     formats = ''.join(f'<article class="format reveal"><div class="img"><img src="images/{i}" alt="{a}" loading="lazy"></div><div class="txt"><span class="cap">{c}</span><h3>{t}</h3><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in l)}</ul></div></article>' for i, a, c, t, d, l in F)
     body = page_hero('bg-evenement-jardin.jpg', 'Table de réception fleurie dans le jardin du Cabanon', 'Événements',
         'Privatisation et événements <em>en bord de mer</em>', "Mariages, anniversaires, dîners d'entreprise et fins d'année : la terrasse, la salle ou tout le Cabanon, avec un menu sur mesure et une équipe dédiée.",
@@ -905,7 +886,7 @@ def page_cabanon():
           <dt>Type</dt><dd>Restaurant gastronomique en bord de mer, bar et terrasse</dd>
           <dt>Cuisine</dt><dd>Créative, produits de la mer et du marché, grands plats du Sénégal</dd>
           <dt>Chef</dt><dd>Daniel Garibaldi {TBC}</dd>
-          <dt>Spécialités</dt><dd>Poisson grillé au feu de bois, langouste, thiéboudienne, pain perdu, rhums arrangés maison</dd>
+          <dt>Spécialités</dt><dd>Poisson grillé au feu de bois, langouste, thiéboudienne, pain perdu, cocktails maison</dd>
           <dt>Prix moyen</dt><dd>30 000 à 45 000 FCFA par personne, boissons comprises · formule du midi 15 000 FCFA {TBC}</dd>
           <dt>Horaires</dt><dd>Mardi au samedi, 12h – minuit · Dimanche, 12h – 20h · Fermé le lundi</dd>
           <dt>Adresse</dt><dd>Corniche des Almadies, Dakar, Sénégal · repère : pointe des Almadies {TBC} · <a href="{MAPS}">Itinéraire</a></dd>
@@ -945,7 +926,7 @@ def page_cabanon():
     <div class="features">
       <div class="reveal"><span class="num">01</span><h3>La terrasse</h3><p>Face à l'océan, sous les bougainvilliers. Les meilleures tables pour le coucher du soleil.</p></div>
       <div class="reveal"><span class="num">02</span><h3>La salle</h3><p>Ouverte sur le jardin, à l'abri du vent, pour les dîners plus calmes.</p></div>
-      <div class="reveal"><span class="num">03</span><h3>Le bar</h3><p>Le comptoir des rhums arrangés, pour un verre à l'heure dorée.</p></div>
+      <div class="reveal"><span class="num">03</span><h3>Le bar</h3><p>Le comptoir à cocktails, pour un verre à l'heure dorée.</p></div>
       <div class="reveal"><span class="num">04</span><h3>Les transats</h3><p>Pour prolonger le déjeuner face à la mer, un café à la main.</p></div>
     </div>
   </div>
@@ -956,7 +937,7 @@ def page_cabanon():
     <div class="stars">★★★★★</div>
     <span class="eyebrow" style="display:block;margin-top:16px;color:var(--texte-doux)">4,2/5 · 1 143 avis Google · 1er sur 30, SénéGuide</span>
     <blockquote>Ce que nos clients retiennent : la vue, le coucher de soleil, et le pain perdu.</blockquote>
-    <div class="themes"><span>Vue sur l'océan</span><span>Couchers de soleil</span><span>Service attentionné</span><span>Décor singulier</span><span>Pain perdu</span><span>Rhums arrangés</span></div>
+    <div class="themes"><span>Vue sur l'océan</span><span>Couchers de soleil</span><span>Service attentionné</span><span>Décor singulier</span><span>Pain perdu</span><span>Cocktails</span></div>
   </div>
 </section>
 
