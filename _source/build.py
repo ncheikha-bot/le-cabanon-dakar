@@ -547,7 +547,8 @@ def page_carte():
                 return [u[0] for u in used].index(f) + 1   # 0 = photo d'accueil
         return None
     for c in data.get('categories', []):
-        if c['id'] in hidden or DRINKS.search(c['name']): continue
+        if c['id'] in hidden: continue
+        drink = bool(DRINKS.search(c['name']))
         items = [i for i in c['items'] if (i.get('isAvailable') or grey) and i.get('price')]  # prix 0 = composant d'un menu
         if not items: continue
         cid = slugify(c['name']); title = c['name'].strip()
@@ -567,6 +568,9 @@ def page_carte():
             it = {"@type": "MenuItem", "name": name, "offers": {"@type": "Offer", "price": i['price'], "priceCurrency": "XOF"}}
             if desc: it["description"] = desc
             sch.append(it)
+        if drink and not any(n[0] == 'a-boire' for n in nav_items):   # les boissons, après la cuisine
+            sections.append('<div class="menu-part reveal" id="a-boire"><span class="eyebrow">L\'atelier du bar</span><h2><em>À boire</em></h2></div>')
+            nav_items.append(('a-boire', None))
         sections.append(cat(cid, esc(title), CAT_INTRO.get(title.lower(), ''), dishes, (first_photo[0], first_photo[1]) if first_photo else None))
         nav_items.append((cid, esc(title)))
         schema_secs.append({"@type": "MenuSection", "name": title, "hasMenuItem": sch})
@@ -575,7 +579,8 @@ def page_carte():
              og='le-cabanon-dakar-10-gambas-grillees.jpg', preload=['images/bg-gambas-large.jpg'],
              schema=[{"@context": "https://schema.org", "@type": "Menu", "name": "La carte du Cabanon", "inLanguage": "fr", "hasMenuSection": schema_secs}])
     prev = preview([('le-cabanon-dakar-pain-de-campagne.jpg', 'Pain cuit chaque matin')] + used)
-    nav = menu_nav(nav_items, 'Rubriques de la carte')
+    nav = '<nav class="menu-nav" aria-label="Rubriques de la carte"><span class="nav-part">À manger</span>' + ''.join(
+        '<span class="nav-part">À boire</span>' if n is None else f'<a href="#{i}">{n}</a>' for i, n in nav_items) + '</nav>'
     cats = ''.join(sections)
     body = page_hero('bg-gambas.jpg', 'Gambas grillées sur coulis de poivron, verre de vin blanc, servies au Cabanon', 'La carte',
         'La carte <em>du Cabanon</em>', "Une cuisine de la mer et du marché : petites assiettes à partager, grill, grands plats d'Afrique et desserts maison. Les prix sont en FCFA, service compris.",
