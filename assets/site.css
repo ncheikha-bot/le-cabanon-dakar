@@ -579,10 +579,11 @@ footer{border-top:1px solid rgba(201,164,108,.18)}
 .social-list svg{width:19px;height:19px}
 .social-fab.open .social-list{pointer-events:auto}
 .social-fab.open .social-list a{opacity:1;transform:none}
-.social-fab.open li:nth-child(4) a{transition-delay:0s}
-.social-fab.open li:nth-child(3) a{transition-delay:.05s}
-.social-fab.open li:nth-child(2) a{transition-delay:.1s}
-.social-fab.open li:nth-child(1) a{transition-delay:.15s}
+.social-fab.open li:nth-child(5) a{transition-delay:0s}
+.social-fab.open li:nth-child(4) a{transition-delay:.04s}
+.social-fab.open li:nth-child(3) a{transition-delay:.08s}
+.social-fab.open li:nth-child(2) a{transition-delay:.12s}
+.social-fab.open li:nth-child(1) a{transition-delay:.16s}
 
 /* ── Bandeau cookies discret ── */
 .cookie{position:fixed;left:24px;bottom:24px;z-index:69;max-width:360px;padding:16px 18px;border-radius:18px;color:#fff;font-size:13.5px;line-height:1.55;opacity:0;transform:translateY(16px);transition:opacity .5s,transform .6s cubic-bezier(.2,.7,.1,1)}
