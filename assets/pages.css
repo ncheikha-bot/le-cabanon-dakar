@@ -422,10 +422,10 @@ footer{border-top:1px solid rgba(201,164,108,.18)}
 
 /* ── Menu lunch (page Carte) ── */
 .lunch-card{margin:22px 0 20px;padding:20px 22px;border:1px solid rgba(201,164,108,.45);border-radius:14px;background:linear-gradient(135deg,rgba(201,164,108,.12),rgba(201,164,108,.03))}
-.lunch-card .eyebrow{display:block;margin-bottom:10px;color:var(--laiton)}
+.lunch-card .eyebrow{display:block;margin-bottom:10px}
 .lunch-card ul{list-style:none;margin:0;padding:0}
 .lunch-card li{display:flex;align-items:baseline;gap:12px;padding:9px 0;border-top:1px solid rgba(201,164,108,.25)}
 .lunch-card li:first-child{border-top:0}
 .lunch-card b{font-weight:600}
-.lunch-card .lp{margin-left:auto;white-space:nowrap;font:400 22px/1 var(--serif);color:var(--laiton)}
+.lunch-card .lp{margin-left:auto;white-space:nowrap;font:400 24px/1 var(--serif);color:#8A6A35}
 @media (max-width:560px){.lunch-card li{flex-wrap:wrap}.lunch-card .lp{margin-left:0;width:100%}}
