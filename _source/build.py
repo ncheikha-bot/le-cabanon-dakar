@@ -11,8 +11,10 @@ import json, os, re, urllib.parse, urllib.request
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SRC = os.path.join(ROOT, '_source')
 SITE = 'https://www.lecabanondakar.org'
-WA = 'https://wa.me/221000000000?text='
-TEL = 'tel:+221000000000'
+WA = 'https://wa.me/221781464141?text='
+WA_N = '+221 78 146 41 41'
+TEL_N = '+221 33 820 43 00'
+TEL = 'tel:+221338204300'
 MAPS = 'https://maps.google.com/?q=Le+Cabanon+Dakar'
 ORK = 'https://le-cabanon.orkestro.sn'
 TBC = '<span class="tbc">[à confirmer]</span>'
@@ -113,7 +115,7 @@ def footer(active):
       <p class="big">Réservez votre table <em style="color:var(--laiton-clair)">face à l'océan</em></p>
       <a class="btn btn-primary" href="{wa()}">{I_WA}Réserver sur WhatsApp</a>
     </div>
-    <div><h3>Le Cabanon Dakar</h3><p>Corniche des Almadies<br>Pointe des Almadies, Dakar, Sénégal<br><a href="{TEL}">+221 XX XXX XX XX</a><br><a href="{MAPS}">Itinéraire →</a></p></div>
+    <div><h3>Le Cabanon Dakar</h3><p>Corniche des Almadies<br>Pointe des Almadies, Dakar, Sénégal<br><a href="{TEL}">{TEL_N}</a><br>WhatsApp <a href="{wa()}">{WA_N}</a><br><a href="{MAPS}">Itinéraire →</a></p></div>
     <div><h3>Horaires</h3><ul><li>Mar – sam · 12h – minuit</li><li>Dimanche · 12h – 20h</li><li>Lundi · fermé</li></ul></div>
     <div class="nav-foot"><h3>Le site</h3><ul>{links}</ul></div>
     <div><h3>Suivre</h3><ul><li><a href="https://www.instagram.com/lecabanondakar/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.tiktok.com/@lecabanondakar" rel="noopener" target="_blank">TikTok</a></li><li><a href="https://www.facebook.com/lecabanondakar">Facebook</a></li><li><a href="https://www.tripadvisor.fr/Restaurant_Review-g293831-d14082560-Reviews-Le_Cabanon_Dakar-Dakar_Dakar_Region.html" rel="noopener" target="_blank">Tripadvisor</a></li><li><a href="{MAPS}">Google Maps</a></li></ul></div>
@@ -228,7 +230,7 @@ RESTAURANT = {
   "@context": "https://schema.org", "@type": "Restaurant", "name": "Le Cabanon Dakar", "url": SITE + '/',
   "image": SITE + "/images/le-cabanon-dakar-03-table-face-ocean.jpg",
   "servesCuisine": ["Cuisine créative", "Produits de la mer", "Produits locaux", "Cuisine sénégalaise"],
-  "priceRange": "$$$", "telephone": "+221 XX XXX XX XX",
+  "priceRange": "15 800 – 25 000 FCFA", "telephone": "+221338204300",
   "address": {"@type": "PostalAddress", "streetAddress": "Corniche des Almadies", "addressLocality": "Dakar", "addressCountry": "SN"},
   "geo": {"@type": "GeoCoordinates", "latitude": 14.7456, "longitude": -17.5250},
   "openingHoursSpecification": [
@@ -308,7 +310,7 @@ def page_index():
         <div class="img"><img src="images/le-cabanon-dakar-terrasse-parasols-palmiers.jpg" alt="Terrasse en bois du Cabanon, parasols et palmiers à l'heure du déjeuner" loading="lazy"></div>
         <div class="hour">12h – 16h</div>
         <h3>Le déjeuner</h3>
-        <p>Lumière blanche, brise de mer, produits du marché. La formule du midi pour les déjeuners d'affaires ou en famille.</p>
+        <p>Lumière blanche, brise de mer, produits du marché. Du mardi au vendredi, le menu lunch dès 12 800 FCFA, pour les déjeuners d'affaires ou en famille.</p>
       </article>
       <article class="moment reveal" style="transition-delay:.12s">
         <div class="img"><img src="images/coucher-soleil-6-table-gambas-rayons.jpg" alt="Gambas et table dressée face au coucher de soleil sur l'Atlantique, terrasse du Cabanon" loading="lazy"></div>
@@ -437,10 +439,10 @@ def page_index():
       <div class="fiche">
         <dl>
           <dt>Cuisine</dt><dd>Gastronomique et créative, produits locaux et de la mer</dd>
-          <dt>Prix moyen</dt><dd>30 000 à 45 000 FCFA par personne, boissons comprises {TBC}</dd>
+          <dt>Prix moyen</dt><dd>15 800 à 25 000 FCFA par personne, selon vos choix · menu lunch dès 12 800 FCFA</dd>
           <dt>Horaires</dt><dd>Mardi au samedi, 12h – minuit · Dimanche, 12h – 20h · Fermé le lundi</dd>
           <dt>Adresse</dt><dd>Corniche des Almadies, Dakar · <a href="{MAPS}">Itinéraire Google Maps</a></dd>
-          <dt>Réserver</dt><dd><a href="{wa()}">WhatsApp</a> ou téléphone, +221 XX XXX XX XX</dd>
+          <dt>Réserver</dt><dd><a href="{wa()}">WhatsApp {WA_N}</a> · téléphone <a href="{TEL}">{TEL_N}</a></dd>
         </dl>
       </div>
       <a class="btn btn-dark" href="le-cabanon.html" style="margin-top:26px">Toute la fiche du Cabanon</a>
@@ -457,8 +459,9 @@ def page_index():
 
 FAQ = [
   ("Comment réserver une table ?", "Par WhatsApp, en un message, ou par téléphone. Pour le coucher de soleil, réservez la table 45 minutes avant l'heure du coucher, affichée sur la page Réserver."),
-  ("Y a-t-il un parking ?", f"Oui, un parking est disponible devant le restaurant sur la Corniche des Almadies. {TBC}"),
-  ("Les enfants sont-ils les bienvenus ?", f"Oui, au déjeuner comme au dîner. Un menu enfant est proposé et un espace de jeu permet aux plus jeunes de patienter. {TBC}"),
+  ("Y a-t-il un parking ?", "Oui, le restaurant dispose d'un parking accessible sur la Corniche des Almadies."),
+  ("Les enfants sont-ils les bienvenus ?", "Bien sûr, au déjeuner comme au dîner. Le menu enfant, pour les moins de 12 ans, figure à la carte, rubrique Menus."),
+  ("Avez-vous un menu du midi ?", "Oui, du mardi au vendredi : entrée + plat ou plat + dessert à 12 800 FCFA, entrée + plat + dessert à 15 800 FCFA."),
   ("Peut-on privatiser le restaurant ?", "Oui, pour un anniversaire, un mariage ou un événement d'entreprise, en partie ou en totalité. Écrivez-nous pour un devis."),
   ("Avez-vous des plats végétariens ?", "Oui, plusieurs entrées et deux plats végétariens sont toujours à la carte. Signalez-nous aussi vos allergies : la cuisine adapte la plupart des plats."),
   ("Quels moyens de paiement acceptez-vous ?", f"Espèces, cartes bancaires, Wave et Orange Money. {TBC}"),
@@ -605,6 +608,13 @@ def page_carte():
     <div class="reveal">
       <p>Chaque matin, la cuisine choisit ce qui arrive des pirogues de Ngor et de Soumbédioune : <strong>thiof, capitaine, dorade, badèche, gambas</strong>. Les légumes viennent des maraîchers des Niayes, les fruits de Casamance, le pain sort de notre four.</p>
       <p>La carte suit donc la mer et les saisons. Ce que vous lisez ici est la base de la maison ; demandez l'ardoise du jour à votre serveur.</p>
+      <div class="lunch-card" id="menu-lunch">
+        <span class="eyebrow">Menu lunch · du mardi au vendredi</span>
+        <ul>
+          <li><b>Entrée + plat</b> ou <b>plat + dessert</b><span class="lp">12 800 FCFA</span></li>
+          <li><b>Entrée + plat + dessert</b><span class="lp">15 800 FCFA</span></li>
+        </ul>
+      </div>
       <p class="sync-note"><span class="dot"></span>Carte et prix mis à jour automatiquement depuis la caisse du restaurant.</p>
     </div>
   </div>
@@ -884,17 +894,18 @@ def page_cabanon():
         <dl>
           <dt>Type</dt><dd>Restaurant gastronomique en bord de mer, bar et terrasse</dd>
           <dt>Cuisine</dt><dd>Créative, produits de la mer et du marché, grands plats du Sénégal</dd>
-          <dt>Chef</dt><dd>Daniel Garibaldi {TBC}</dd>
+          <dt>Chef</dt><dd>Joshua Dobson</dd>
           <dt>Spécialités</dt><dd>Pêche du jour, gambas, thiébou dieune, pain perdu, cocktails maison</dd>
-          <dt>Prix moyen</dt><dd>30 000 à 45 000 FCFA par personne, boissons comprises · formule du midi 15 000 FCFA {TBC}</dd>
+          <dt>Prix moyen</dt><dd>15 800 à 25 000 FCFA par personne, selon vos choix</dd>
+          <dt>Menu lunch</dt><dd>Du mardi au vendredi · entrée + plat ou plat + dessert 12 800 FCFA · entrée + plat + dessert 15 800 FCFA</dd>
           <dt>Horaires</dt><dd>Mardi au samedi, 12h – minuit · Dimanche, 12h – 20h · Fermé le lundi</dd>
           <dt>Adresse</dt><dd>Corniche des Almadies, Dakar, Sénégal · repère : pointe des Almadies {TBC} · <a href="{MAPS}">Itinéraire</a></dd>
-          <dt>Parking</dt><dd>Parking devant le restaurant {TBC}</dd>
-          <dt>Réservation</dt><dd><a href="{wa()}">WhatsApp</a> ou téléphone, <a href="{TEL}">+221 XX XXX XX XX</a></dd>
+          <dt>Parking</dt><dd>Parking accessible sur place</dd>
+          <dt>Réservation</dt><dd><a href="{wa()}">WhatsApp {WA_N}</a> · téléphone <a href="{TEL}">{TEL_N}</a></dd>
           <dt>Capacité</dt><dd>Environ 90 couverts en terrasse, 40 en salle {TBC}</dd>
           <dt>Langues</dt><dd>Français, anglais, wolof</dd>
           <dt>Paiement</dt><dd>Espèces, cartes, Wave, Orange Money {TBC}</dd>
-          <dt>Familles</dt><dd>Menu enfant, espace de jeu {TBC}</dd>
+          <dt>Familles</dt><dd>Enfants bienvenus · menu enfant (moins de 12 ans) à la carte</dd>
         </dl>
       </div>
     </div>
@@ -997,8 +1008,8 @@ def page_reserver():
     </form>
     <div class="reveal">
       <div class="contact-list">
-        <a class="contact" href="{wa()}">{I_WA}<div><b>WhatsApp</b><span>Le plus rapide · +221 XX XXX XX XX</span></div></a>
-        <a class="contact" href="{TEL}">{I_TEL}<div><b>Appeler</b><span>Pendant les heures d'ouverture</span></div></a>
+        <a class="contact" href="{wa()}">{I_WA}<div><b>WhatsApp</b><span>Le plus rapide · {WA_N}</span></div></a>
+        <a class="contact" href="{TEL}">{I_TEL}<div><b>Appeler</b><span>{TEL_N} · pendant les heures d'ouverture</span></div></a>
         <a class="contact" href="{MAPS}">{I_PIN}<div><b>Itinéraire</b><span>Corniche des Almadies, Dakar</span></div></a>
         <a class="contact" href="mailto:contact@lecabanondakar.org">{I_MAIL}<div><b>E-mail</b><span>Pour les groupes et les devis {TBC}</span></div></a>
       </div>
@@ -1038,7 +1049,7 @@ def page_reserver():
     <div class="reveal">
       <div class="sec-head"><div><span class="eyebrow">Venir au Cabanon</span><h2>Sur la pointe <em>des Almadies</em></h2></div></div>
       <p style="color:var(--texte-doux);margin-bottom:16px">Le Cabanon se trouve sur la Corniche des Almadies, à l'extrémité ouest de Dakar, à environ 20 minutes du Plateau et 10 minutes de Ngor et de Ouakam, hors heures de pointe.</p>
-      <p style="color:var(--texte-doux);margin-bottom:16px">Repère : <strong>pointe des Almadies</strong>, côté océan {TBC}. Parking devant le restaurant {TBC}. Taxis et VTC déposent à l'entrée.</p>
+      <p style="color:var(--texte-doux);margin-bottom:16px">Repère : <strong>pointe des Almadies</strong>, côté océan {TBC}. Parking accessible sur place. Taxis et VTC déposent à l'entrée.</p>
       <a class="btn btn-dark" href="{MAPS}">Ouvrir dans Google Maps</a>
     </div>
     <div class="map reveal"><iframe title="Le Cabanon Dakar sur Google Maps" src="https://maps.google.com/maps?q=Le%20Cabanon%20Dakar%20Almadies&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>

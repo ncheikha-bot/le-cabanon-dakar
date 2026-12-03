@@ -14,22 +14,22 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Calamar frits",
+     "name": "Calamar frit",
      "optionGroups": [],
      "price": 3400,
      "tags": []
     },
     {
      "allergens": [],
-     "description": "Ceviché Daurade",
+     "description": "Ceviché de poisson",
      "happyHour": null,
-     "id": "m0104e20a5470c735e449deab",
+     "id": "m6fca4858c0dd6997df1dc70f",
      "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/7f462b3e-19b4-4cbd-a5e4-eaf0d25bfacb.jpg",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/d3458e15-d53f-440c-9ac0-e0bcae476053.jpg",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Ceviché Daurade",
+     "name": "Ceviche de Badèche",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -57,15 +57,15 @@
     },
     {
      "allergens": [],
-     "description": "Ceviché de poisson",
+     "description": "Ceviché Daurade",
      "happyHour": null,
-     "id": "m6fca4858c0dd6997df1dc70f",
+     "id": "m0104e20a5470c735e449deab",
      "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/d3458e15-d53f-440c-9ac0-e0bcae476053.jpg",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/7f462b3e-19b4-4cbd-a5e4-eaf0d25bfacb.jpg",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Ceviché de Badéche",
+     "name": "Ceviche de Daurade",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -101,7 +101,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Céviché Thon",
+     "name": "Ceviche de Thon",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -167,7 +167,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Coleslaw Asiatique au Gambas",
+     "name": "Coleslaw Asiatique aux Gambas",
      "optionGroups": [],
      "price": 9600,
      "tags": []
@@ -197,7 +197,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Crudo Badéche",
+     "name": "Crudo de Badèche",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -233,7 +233,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Crudo Daurade",
+     "name": "Crudo de Daurade",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -269,7 +269,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Crudo thon",
+     "name": "Crudo de Thon",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -320,7 +320,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Hummus au Poivron Roti",
+     "name": "Hummus au Poivron Rôti",
      "optionGroups": [],
      "price": 2900,
      "tags": []
@@ -335,7 +335,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Médaillon Lotte grillée,Salsa fruits",
+     "name": "Médaillon Lotte grillée,Salsa de Fruits Exotiques",
      "optionGroups": [],
      "price": 8800,
      "tags": []
@@ -365,7 +365,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Poulpe Grillée Mariné",
+     "name": "Poulpe Grillé Mariné",
      "optionGroups": [],
      "price": 3400,
      "tags": []
@@ -380,7 +380,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Préssé Agneau, YAOURT",
+     "name": "Pressé d'Épaule d'Agneau, condiment Yahourt",
      "optionGroups": [],
      "price": 13800,
      "tags": []
@@ -405,12 +405,12 @@
      "description": "Salade de Poulpe, Vinaigrette aux agrumes et Maad",
      "happyHour": null,
      "id": "mf3df418ad45f505ce78e2a0c",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/1742f55e-63c5-4ff4-bd78-8f044ffb061b.jpg",
+     "imageSource": "AI_ENHANCED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/284388a8-f238-4d5b-a7f6-922827171e5b.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Salade de Poulpe, Vinaigrette aux agrumes et Maad",
+     "name": "Salade de Poulpe, Vinaigrette aux Agrumes et Maad",
      "optionGroups": [],
      "price": 8900,
      "tags": []
@@ -425,7 +425,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Salade de Quinoa aux Agrumes",
+     "name": "Salade de Quinoa aux Agrumes façon Poke",
      "optionGroups": [],
      "price": 8900,
      "tags": []
@@ -440,7 +440,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Saucisse Séche Maison",
+     "name": "Saucisse Sèche Maison",
      "optionGroups": [],
      "price": 2900,
      "tags": []
@@ -547,7 +547,7 @@
     },
     {
      "allergens": [],
-     "description": "Thiéré poulet",
+     "description": "Thiébou Dieune",
      "happyHour": null,
      "id": "me251d75e18a9c8703990869f",
      "imageSource": "AI_ENHANCED",
@@ -644,7 +644,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Entrecote Black Angus",
+     "name": "Entrecôte Black Angus",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -748,7 +748,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Filet de boeuf du brésil",
+     "name": "Filet de Bœuf du Brésil",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -958,7 +958,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Gambas Grillées Plat",
+     "name": "Gambas Grillées",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -1031,7 +1031,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Pêche du jour au four de bois",
+     "name": "Pêche du jour au four à bois",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -1083,7 +1083,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Pêche du jour Badeche au four de bois",
+     "name": "Pêche du jour Badèche au four à bois",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -1135,7 +1135,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Pêche du jour Daurade au four de bois",
+     "name": "Pêche du jour Daurade au four à bois",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -1187,7 +1187,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Piéce de Cochon",
+     "name": "Pièce de Cochon",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -1447,7 +1447,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Thiof au four de bois",
+     "name": "Thiof au four à bois",
      "optionGroups": [
       {
        "maxSelect": 1,
@@ -1515,6 +1515,78 @@
       }
      ],
      "price": 22800,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": null,
+     "happyHour": null,
+     "id": "cmx4uagvo01l3paxmbqz5kss7",
+     "imageSource": null,
+     "imageUrl": null,
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "AUSTRALIAN ENTRECOTE ANGUS",
+     "optionGroups": [
+      {
+       "maxSelect": 2,
+       "minSelect": 1,
+       "name": "GARNITURE",
+       "options": [
+        {
+         "name": "FRITE",
+         "priceDelta": 0
+        },
+        {
+         "name": "PUREE",
+         "priceDelta": 0
+        },
+        {
+         "name": "LEGUME",
+         "priceDelta": 0
+        },
+        {
+         "name": "ALLOCO",
+         "priceDelta": 0
+        },
+        {
+         "name": "RIZ",
+         "priceDelta": 0
+        },
+        {
+         "name": "MIX DE LEGUME",
+         "priceDelta": 0
+        }
+       ],
+       "required": true
+      },
+      {
+       "maxSelect": 1,
+       "minSelect": 0,
+       "name": "SAUCE",
+       "options": [
+        {
+         "name": "SAUCE POIVRE",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE CHAMPIGNON",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE BEARNAISE",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE VIERGE",
+         "priceDelta": 0
+        }
+       ],
+       "required": false
+      }
+     ],
+     "price": 39900,
      "tags": []
     }
    ],
@@ -1616,8 +1688,8 @@
      "description": "Paëlla A Partager pour 2",
      "happyHour": null,
      "id": "m37f432c240b8f4ef4488d8c4",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/1cbe77e0-322b-438d-9c59-23a440d8797c.jpg",
+     "imageSource": "AI_ENHANCED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/d80630ba-fd80-47bb-b22a-fd043f050c33.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -1709,7 +1781,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Assiette de Fruits Frais Maison",
+     "name": "Assiette de Fruits Frais de Saison",
      "optionGroups": [],
      "price": 7600,
      "tags": []
@@ -1724,7 +1796,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Coupe de Glace ou Sorbet Maison( 2 BOULES)",
+     "name": "Coupe de Glace ou Sorbet Maison (2 boules)",
      "optionGroups": [
       {
        "maxSelect": 2,
@@ -1750,6 +1822,14 @@
         {
          "name": "SORBET MANGUE",
          "priceDelta": 0
+        },
+        {
+         "name": "SORBET FRAMBOISE",
+         "priceDelta": 0
+        },
+        {
+         "name": "Glace Caramel",
+         "priceDelta": 0
         }
        ],
        "required": true
@@ -1771,7 +1851,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Crémé Brulée",
+     "name": "Crème Brûlée",
      "optionGroups": [],
      "price": 8400,
      "tags": []
@@ -1826,7 +1906,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Mousse au Chocolat,Granola & Sorbet Framboise",
+     "name": "Mousse au Chocolat, Granola & Sorbet Framboise",
      "optionGroups": [],
      "price": 7600,
      "tags": []
@@ -1845,7 +1925,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Profitéroles",
+     "name": "Profiteroles",
      "optionGroups": [],
      "price": 7500,
      "tags": []
@@ -1911,7 +1991,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Thiakry ( Mil, Yaourt)",
+     "name": "Thiakry (Mil, Yaourt)",
      "optionGroups": [],
      "price": 4500,
      "tags": []
@@ -1930,7 +2010,7 @@
      "isAvailable": false,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "CREPE ENFANT",
+     "name": "Crêpe Enfant",
      "optionGroups": [],
      "price": 0,
      "tags": []
@@ -2111,7 +2191,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Sauce éxotique",
+     "name": "Sauce exotique",
      "optionGroups": [],
      "price": 2000,
      "tags": []
@@ -2288,7 +2368,7 @@
        "name": "Attaya"
       }
      ],
-     "name": "Lunch'on (E-P-D)",
+     "name": "Menu Lunch (E-P-D)",
      "optionGroups": [],
      "price": 15800,
      "tags": []
@@ -2412,7 +2492,7 @@
        "optional": true
       }
      ],
-     "name": "Lunch'on ( E-P ou P-D)",
+     "name": "Menu Lunch (E-P ou P-D)",
      "optionGroups": [],
      "price": 12800,
      "tags": []
@@ -2539,7 +2619,7 @@
        "name": "Boisson"
       }
      ],
-     "name": "Menu enfants",
+     "name": "Menu Kids",
      "optionGroups": [],
      "price": 9500,
      "tags": []
@@ -2811,8 +2891,8 @@
      "description": "Grog sans alcool",
      "happyHour": null,
      "id": "cmx22kha2018zpabxm6xrkrnq",
-     "imageSource": null,
-     "imageUrl": null,
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/f86abfa4-64e5-44ab-95ca-c135c6589e46.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -3200,8 +3280,8 @@
      "description": "Champagne Brut",
      "happyHour": null,
      "id": "cmx0ftrgm0572pamm09142p3i",
-     "imageSource": null,
-     "imageUrl": null,
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/b0c86a68-8087-4ca2-a351-df6fc25d6e0d.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -3260,8 +3340,8 @@
      "description": "Champagne Brut Millésimé",
      "happyHour": null,
      "id": "cmwzb4mx6024epaqespr288vg",
-     "imageSource": null,
-     "imageUrl": null,
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/43cfb7c3-d8fb-4df9-a0cd-9e4b5de507c6.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -3320,12 +3400,12 @@
      "description": "Champagne Rosé",
      "happyHour": null,
      "id": "cmx0fwv5n058opammv29x7zs2",
-     "imageSource": null,
-     "imageUrl": null,
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/95c5b7a6-9f64-4bc2-8c47-93f9ab8d0653.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Hervé Dubois - Grand Cru",
+     "name": "Hervé Dubois rosé - Grand Cru",
      "optionGroups": [],
      "price": 95000,
      "tags": []
@@ -3544,7 +3624,7 @@
      "menuCourses": [],
      "name": "V.v Petits Clément rosé",
      "optionGroups": [],
-     "price": 5400,
+     "price": 5600,
      "tags": []
     },
     {
@@ -3589,7 +3669,7 @@
      "menuCourses": [],
      "name": "V.v Petit Clément rouge",
      "optionGroups": [],
-     "price": 5400,
+     "price": 5600,
      "tags": []
     },
     {
@@ -3694,8 +3774,8 @@
      "description": "Tortue - Vignoble Uby",
      "happyHour": null,
      "id": "meaf8c1b85cfe9386f83499de",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/fd0e8a64-3fe8-40ab-b5b9-5cd232400296.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/28b2c3a4-6b99-43bd-9029-f6fb11152583.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -3829,8 +3909,8 @@
      "description": "Menetou-Salon - Domaine de l'Ermitage 2020/23",
      "happyHour": null,
      "id": "mea680f79ddf4bfe2fab67cfa",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/2959fdb4-2ecb-41f0-8772-d852e55b6b53.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/0e5bf1f2-d658-45bf-b6a9-d6f95118b2bc.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -3844,8 +3924,8 @@
      "description": "Sancerre\"Les Demoiselles\" 2018/19",
      "happyHour": null,
      "id": "m3fcd9a84e63a7064ec5a3ec3",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/c1946797-c7a4-4593-96eb-3830e87989c6.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/e088f3fc-a23d-43c6-b081-51aa881ffc0a.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -3979,8 +4059,8 @@
      "description": "Millésime 2018 - Principalement issu des jeunes vignes du légendaire Beaucastel !\nRobe rouge cerise aux reflets empourprés. Superbe nez flamboyant et exotique.",
      "happyHour": null,
      "id": "cmx0gpqzr05dhpamme57738sy",
-     "imageSource": null,
-     "imageUrl": null,
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/081e052a-eeea-4996-9ac1-a15d1f4891f5.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -3994,8 +4074,8 @@
      "description": "Châteaunneuf du Pape\" Les Chorégies\" - Clos de l'Oratoire 2015",
      "happyHour": null,
      "id": "md3c42455c0c746b6d1c7d8c2",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/ef1e4398-075d-4565-bafc-22e27b53f179.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/dc65d7e7-80e7-4f0f-82bb-874e4071ca70.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -4054,8 +4134,8 @@
      "description": "Mâcon - Terres Secrétes Réserve Vigneron",
      "happyHour": null,
      "id": "md9e55b4b0cd7ec7863824330",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/e64f0dce-0e8c-40b5-9dc7-45efe68ef1d7.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/70fc9869-cfb0-46db-bbf5-ef435b4b8509.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -4144,8 +4224,8 @@
      "description": "Château Haut-Bessac 2022",
      "happyHour": null,
      "id": "m11a7fd70b521b4d99ed755e8",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/9e64c025-b30b-4f3e-bdcd-7da25cb1db74.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/f56c2707-1450-4203-b103-b5d4144512ce.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -4721,8 +4801,8 @@
      "description": "Grand Cru Classé de Graves\nFruits jaunes, poires, buis, pointe épicée miellée.",
      "happyHour": null,
      "id": "m6989391dbc8cf7070b29cae1",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/51e14867-3c2b-41be-b867-70accf02e57a.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/3cea47f9-84b2-4bba-98ca-b9bf70952e48.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -4976,8 +5056,8 @@
      "description": "Laudun-Domaine Pélaquié",
      "happyHour": null,
      "id": "mf0ffbeeb0dbd7e518aba9cb8",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/1e858fdc-e821-4489-a478-3581a6d65843.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/7827c394-b582-4d6a-91b5-e9023292ed4a.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -4991,8 +5071,8 @@
      "description": "Cairanne\"Les Travers\"",
      "happyHour": null,
      "id": "me4129bee8bf395d9dd95a103",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/48c7da18-e67d-493e-bc26-37be9b91c9ab.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/26feefcc-83f8-4d2f-9a85-fca1ea1fb996.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -5111,8 +5191,8 @@
      "description": "Caprice d'Amélie-Jean Dellac",
      "happyHour": null,
      "id": "m9d73514c10093bda185a3164",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/7ecf4164-2d7d-4b73-979c-e1cd1e30bbc6.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/b35d9ce1-0344-4665-b848-620901fd1a74.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -5216,8 +5296,8 @@
      "description": "Escudo Rojo - Baron Philippe de Rothschild",
      "happyHour": null,
      "id": "md1449f3f673acec49dac9aca",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/2f4c4ce2-5948-4ae1-9f7c-2efce5c73082.jpg",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/c658fa77-a684-46de-81cc-688b044151af.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -5283,8 +5363,8 @@
      "description": "Tortue - Vignoble Uby''4 Cépages''",
      "happyHour": null,
      "id": "mbc5ef54d954d6248013f011a",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/aff36e06-ad66-448d-8eff-c8baf5a5b9e1.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/d3bfcb03-3b69-45a6-a92a-db5a660c0b09.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -5313,8 +5393,8 @@
      "description": "Les Fées Nature - Bio La Bastide de Levis",
      "happyHour": null,
      "id": "m68c7fc275d6a89905c226835",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/4bd638f6-1d7c-4faa-ba71-49b97d30f1c8.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/4e661c72-fd77-475a-8a4b-e491fb1cdca1.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -5328,8 +5408,8 @@
      "description": "Galets Bandol",
      "happyHour": null,
      "id": "mb2276adabce4533be3b43d58",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/27d3c4c9-fe1e-4841-8db4-2b0ee8d325a8.png",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/8679fe78-7e49-4248-902e-e3245c561ca3.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -5403,8 +5483,8 @@
      "description": "Bourgueil - Domaine Audebert et Fils",
      "happyHour": null,
      "id": "m9e039a371aeb906735c4ce6e",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/46ce3676-37c0-40ae-81d5-a9402e617a04.jpg",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/2180e3fe-b90f-4ab6-86f5-5559b1560e0c.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -5418,8 +5498,8 @@
      "description": "Tavel \"Les Mésillons\"",
      "happyHour": null,
      "id": "m447547a022ef25dc3694dc08",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/9239cc69-574c-46c8-8f93-c123ab1baed2.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/714fa709-d72a-4c66-a2c3-6095a5e45687.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -8473,21 +8553,6 @@
    "items": [
     {
      "allergens": [],
-     "description": "Attaya",
-     "happyHour": null,
-     "id": "m404a79b7709832482ac152b2",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/5514491f-0b0d-4182-bb59-475728406215.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Attaya",
-     "optionGroups": [],
-     "price": 1000,
-     "tags": []
-    },
-    {
-     "allergens": [],
      "description": "Café Extra du Cabanon",
      "happyHour": null,
      "id": "ma6817dda3c180f1d205d2657",
@@ -8499,6 +8564,66 @@
      "name": "Café Extra du Cabanon",
      "optionGroups": [],
      "price": 4600,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Expresso",
+     "happyHour": null,
+     "id": "mc62758e354a34b28a3924c1d",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/52812bd5-237e-47ad-b3b4-42e9f3157fc0.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Expresso",
+     "optionGroups": [],
+     "price": 2900,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Double Expresso",
+     "happyHour": null,
+     "id": "me871b9457b5ee0039449f780",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/47bfc51c-6a75-4c80-ab15-a1335228e204.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Double Expresso",
+     "optionGroups": [],
+     "price": 3800,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Café Allongé",
+     "happyHour": null,
+     "id": "cmx4lm8h200g5pajxlv9xzwjy",
+     "imageSource": null,
+     "imageUrl": null,
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Café Allongé",
+     "optionGroups": [],
+     "price": 2900,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Ristretto",
+     "happyHour": null,
+     "id": "m640965811973f925ef2f888b",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/fa51f287-e30a-4ad7-97df-d07951a8cad9.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Ristretto",
+     "optionGroups": [],
+     "price": 2900,
      "tags": []
     },
     {
@@ -8563,96 +8688,6 @@
     },
     {
      "allergens": [],
-     "description": "Double Expresso",
-     "happyHour": null,
-     "id": "me871b9457b5ee0039449f780",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/47bfc51c-6a75-4c80-ab15-a1335228e204.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Double Expresso",
-     "optionGroups": [],
-     "price": 3800,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": "Expresso",
-     "happyHour": null,
-     "id": "mc62758e354a34b28a3924c1d",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/52812bd5-237e-47ad-b3b4-42e9f3157fc0.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Expresso",
-     "optionGroups": [],
-     "price": 2900,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": "Cognac",
-     "happyHour": null,
-     "id": "m4976e5818e4ea99eea7aacd2",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/634e33b9-2359-4f3e-9261-28f176e999c6.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "French Coffee",
-     "optionGroups": [],
-     "price": 8500,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": "Infusions BIO du Jardin",
-     "happyHour": null,
-     "id": "m8cf0237a1fd156e0b4e1a307",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/a1fd44bd-c7c9-4fd4-848f-4d1fe90db494.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Infusions BIO du Jardin",
-     "optionGroups": [],
-     "price": 2700,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": "Whisky",
-     "happyHour": null,
-     "id": "m08324a37b5f667fe31e2d440",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/869ebd11-c027-4120-8c33-785611fe3d9f.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Irish Coffee",
-     "optionGroups": [],
-     "price": 8500,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": "Ristretto",
-     "happyHour": null,
-     "id": "m640965811973f925ef2f888b",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/fa51f287-e30a-4ad7-97df-d07951a8cad9.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Ristretto",
-     "optionGroups": [],
-     "price": 2900,
-     "tags": []
-    },
-    {
-     "allergens": [],
      "description": "Thé et Infusions",
      "happyHour": null,
      "id": "m4112bfba9f5ba3723c3e576f",
@@ -8701,6 +8736,66 @@
       }
      ],
      "price": 2500,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Infusions BIO du Jardin",
+     "happyHour": null,
+     "id": "m8cf0237a1fd156e0b4e1a307",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/a1fd44bd-c7c9-4fd4-848f-4d1fe90db494.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Infusions BIO du Jardin",
+     "optionGroups": [],
+     "price": 2700,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Attaya",
+     "happyHour": null,
+     "id": "m404a79b7709832482ac152b2",
+     "imageSource": "AI_ENHANCED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/5514491f-0b0d-4182-bb59-475728406215.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Attaya",
+     "optionGroups": [],
+     "price": 1000,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Whisky",
+     "happyHour": null,
+     "id": "m08324a37b5f667fe31e2d440",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/869ebd11-c027-4120-8c33-785611fe3d9f.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Irish Coffee",
+     "optionGroups": [],
+     "price": 8500,
+     "tags": []
+    },
+    {
+     "allergens": [],
+     "description": "Cognac",
+     "happyHour": null,
+     "id": "m4976e5818e4ea99eea7aacd2",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/634e33b9-2359-4f3e-9261-28f176e999c6.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "French Coffee",
+     "optionGroups": [],
+     "price": 8500,
      "tags": []
     }
    ],
