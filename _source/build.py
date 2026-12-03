@@ -1014,7 +1014,7 @@ def page_reserver():
         <a class="contact" href="mailto:contact@lecabanondakar.org">{I_MAIL}<div><b>E-mail</b><span>Pour les groupes et les devis {TBC}</span></div></a>
       </div>
       <div class="sun-card compact" data-sun>
-        <div class="sun-art" aria-hidden="true"><span class="sun"></span><span class="sea"></span></div>
+        <div class="sun-art" aria-hidden="true"><img src="images/coucher-soleil-carte-320.jpg" alt="" width="320" height="320" loading="lazy"></div>
         <div class="sun-txt">
           <span class="sun-when" data-sun-when>Ce soir à Dakar</span>
           <p class="sun-time"><span data-sun-time>—</span><small>coucher du soleil</small></p>
