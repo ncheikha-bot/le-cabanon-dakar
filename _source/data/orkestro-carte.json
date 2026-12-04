@@ -5,8 +5,11 @@
    "id": "cmwm7a16309h9pagw9hvmde71",
    "items": [
     {
-     "allergens": [],
-     "description": "Calamar frits",
+     "allergens": [
+      "mollusques",
+      "gluten (panure probable)"
+     ],
+     "description": "Anneaux et tentacules de calamar frits, dorés et croustillants, à picorer en petite assiette ou à partager en début de repas.",
      "happyHour": null,
      "id": "m8eeca48327da154c02a6fbaf",
      "imageSource": "AI_ENHANCED",
@@ -17,11 +20,18 @@
      "name": "Calamar frit",
      "optionGroups": [],
      "price": 3400,
-     "tags": []
+     "tags": [
+      "fruits de mer",
+      "frit",
+      "à partager",
+      "entrée"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Ceviché de poisson",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Dés de badèche crue marinés façon ceviche, servis dans leur marinade et garnis d'oignon émincé et de jeunes pousses. Une petite assiette fraîche à partager.",
      "happyHour": null,
      "id": "m6fca4858c0dd6997df1dc70f",
      "imageSource": "UPLOAD",
@@ -53,11 +63,19 @@
       }
      ],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "poisson",
+      "cru",
+      "frais",
+      "entrée",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Ceviché Daurade",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Daurade crue taillée en dés et marinée façon ceviche, servie fraîche avec herbes et oignon rouge. Une petite assiette vive et légère pour ouvrir l'appétit.",
      "happyHour": null,
      "id": "m0104e20a5470c735e449deab",
      "imageSource": "UPLOAD",
@@ -89,11 +107,19 @@
       }
      ],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "poisson",
+      "cru",
+      "frais",
+      "léger",
+      "entrée"
+     ]
     },
     {
-     "allergens": [],
-     "description": null,
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Dés de thon cru marinés façon ceviche, relevés d'oignon rouge, de piment et de coriandre fraîche, avec des cubes de mangue pour une touche sucrée.",
      "happyHour": null,
      "id": "m64ca2949129e33c4106c4b10",
      "imageSource": "AI_ENHANCED",
@@ -125,11 +151,18 @@
       }
      ],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "poisson cru",
+      "frais",
+      "entrée",
+      "relevé"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chorizo Maison",
+     "allergens": [
+      "moutarde"
+     ],
+     "description": "Fines tranches de chorizo maison servies sur planche en bois, accompagnées d'un cornichon. Idéal à partager à l'apéritif.",
      "happyHour": null,
      "id": "md5add9b78cff2f2c546916a7",
      "imageSource": "AI_ENHANCED",
@@ -140,11 +173,19 @@
      "name": "Chorizo Maison",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "charcuterie",
+      "à partager",
+      "apéritif",
+      "porc",
+      "épicé"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Coleslaw Asiatique au Boeuf",
+     "allergens": [
+      "arachides"
+     ],
+     "description": "Un coleslaw croquant façon asiatique, chou et carottes en julienne relevés d'une touche de coriandre, servi avec du bœuf. Une petite assiette fraîche et colorée à partager... ou pas.",
      "happyHour": null,
      "id": "m66805e313c481c7920cf6359",
      "imageSource": "AI_ENHANCED",
@@ -155,11 +196,20 @@
      "name": "Coleslaw Asiatique au Boeuf",
      "optionGroups": [],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "salade",
+      "bœuf",
+      "asiatique",
+      "croquant",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Coleslaw Asiatique au Gambas",
+     "allergens": [
+      "crustacés",
+      "sésame"
+     ],
+     "description": "Un coleslaw croquant de chou rouge et vert et de carottes, assaisonné à l'asiatique, garni de gambas saisies et parsemé de graines de sésame.",
      "happyHour": null,
      "id": "m98666e0e81e0dd0749a49eca",
      "imageSource": "AI_ENHANCED",
@@ -170,11 +220,20 @@
      "name": "Coleslaw Asiatique aux Gambas",
      "optionGroups": [],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "gambas",
+      "salade",
+      "asiatique",
+      "fruits de mer",
+      "croquant"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Croustillant d'Aubergine au Miso",
+     "allergens": [
+      "soja",
+      "gluten"
+     ],
+     "description": "Tranches d'aubergine en chapelure dorée et croustillante, servies sur une sauce au miso et garnies de jeunes pousses. Une petite assiette à partager ou à savourer seul.",
      "happyHour": null,
      "id": "mf5d3946c40fe3db8b6c57fba",
      "imageSource": "UPLOAD",
@@ -185,11 +244,19 @@
      "name": "Croustillant d'Aubergine au Miso",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "végétarien",
+      "croustillant",
+      "miso",
+      "à partager",
+      "pané"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Crudo Badéche",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Fines tranches de badèche crue servies dans une sauce crémeuse, relevées de rondelles d'oignon rouge, de câpres frites et de jeunes pousses, avec un filet d'huile d'olive.",
      "happyHour": null,
      "id": "mb31e634255f2a7075a3791bc",
      "imageSource": "AI_ENHANCED",
@@ -221,11 +288,18 @@
       }
      ],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "poisson cru",
+      "crudo",
+      "entrée",
+      "poisson"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Crudo Daurade",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Fines tranches de daurade crue nappées d'huile d'olive, relevées de suprêmes d'agrumes et de jeunes pousses. Une petite assiette fraîche et légère à partager.",
      "happyHour": null,
      "id": "m162e42ef0e5a4bfdc99134cf",
      "imageSource": "AI_ENHANCED",
@@ -257,11 +331,19 @@
       }
      ],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "poisson cru",
+      "daurade",
+      "frais",
+      "léger",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": null,
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Fines tranches de thon cru nappées d'huile d'olive, parsemées de grains de grenade, d'oignon vert et d'herbes fraîches, avec une touche de citron.",
      "happyHour": null,
      "id": "m0459c9bb1f579aec7c9fd32a",
      "imageSource": "AI_ENHANCED",
@@ -293,11 +375,19 @@
       }
      ],
      "price": 9600,
-     "tags": []
+     "tags": [
+      "poisson cru",
+      "thon",
+      "frais",
+      "entrée",
+      "sans gluten"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Gambas Grillée Marinée",
+     "allergens": [
+      "crustacés"
+     ],
+     "description": "Des gambas marinées puis grillées, servies entières avec leur carapace pour garder tout leur jus. Une petite assiette à partager, idéale pour ouvrir le repas.",
      "happyHour": null,
      "id": "m35bfd1f1e5d20de24995eb2d",
      "imageSource": "AI_ENHANCED",
@@ -308,11 +398,19 @@
      "name": "Gambas Grillée Marinée",
      "optionGroups": [],
      "price": 3400,
-     "tags": []
+     "tags": [
+      "fruits de mer",
+      "grillé",
+      "mariné",
+      "à partager",
+      "petite assiette"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Hummus au Poivron Roti",
+     "allergens": [
+      "sésame"
+     ],
+     "description": "Une purée de pois chiches onctueuse relevée de poivron rôti, servie avec un filet d'huile d'olive. Une petite assiette colorée, idéale à partager.",
      "happyHour": null,
      "id": "m45994a2cf0f53574bf161004",
      "imageSource": "AI_ENHANCED",
@@ -323,11 +421,18 @@
      "name": "Hummus au Poivron Rôti",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "végétarien",
+      "à partager",
+      "mezze",
+      "pois chiches"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Médaillon Lotte grillée,Salsa fruits",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Médaillons de lotte grillés, chair blanche et fondante, accompagnés d'une salsa de fruits exotiques pour une touche fraîche et acidulée.",
      "happyHour": null,
      "id": "maa0a5e05a14c91d27cd64711",
      "imageSource": "AI_ENHANCED",
@@ -338,11 +443,16 @@
      "name": "Médaillon Lotte grillée,Salsa de Fruits Exotiques",
      "optionGroups": [],
      "price": 8800,
-     "tags": []
+     "tags": [
+      "poisson",
+      "grillé",
+      "fruits exotiques",
+      "petite assiette"
+     ]
     },
     {
      "allergens": [],
-     "description": "Olives du Maroc",
+     "description": "Un bol d'olives vertes, violettes et noires du Maroc, à picorer en début de repas ou à partager à l'apéritif.",
      "happyHour": null,
      "id": "m046bbc2ddb8853bf0f724fcb",
      "imageSource": "AI_GENERATED",
@@ -353,11 +463,19 @@
      "name": "Olives du Maroc",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "végétarien",
+      "vegan",
+      "à partager",
+      "apéritif",
+      "Maroc"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Poulpe Grillée Mariné",
+     "allergens": [
+      "mollusques"
+     ],
+     "description": "Morceaux de poulpe marinés puis grillés, à la peau caramélisée et à la chair tendre, servis avec quartiers de citron et persil frais. Une petite assiette iodée à partager.",
      "happyHour": null,
      "id": "me20b6219fb0462f5faae0a6e",
      "imageSource": "AI_ENHANCED",
@@ -368,11 +486,19 @@
      "name": "Poulpe Grillé Mariné",
      "optionGroups": [],
      "price": 3400,
-     "tags": []
+     "tags": [
+      "poulpe",
+      "grillé",
+      "fruits de mer",
+      "à partager",
+      "petite assiette"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Préssé Agneau, YAOURT",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Épaule d'agneau pressée, servie en cubes fondants nappés d'un jus brun, accompagnée d'un condiment au yaourt pour une touche fraîche et acidulée.",
      "happyHour": null,
      "id": "m8636e99b1b43cf1a1839ac95",
      "imageSource": "AI_ENHANCED",
@@ -383,11 +509,21 @@
      "name": "Pressé d'Épaule d'Agneau, condiment Yahourt",
      "optionGroups": [],
      "price": 13800,
-     "tags": []
+     "tags": [
+      "agneau",
+      "petite assiette",
+      "viande",
+      "yaourt"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Salade Caesar au Poulet",
+     "allergens": [
+      "gluten",
+      "lait",
+      "œuf",
+      "poisson"
+     ],
+     "description": "Laitue croquante, émincé de poulet grillé aux notes poivrées, croûtons dorés et copeaux de fromage râpé, le tout enrobé de sauce Caesar.",
      "happyHour": null,
      "id": "m8b252b7d3517aa9dba60cad9",
      "imageSource": "AI_ENHANCED",
@@ -398,11 +534,18 @@
      "name": "Salade Caesar au Poulet",
      "optionGroups": [],
      "price": 13800,
-     "tags": []
+     "tags": [
+      "salade",
+      "poulet",
+      "grillé",
+      "classique"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Salade de Poulpe, Vinaigrette aux agrumes et Maad",
+     "allergens": [
+      "mollusques"
+     ],
+     "description": "Morceaux de poulpe tendres sur salade croquante, relevés d'une vinaigrette aux agrumes et de maad, fruit sauvage acidulé d'Afrique de l'Ouest.",
      "happyHour": null,
      "id": "mf3df418ad45f505ce78e2a0c",
      "imageSource": "AI_ENHANCED",
@@ -413,11 +556,19 @@
      "name": "Salade de Poulpe, Vinaigrette aux Agrumes et Maad",
      "optionGroups": [],
      "price": 8900,
-     "tags": []
+     "tags": [
+      "fruits de mer",
+      "salade",
+      "poulpe",
+      "agrumes",
+      "saveurs locales"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Salade de Quinoa aux Agrumes",
+     "allergens": [
+      "fruits à coque (amandes)"
+     ],
+     "description": "Quinoa entouré de mangue et d'ananas en dés, carotte, chou rouge et blanc, maïs et concombre, parsemé d'amandes effilées et de coriandre. Un bol coloré, frais et croquant.",
      "happyHour": null,
      "id": "ma08aec4cd0f6549c0066a1e7",
      "imageSource": "UPLOAD",
@@ -428,11 +579,19 @@
      "name": "Salade de Quinoa aux Agrumes façon Poke",
      "optionGroups": [],
      "price": 8900,
-     "tags": []
+     "tags": [
+      "végétarien",
+      "frais",
+      "fruité",
+      "poke bowl",
+      "quinoa"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Saucisse Séche Maison",
+     "allergens": [
+      "moutarde"
+     ],
+     "description": "Saucisse sèche préparée maison, tranchée finement. Idéale à partager à l'apéritif.",
      "happyHour": null,
      "id": "md607fb84d5479c0a11230eee",
      "imageSource": "AI_ENHANCED",
@@ -443,11 +602,19 @@
      "name": "Saucisse Sèche Maison",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "charcuterie",
+      "fait maison",
+      "apéritif",
+      "à partager",
+      "porc"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Saumon Fumé",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "De fines tranches de saumon fumé dressées à plat, servies avec un demi-citron vert à presser selon votre goût. Une petite assiette fraîche et légère, idéale pour commencer.",
      "happyHour": null,
      "id": "m11d2709ddd3e7fe8d7e9a2ea",
      "imageSource": "AI_ENHANCED",
@@ -458,11 +625,19 @@
      "name": "Saumon Fumé",
      "optionGroups": [],
      "price": 15800,
-     "tags": []
+     "tags": [
+      "poisson",
+      "saumon",
+      "entrée",
+      "froid",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Tapenade",
+     "allergens": [
+      "gluten"
+     ],
+     "description": "Tapenade d'olives noires finement hachées, nappée d'un filet d'huile, servie avec des tranches de pain grillé à tartiner. Idéale à partager à l'apéritif.",
      "happyHour": null,
      "id": "mfd2b96e3b3088710798d6863",
      "imageSource": "AI_ENHANCED",
@@ -473,11 +648,19 @@
      "name": "Tapenade",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "apéritif",
+      "à partager",
+      "olives",
+      "végétarien"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Tartare de Boeuf",
+     "allergens": [
+      "œuf",
+      "gluten"
+     ],
+     "description": "Bœuf cru haché au couteau, relevé de câpres et d'oignon, surmonté d'un jaune d'œuf, servi avec ses croûtons grillés. Une petite assiette fraîche à partager ou à savourer seul.",
      "happyHour": null,
      "id": "m43a71c027fd9b97ab33681a2",
      "imageSource": "AI_ENHANCED",
@@ -488,7 +671,12 @@
      "name": "Tartare de Boeuf",
      "optionGroups": [],
      "price": 10800,
-     "tags": []
+     "tags": [
+      "bœuf",
+      "cru",
+      "à partager",
+      "classique français"
+     ]
     }
    ],
    "name": "Les petites assiettes"
@@ -499,7 +687,7 @@
    "items": [
     {
      "allergens": [],
-     "description": "Lakhou Bissap",
+     "description": "Spécialité sénégalaise : morceaux de viande mijotés dans une sauce épaisse et parfumée aux feuilles de bissap, relevée d'une pointe épicée. Préparé maison.",
      "happyHour": null,
      "id": "mcccaa474f32b56bba55ff94b",
      "imageSource": "AI_GENERATED",
@@ -512,12 +700,17 @@
      "price": 13800,
      "tags": [
       "Épicé",
-      "Fait maison"
+      "Fait maison",
+      "Sénégalais",
+      "Plat mijoté",
+      "Viande"
      ]
     },
     {
-     "allergens": [],
-     "description": "Mafé",
+     "allergens": [
+      "arachide"
+     ],
+     "description": "Morceaux de viande mijotés dans une sauce onctueuse à l'arachide, servis avec du riz blanc et un quartier de citron vert.",
      "happyHour": null,
      "id": "m4d2a14c675f857752a7217d8",
      "imageSource": "AI_ENHANCED",
@@ -528,11 +721,17 @@
      "name": "Mafé",
      "optionGroups": [],
      "price": 14900,
-     "tags": []
+     "tags": [
+      "africain",
+      "sauce arachide",
+      "plat mijoté",
+      "avec riz",
+      "plat principal"
+     ]
     },
     {
      "allergens": [],
-     "description": "Poulet Yassa",
+     "description": "Cuisse de poulet dorée, nappée d'une sauce aux oignons fondants, servie avec du riz blanc et un demi-citron vert. Le classique sénégalais, généreux et parfumé.",
      "happyHour": null,
      "id": "mb85dc73e1a9ad32b8ac03fab",
      "imageSource": "UPLOAD",
@@ -543,11 +742,19 @@
      "name": "Poulet Yassa",
      "optionGroups": [],
      "price": 13800,
-     "tags": []
+     "tags": [
+      "poulet",
+      "sénégalais",
+      "plat principal",
+      "riz",
+      "oignons"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Thiébou Dieune",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Riz rouge mijoté à la tomate, poisson farci, carotte, chou, manioc, aubergine et citron vert, accompagné de trois petites sauces. Le plat national sénégalais, servi généreusement.",
      "happyHour": null,
      "id": "me251d75e18a9c8703990869f",
      "imageSource": "AI_ENHANCED",
@@ -558,11 +765,17 @@
      "name": "Thiébou Dieune",
      "optionGroups": [],
      "price": 12800,
-     "tags": []
+     "tags": [
+      "sénégalais",
+      "poisson",
+      "riz",
+      "plat complet",
+      "traditionnel"
+     ]
     },
     {
      "allergens": [],
-     "description": "Thiéré poulet",
+     "description": "Couscous de mil sénégalais nappé d'une sauce aux oignons, avec morceaux de poulet mijotés, carottes, pommes de terre et chou fondants.",
      "happyHour": null,
      "id": "mfea706d284c400153b09f58e",
      "imageSource": "AI_GENERATED",
@@ -573,7 +786,13 @@
      "name": "Thiéré poulet",
      "optionGroups": [],
      "price": 14900,
-     "tags": []
+     "tags": [
+      "sénégalais",
+      "poulet",
+      "mil",
+      "plat mijoté",
+      "plat complet"
+     ]
     }
    ],
    "name": "Saveurs d'Afrique"
@@ -584,7 +803,7 @@
    "items": [
     {
      "allergens": [],
-     "description": "1/2 Poulet Rôti au Four à Bois",
+     "description": "Un demi-poulet rôti au four à bois, à la peau dorée et légèrement caramélisée, relevée d'herbes. Cuisse et blanc servis bien chauds, pour un repas simple et généreux.",
      "happyHour": null,
      "id": "m3eeae81584f1135fd69c23ac",
      "imageSource": "AI_ENHANCED",
@@ -632,11 +851,17 @@
       }
      ],
      "price": 14800,
-     "tags": []
+     "tags": [
+      "poulet",
+      "rôti",
+      "four à bois",
+      "grill",
+      "sans accompagnement"
+     ]
     },
     {
      "allergens": [],
-     "description": "Entrecote Black Angus",
+     "description": "Entrecôte de bœuf Black Angus saisie au grill, à la croûte dorée et au cœur tendre et persillé. Une pièce généreuse pour les amateurs de viande rouge.",
      "happyHour": null,
      "id": "m22de2f581b9b164f07cf7dad",
      "imageSource": "AI_ENHANCED",
@@ -736,11 +961,17 @@
       }
      ],
      "price": 29800,
-     "tags": []
+     "tags": [
+      "bœuf",
+      "grill",
+      "viande rouge",
+      "Black Angus",
+      "sans gluten"
+     ]
     },
     {
      "allergens": [],
-     "description": "Filet de boeuf du brésil",
+     "description": "Filet de bœuf du Brésil grillé, servi en tranches marquées par le grill. Une pièce tendre et savoureuse, pensée pour les amateurs de viande.",
      "happyHour": null,
      "id": "m063c47c501c0d8b1796c0f9d",
      "imageSource": "AI_ENHANCED",
@@ -840,11 +1071,18 @@
       }
      ],
      "price": 19800,
-     "tags": []
+     "tags": [
+      "bœuf",
+      "grill",
+      "viande",
+      "filet"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Filet de Zébu",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Filet de zébu grillé, nappé d'une sauce crémeuse au poivre et servi avec des haricots verts sautés et un fagot au lard. Une pièce tendre, saisie au grill.",
      "happyHour": null,
      "id": "m58b5affa85c404db3c692f57",
      "imageSource": "AI_ENHANCED",
@@ -944,13 +1182,19 @@
       }
      ],
      "price": 16600,
-     "tags": []
+     "tags": [
+      "grill",
+      "viande rouge",
+      "zébu",
+      "sauce au poivre"
+     ]
     },
     {
      "allergens": [
-      "Crustacés"
+      "Crustacés",
+      "crustacés"
      ],
-     "description": "Gambas Grillées",
+     "description": "Grosses gambas entières grillées, nappées de leur jus doré et parsemées d'herbes fraîches, servies avec un demi-citron vert à presser.",
      "happyHour": null,
      "id": "m95ccdd7ece4b117c055ade9c",
      "imageSource": "AI_ENHANCED",
@@ -998,7 +1242,12 @@
       }
      ],
      "price": 16500,
-     "tags": []
+     "tags": [
+      "grill",
+      "fruits de mer",
+      "gambas",
+      "poisson & crustacés"
+     ]
     },
     {
      "allergens": [
@@ -1006,9 +1255,14 @@
       "Gluten",
       "Lait",
       "Sésame",
-      "Moutarde"
+      "Moutarde",
+      "gluten",
+      "sésame",
+      "lait",
+      "œuf",
+      "moutarde"
      ],
-     "description": "Steak Angus 200g, cheddar, oignons confit, iceberg salad, sauce burger.",
+     "description": "Steak haché maison grillé, cheddar fondu, salade, tomate et oignon rouge dans un pain maison au sésame, nappé d'une sauce crémeuse..",
      "happyHour": null,
      "id": "md7dbb5ccd46bf79f8ff37bb7",
      "imageSource": "AI_GENERATED",
@@ -1019,11 +1273,19 @@
      "name": "Le Burger du Cabanon",
      "optionGroups": [],
      "price": 16800,
-     "tags": []
+     "tags": [
+      "burger",
+      "grill",
+      "bœuf",
+      "cheddar",
+      "frites"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pêche du jour Thiof au four de bois",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Thiof de la pêche du jour, cuit entier au four à bois pour une peau saisie et une chair fondante, parfumée par la fumée du bois.",
      "happyHour": null,
      "id": "m02a1c218d4e787122bb509ef",
      "imageSource": "AI_ENHANCED",
@@ -1071,11 +1333,19 @@
       }
      ],
      "price": 15800,
-     "tags": []
+     "tags": [
+      "poisson",
+      "pêche du jour",
+      "four à bois",
+      "grill",
+      "thiof"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pêche du jour Badeche au four de bois",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Badèche fraîchement pêchée, cuite entière au four à bois pour une peau grillée et une chair blanche fondante. Selon l'arrivage du jour.",
      "happyHour": null,
      "id": "md2e483dd6f3546142f93cb42",
      "imageSource": "AI_GENERATED",
@@ -1123,11 +1393,18 @@
       }
      ],
      "price": 15800,
-     "tags": []
+     "tags": [
+      "poisson",
+      "pêche du jour",
+      "four à bois",
+      "grillé"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pêche du jour Daurade au four de bois",
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Daurade entière issue de la pêche du jour, cuite au four à bois pour une peau croustillante et une chair fondante, servie avec citron, oignons émincés et sauce maison.",
      "happyHour": null,
      "id": "m2e8ab1745b8eab5303533dc6",
      "imageSource": "AI_GENERATED",
@@ -1175,11 +1452,19 @@
       }
      ],
      "price": 15800,
-     "tags": []
+     "tags": [
+      "poisson",
+      "pêche du jour",
+      "four à bois",
+      "grillades",
+      "sans gluten"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Piéce de Cochon",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Une pièce de cochon saisie au grill, bien dorée en surface et tendre à cœur, servie avec une sauce crémeuse au poivre en grains et quelques jeunes pousses.",
      "happyHour": null,
      "id": "m338bc10af2ab93d8711958b9",
      "imageSource": "AI_ENHANCED",
@@ -1279,11 +1564,16 @@
       }
      ],
      "price": 16800,
-     "tags": []
+     "tags": [
+      "porc",
+      "grill",
+      "viande",
+      "sauce au poivre"
+     ]
     },
     {
      "allergens": [],
-     "description": "Saucisse de Porc Maison",
+     "description": "Saucisse de porc préparée maison, enroulée et saisie au grill pour une peau dorée et une chair juteuse. Une pièce généreuse, servie chaude.",
      "happyHour": null,
      "id": "m6e4a6cf4f713469717d18e7c",
      "imageSource": "AI_ENHANCED",
@@ -1331,11 +1621,16 @@
       }
      ],
      "price": 16800,
-     "tags": []
+     "tags": [
+      "porc",
+      "grill",
+      "fait maison",
+      "viande"
+     ]
     },
     {
      "allergens": [],
-     "description": "Tomahawk Black Angus",
+     "description": "Côte de bœuf Black Angus sur son long os, saisie au grill puis tranchée, à cœur rosé et croûte caramélisée. Une pièce généreuse à partager.",
      "happyHour": null,
      "id": "m20c2f1f09a51f6a6a8fb246e",
      "imageSource": "AI_ENHANCED",
@@ -1435,11 +1730,19 @@
       }
      ],
      "price": 69800,
-     "tags": []
+     "tags": [
+      "bœuf",
+      "grill",
+      "Black Angus",
+      "à partager",
+      "viande"
+     ]
     },
     {
-     "allergens": [],
-     "description": null,
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Thiof entier cuit au four à bois, peau dorée et chair fondante, relevé d'herbes fraîches. Servi avec riz blanc, frites, tomates, oignons rouges, citron vert et sa sauce.",
      "happyHour": null,
      "id": "cmwxk8bld00jfpa4dfws56zec",
      "imageSource": "AI_GENERATED",
@@ -1515,15 +1818,21 @@
       }
      ],
      "price": 22800,
-     "tags": []
+     "tags": [
+      "poisson",
+      "grillé",
+      "four à bois",
+      "plat complet",
+      "sénégalais"
+     ]
     },
     {
      "allergens": [],
-     "description": null,
+     "description": "Entrecôte XXL de bœuf Angus d'Australie, saisie au grill pour une viande persillée, tendre et savoureuse. Un classique pour les amateurs de viande rouge.",
      "happyHour": null,
      "id": "cmx4uagvo01l3paxmbqz5kss7",
-     "imageSource": null,
-     "imageUrl": null,
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/b9ac8c5b-ddad-4188-a327-172284a56c16.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -1587,7 +1896,13 @@
       }
      ],
      "price": 39900,
-     "tags": []
+     "tags": [
+      "bœuf",
+      "grill",
+      "viande rouge",
+      "angus",
+      "premium"
+     ]
     }
    ],
    "name": "Le Grill"
@@ -1597,8 +1912,11 @@
    "id": "mc3492ff88bca2327d185ccd5",
    "items": [
     {
-     "allergens": [],
-     "description": "Carré d'Agneau, Courgettes,Jus Basilic & Pomme Macaire",
+     "allergens": [
+      "lait",
+      "œuf"
+     ],
+     "description": "Carré d'agneau rôti, servi avec des courgettes, un jus au basilic et des pommes Macaire dorées. Un plat généreux aux saveurs franches.",
      "happyHour": null,
      "id": "m6e1595a1a5a3fb4532ae1879",
      "imageSource": "AI_ENHANCED",
@@ -1630,11 +1948,20 @@
       }
      ],
      "price": 26800,
-     "tags": []
+     "tags": [
+      "agneau",
+      "viande",
+      "plat principal",
+      "basilic",
+      "pomme de terre"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Fish & Chips du Chef",
+     "allergens": [
+      "poisson",
+      "gluten"
+     ],
+     "description": "Filet de poisson en pâte à frire dorée et croustillante, servi sur des frites épaisses, avec une purée de petits pois et un quartier de citron vert.",
      "happyHour": null,
      "id": "mbcc038f8df0986c3622b8c36",
      "imageSource": "AI_ENHANCED",
@@ -1645,11 +1972,16 @@
      "name": "Fish & Chips du Chef",
      "optionGroups": [],
      "price": 14900,
-     "tags": []
+     "tags": [
+      "poisson",
+      "frit",
+      "classique britannique",
+      "plat principal"
+     ]
     },
     {
      "allergens": [],
-     "description": "Magret de Canard Rôti au Miel & Epices",
+     "description": "Magret de canard rôti, laqué au miel et aux épices, tranché rosé et nappé de son jus. Servi avec une poêlée de haricots verts, carottes et courgettes.",
      "happyHour": null,
      "id": "m3d862ef6697bba3de61f6974",
      "imageSource": "AI_GENERATED",
@@ -1681,11 +2013,21 @@
       }
      ],
      "price": 29800,
-     "tags": []
+     "tags": [
+      "canard",
+      "miel",
+      "épicé",
+      "viande",
+      "plat principal"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Paëlla A Partager pour 2",
+     "allergens": [
+      "crustacés",
+      "mollusques",
+      "poisson"
+     ],
+     "description": "Riz safrané mijoté en poêlon, garni de crevettes grillées, moules, morceaux de poisson et tomates cerises, servi avec des quartiers de citron vert. Une généreuse paëlla à partager à deux.",
      "happyHour": null,
      "id": "m37f432c240b8f4ef4488d8c4",
      "imageSource": "AI_ENHANCED",
@@ -1696,11 +2038,21 @@
      "name": "Paëlla A Partager pour 2",
      "optionGroups": [],
      "price": 43800,
-     "tags": []
+     "tags": [
+      "paëlla",
+      "fruits de mer",
+      "à partager",
+      "riz",
+      "espagnol"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Paëlla A Partager pour 3",
+     "allergens": [
+      "crustacés",
+      "mollusques",
+      "poisson"
+     ],
+     "description": "Une paëlla généreuse à partager à trois : riz safrané garni de gambas grillées, moules, palourdes, morceaux de poisson et tomates cerises, servie avec quartiers de citron vert.",
      "happyHour": null,
      "id": "mf8b8452cc32cf642ed671922",
      "imageSource": "AI_ENHANCED",
@@ -1711,11 +2063,20 @@
      "name": "Paëlla A Partager pour 3",
      "optionGroups": [],
      "price": 59900,
-     "tags": []
+     "tags": [
+      "à partager",
+      "fruits de mer",
+      "riz",
+      "poisson",
+      "spécialité espagnole"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pâtes Fraiches du Moment",
+     "allergens": [
+      "gluten",
+      "œufs"
+     ],
+     "description": "Des pâtes fraîches préparées selon l'inspiration du moment : la recette change au fil des arrivages. Demandez la suggestion du jour à l'équipe.",
      "happyHour": null,
      "id": "m4807c9f7b1c4ca6373123271",
      "imageSource": "AI_ENHANCED",
@@ -1747,11 +2108,18 @@
       }
      ],
      "price": 16800,
-     "tags": []
+     "tags": [
+      "pâtes fraîches",
+      "suggestion du moment",
+      "plat"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pavé de Saumon Rôti, Salade & Betteraves",
+     "allergens": [
+      "poisson",
+      "fruits à coque (amandes)"
+     ],
+     "description": "Un pavé de saumon rôti, glacé et doré, servi sur des betteraves rôties fondantes, accompagné d'une salade verte fraîche et d'amandes effilées.",
      "happyHour": null,
      "id": "mc7465b86ee87943eb86dda94",
      "imageSource": "AI_ENHANCED",
@@ -1762,7 +2130,12 @@
      "name": "Pavé de Saumon Rôti, Salade & Betteraves",
      "optionGroups": [],
      "price": 24800,
-     "tags": []
+     "tags": [
+      "poisson",
+      "saumon",
+      "plat principal",
+      "sans viande"
+     ]
     }
    ],
    "name": "Les Plats"
@@ -1773,7 +2146,7 @@
    "items": [
     {
      "allergens": [],
-     "description": "Assiette de Fruits Frais Maison",
+     "description": "Un assortiment de fruits frais de saison, coupés et dressés à l'assiette. Une fin de repas légère et désaltérante, selon les arrivages du moment.",
      "happyHour": null,
      "id": "m5136da45ad0ceb6fbe436371",
      "imageSource": "AI_ENHANCED",
@@ -1784,11 +2157,21 @@
      "name": "Assiette de Fruits Frais de Saison",
      "optionGroups": [],
      "price": 7600,
-     "tags": []
+     "tags": [
+      "fruits frais",
+      "de saison",
+      "léger",
+      "végétalien",
+      "sans gluten"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Coupe de Glace ou Sorbet Maison( 2 BOULES)",
+     "allergens": [
+      "lait",
+      "œufs",
+      "gluten"
+     ],
+     "description": "Deux boules de glace ou de sorbet faits maison, servies en coupe avec un biscuit croustillant. Une pause fraîche pour finir le repas.",
      "happyHour": null,
      "id": "me5fe4c7ad81b1d52f6391357",
      "imageSource": "AI_ENHANCED",
@@ -1836,14 +2219,22 @@
       }
      ],
      "price": 4500,
-     "tags": []
+     "tags": [
+      "dessert",
+      "glace",
+      "sorbet",
+      "fait maison",
+      "frais"
+     ]
     },
     {
      "allergens": [
       "Œufs",
-      "Lait"
+      "Lait",
+      "lait",
+      "œufs"
      ],
-     "description": null,
+     "description": "Une crème onctueuse cuite doucement, recouverte d'une fine couche de sucre caramélisé qui craque sous la cuillère. Servie dans son bol en céramique.",
      "happyHour": null,
      "id": "m0b876bd91ac5ff9ac2027185",
      "imageSource": "AI_ENHANCED",
@@ -1854,15 +2245,26 @@
      "name": "Crème Brûlée",
      "optionGroups": [],
      "price": 8400,
-     "tags": []
+     "tags": [
+      "dessert",
+      "classique français",
+      "caramélisé",
+      "crémeux",
+      "végétarien"
+     ]
     },
     {
      "allergens": [
       "Œufs",
       "Lait",
-      "Gluten"
+      "Gluten",
+      "gluten",
+      "lait",
+      "œufs",
+      "fruits à coque (noisette)",
+      "soja"
      ],
-     "description": "Crêpe au Nutella",
+     "description": "Crêpes dorées pliées en triangle, généreusement garnies de Nutella fondant et saupoudrées de sucre glace. Une douceur chocolat-noisette à savourer bien chaude.",
      "happyHour": null,
      "id": "mba757313fdedbb4fe88e04ad",
      "imageSource": "AI_ENHANCED",
@@ -1873,15 +2275,24 @@
      "name": "Crêpe au Nutella",
      "optionGroups": [],
      "price": 4500,
-     "tags": []
+     "tags": [
+      "dessert",
+      "sucré",
+      "chocolat",
+      "noisette",
+      "crêpe"
+     ]
     },
     {
      "allergens": [
       "Œufs",
       "Lait",
-      "Gluten"
+      "Gluten",
+      "gluten",
+      "œufs",
+      "lait"
      ],
-     "description": "Le Classique Pain  Perdu du Cabanon",
+     "description": "Dessert emblématique. Tranches de pain perdu dorées à la poêle et nappées de caramel, servies avec une boule de glace vanille, une crème anglaise et un crumble croustillant.",
      "happyHour": null,
      "id": "md80b2dccefec66682d4e3f05",
      "imageSource": "AI_ENHANCED",
@@ -1892,13 +2303,22 @@
      "name": "Le Classique Pain  Perdu du Cabanon",
      "optionGroups": [],
      "price": 6900,
-     "tags": []
+     "tags": [
+      "dessert",
+      "pain perdu",
+      "caramel",
+      "glace vanille",
+      "gourmand"
+     ]
     },
     {
      "allergens": [
-      "Œufs"
+      "Œufs",
+      "lait",
+      "œufs",
+      "gluten"
      ],
-     "description": "Mousse au Chocolat,Granola & Sorbet Framboise",
+     "description": "Une mousse au chocolat onctueuse parsemée de granola croustillant, surmontée d'une boule de sorbet framboise acidulé. Le jeu du fondant, du croquant et du frais.",
      "happyHour": null,
      "id": "m246bd930e77bd13d8242021d",
      "imageSource": "AI_ENHANCED",
@@ -1909,15 +2329,23 @@
      "name": "Mousse au Chocolat, Granola & Sorbet Framboise",
      "optionGroups": [],
      "price": 7600,
-     "tags": []
+     "tags": [
+      "dessert",
+      "chocolat",
+      "framboise",
+      "sucré"
+     ]
     },
     {
      "allergens": [
       "Gluten",
       "Œufs",
-      "Lait"
+      "Lait",
+      "gluten",
+      "œufs",
+      "lait"
      ],
-     "description": "Profitéroles",
+     "description": "Trois choux croustillants garnis de glace vanille, servis avec une sauce chocolat chaude à verser au moment de la dégustation.",
      "happyHour": null,
      "id": "mdba834c7dc0d44b916c75084",
      "imageSource": "AI_ENHANCED",
@@ -1928,15 +2356,21 @@
      "name": "Profiteroles",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "dessert",
+      "chocolat",
+      "glace",
+      "classique français"
+     ]
     },
     {
      "allergens": [
       "Gluten",
       "Œufs",
-      "Lait"
+      "Lait",
+      "gluten"
      ],
-     "description": "Tarte du Jour du Chef Paul",
+     "description": "La tarte du jour imaginée par le Chef Paul, sur une pâte sablée. La garniture change selon l'inspiration et le marché : demandez la recette du jour.",
      "happyHour": null,
      "id": "m1a102b663a98c73ee4aee302",
      "imageSource": "AI_ENHANCED",
@@ -1976,14 +2410,20 @@
       }
      ],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "dessert",
+      "fait maison",
+      "tarte",
+      "suggestion du jour"
+     ]
     },
     {
      "allergens": [
       "Œufs",
-      "Lait"
+      "Lait",
+      "lait"
      ],
-     "description": "Thiakry ( Mil, Yaourt)",
+     "description": "Dessert sénégalais traditionnel : graines de mil roulées enrobées d'un yaourt onctueux, servi frais et parsemé de raisins secs.",
      "happyHour": null,
      "id": "m440b154280ca3decd9b63b16",
      "imageSource": "AI_ENHANCED",
@@ -1994,15 +2434,24 @@
      "name": "Thiakry (Mil, Yaourt)",
      "optionGroups": [],
      "price": 4500,
-     "tags": []
+     "tags": [
+      "sénégalais",
+      "traditionnel",
+      "dessert frais",
+      "mil",
+      "yaourt"
+     ]
     },
     {
      "allergens": [
       "Gluten",
       "Œufs",
-      "Lait"
+      "Lait",
+      "gluten",
+      "œufs",
+      "lait"
      ],
-     "description": null,
+     "description": "Deux crêpes fines et dorées, pliées en triangle et parsemées de zestes d'orange. Une portion douce et légère pensée pour les plus petits.",
      "happyHour": null,
      "id": "cmw0wjfsc01a2pa8jw7i332yc",
      "imageSource": "AI_ENHANCED",
@@ -2013,7 +2462,13 @@
      "name": "Crêpe Enfant",
      "optionGroups": [],
      "price": 0,
-     "tags": []
+     "tags": [
+      "enfant",
+      "crêpe",
+      "dessert",
+      "sucré",
+      "orange"
+     ]
     }
    ],
    "name": "Desserts"
@@ -2024,7 +2479,7 @@
    "items": [
     {
      "allergens": [],
-     "description": "Alloco",
+     "description": "Rondelles de banane plantain mûre frites, dorées et caramélisées sur les bords, servies en cocotte. L'accompagnement ivoirien idéal pour vos grillades et poissons.",
      "happyHour": null,
      "id": "ma9f8725eaca013831a03a4e7",
      "imageSource": "AI_ENHANCED",
@@ -2035,11 +2490,17 @@
      "name": "Alloco",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "accompagnement",
+      "banane plantain",
+      "frit",
+      "ivoirien",
+      "végétarien"
+     ]
     },
     {
      "allergens": [],
-     "description": "Des frites dorées, croustillantes à l'extérieur et fondantes à l'intérieur, parfaites pour accompagner votre plat.",
+     "description": "Des frites dorées et croustillantes, légèrement salées, servies bien chaudes. L'accompagnement classique pour compléter votre plat ou à partager.",
      "happyHour": null,
      "id": "m892e6210d974c018387ac409",
      "imageSource": "AI_ENHANCED",
@@ -2053,14 +2514,16 @@
      "tags": [
       "accompagnement",
       "frites",
-      "végétarien"
+      "végétarien",
+      "à partager"
      ]
     },
     {
      "allergens": [
-      "Lait"
+      "Lait",
+      "lait"
      ],
-     "description": "Gratin",
+     "description": "Une part de gratin en couches fines et fondantes, dorée au four jusqu'à former une croûte gratinée. Idéale pour accompagner vos viandes et poissons.",
      "happyHour": null,
      "id": "m17287cc188fac90d87808dbf",
      "imageSource": "AI_ENHANCED",
@@ -2071,11 +2534,16 @@
      "name": "Gratin",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "accompagnement",
+      "gratin",
+      "cuit au four",
+      "végétarien"
+     ]
     },
     {
      "allergens": [],
-     "description": "Légumes de Saison",
+     "description": "Un assortiment de légumes de saison, sélectionnés selon le marché et préparés pour accompagner vos viandes, poissons ou grillades.",
      "happyHour": null,
      "id": "ma1b7cac618f49e953c6c474f",
      "imageSource": "AI_ENHANCED",
@@ -2086,11 +2554,18 @@
      "name": "Légumes de Saison",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "accompagnement",
+      "végétarien",
+      "légumes",
+      "de saison"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Purée Maison",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Une purée de pommes de terre préparée maison, à la texture onctueuse, servie en accompagnement de vos viandes et poissons.",
      "happyHour": null,
      "id": "m7c4ac77409c0754fbf9d83ef",
      "imageSource": "AI_ENHANCED",
@@ -2101,11 +2576,16 @@
      "name": "Purée Maison",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "accompagnement",
+      "fait maison",
+      "pomme de terre",
+      "végétarien"
+     ]
     },
     {
      "allergens": [],
-     "description": "Riz à l'ail",
+     "description": "Riz parfumé à l'ail doré, aux grains bien détachés, parsemé d'herbes fraîches. Un accompagnement simple et savoureux pour vos grillades et plats en sauce.",
      "happyHour": null,
      "id": "m1e71f1c3f0d754c9266e21d9",
      "imageSource": "AI_GENERATED",
@@ -2116,11 +2596,16 @@
      "name": "Riz à l'ail",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "accompagnement",
+      "riz",
+      "ail",
+      "végétarien"
+     ]
     },
     {
      "allergens": [],
-     "description": "Salade",
+     "description": "Laitue croquante, quartiers de tomate et rondelles d'oignon, nappés d'une vinaigrette légère. Une garniture fraîche pour accompagner votre plat.",
      "happyHour": null,
      "id": "m25409b382831372b920599e6",
      "imageSource": "AI_GENERATED",
@@ -2131,14 +2616,22 @@
      "name": "Salade",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "salade",
+      "accompagnement",
+      "frais",
+      "végétarien",
+      "léger"
+     ]
     },
     {
      "allergens": [
       "Œufs",
-      "Moutarde"
+      "Moutarde",
+      "œufs",
+      "lait"
      ],
-     "description": "Sauce Béarnaise",
+     "description": "Une sauce béarnaise onctueuse, parsemée d'herbes fraîches et d'échalote, servie en ramequin. Parfaite pour accompagner une viande grillée ou des frites.",
      "happyHour": null,
      "id": "m276d8ba4e6001f36d312377d",
      "imageSource": "AI_GENERATED",
@@ -2149,11 +2642,16 @@
      "name": "Sauce Béarnaise",
      "optionGroups": [],
      "price": 2000,
-     "tags": []
+     "tags": [
+      "sauce",
+      "accompagnement",
+      "classique français",
+      "herbes"
+     ]
     },
     {
      "allergens": [],
-     "description": "Sauce Champignons",
+     "description": "Une sauce onctueuse aux champignons émincés, relevée de poivre et parsemée de persil, idéale pour napper vos viandes, frites ou accompagnements.",
      "happyHour": null,
      "id": "m66ced570d8fc35468a98ca10",
      "imageSource": "AI_GENERATED",
@@ -2164,11 +2662,16 @@
      "name": "Sauce Champignons",
      "optionGroups": [],
      "price": 2000,
-     "tags": []
+     "tags": [
+      "sauce",
+      "champignons",
+      "accompagnement",
+      "végétarien"
+     ]
     },
     {
      "allergens": [],
-     "description": "Sauce Chimichurri",
+     "description": "Sauce chimichurri aux herbes fraîches hachées, ail et flocons de piment, liée à l'huile. Parfaite pour relever viandes grillées et légumes.",
      "happyHour": null,
      "id": "m47fdb6ea472211024747a3ed",
      "imageSource": "AI_GENERATED",
@@ -2179,11 +2682,17 @@
      "name": "Sauce Chimichurri",
      "optionGroups": [],
      "price": 2000,
-     "tags": []
+     "tags": [
+      "sauce",
+      "herbes fraîches",
+      "ail",
+      "relevé",
+      "grillades"
+     ]
     },
     {
      "allergens": [],
-     "description": "Sauce éxotique",
+     "description": "Une sauce exotique onctueuse aux teintes orangées, parsemée d'éclats de piment rouge, pour relever vos plats et grillades.",
      "happyHour": null,
      "id": "med2c87504e2e7bc06014fe00",
      "imageSource": "AI_GENERATED",
@@ -2194,11 +2703,16 @@
      "name": "Sauce exotique",
      "optionGroups": [],
      "price": 2000,
-     "tags": []
+     "tags": [
+      "sauce",
+      "exotique",
+      "accompagnement",
+      "pimenté"
+     ]
     },
     {
      "allergens": [],
-     "description": "Sauce Poivre",
+     "description": "Une sauce onctueuse relevée de grains de poivre, servie en ramequin pour accompagner vos viandes grillées et vos frites.",
      "happyHour": null,
      "id": "m10aef61a54d89eb88b4ca6bf",
      "imageSource": "AI_GENERATED",
@@ -2209,11 +2723,16 @@
      "name": "Sauce Poivre",
      "optionGroups": [],
      "price": 2000,
-     "tags": []
+     "tags": [
+      "sauce",
+      "poivre",
+      "accompagnement",
+      "viande"
+     ]
     },
     {
      "allergens": [],
-     "description": "Sauce Vierge",
+     "description": "Tomates fraîches en petits dés, oignon finement ciselé et herbes hachées, liés dans une huile parfumée. Une sauce froide et légère pour relever poissons et viandes grillés.",
      "happyHour": null,
      "id": "m03df26ec04a2cb029368ce09",
      "imageSource": "AI_GENERATED",
@@ -2224,7 +2743,12 @@
      "name": "Sauce Vierge",
      "optionGroups": [],
      "price": 2000,
-     "tags": []
+     "tags": [
+      "sauce froide",
+      "végétarien",
+      "accompagnement",
+      "grillades"
+     ]
     }
    ],
    "name": "Sauces et Garnitures"
@@ -2234,8 +2758,12 @@
    "id": "cmwustn1m06kspao6ez8dsdgi",
    "items": [
     {
-     "allergens": [],
-     "description": null,
+     "allergens": [
+      "gluten",
+      "lait",
+      "sésame"
+     ],
+     "description": "Un burger à la taille des petits : steak haché, cheddar fondant, salade et tomate dans un pain moelleux au sésame, servi avec des frites dorées.",
      "happyHour": null,
      "id": "cmvwtwyhy033cpar9ltceab61",
      "imageSource": "AI_GENERATED",
@@ -2246,11 +2774,20 @@
      "name": "Burger enfant",
      "optionGroups": [],
      "price": 9500,
-     "tags": []
+     "tags": [
+      "enfant",
+      "burger",
+      "frites",
+      "menu"
+     ]
     },
     {
-     "allergens": [],
-     "description": null,
+     "allergens": [
+      "poisson",
+      "gluten",
+      "œuf"
+     ],
+     "description": "Deux filets de poisson en pâte à frire dorée, servis avec des frites, une salade de laitue et tomate, un quartier de citron et une petite sauce crémeuse. Une portion pensée pour les enfants.",
      "happyHour": null,
      "id": "cmvwuaeq80340par9hzs8fkm9",
      "imageSource": "AI_GENERATED",
@@ -2278,7 +2815,13 @@
       }
      ],
      "price": 9500,
-     "tags": []
+     "tags": [
+      "enfant",
+      "poisson",
+      "frit",
+      "frites",
+      "menu"
+     ]
     },
     {
      "allergens": [],
@@ -2314,7 +2857,7 @@
     },
     {
      "allergens": [],
-     "description": "Menu Lunch Entrée Plat Dessert Attaya",
+     "description": "Une formule complète pour la pause déjeuner : entrée, plat et dessert, servis avec un attaya. Chaque jour une proposition différente du mardi au vendredi seulement.",
      "happyHour": null,
      "id": "cmwxkunpq00n0pa4dsdhc3q22",
      "imageSource": "AI_GENERATED",
@@ -2371,7 +2914,12 @@
      "name": "Menu Lunch (E-P-D)",
      "optionGroups": [],
      "price": 15800,
-     "tags": []
+     "tags": [
+      "Menu",
+      "Déjeuner",
+      "Formule complète",
+      "Attaya"
+     ]
     },
     {
      "allergens": [],
@@ -2435,7 +2983,7 @@
     },
     {
      "allergens": [],
-     "description": "Menu Lunch (entrée plat ou plat dessert attaya)",
+     "description": "Entrée + plat ou plat + dessert + attaya. Du mardi au vendredi une entrée un plat européen ou sénégalais et un dessert différents chaque jour.",
      "happyHour": null,
      "id": "cmwxlm36a00qwpa4dzw3d962f",
      "imageSource": "AI_GENERATED",
@@ -2492,10 +3040,15 @@
        "optional": true
       }
      ],
-     "name": "Menu Lunch (E-P ou P-D)",
+     "name": "Menu Lunch (E-P)",
      "optionGroups": [],
      "price": 12800,
-     "tags": []
+     "tags": [
+      "menu",
+      "déjeuner",
+      "formule",
+      "attaya"
+     ]
     },
     {
      "allergens": [],
@@ -2648,7 +3201,7 @@
    "items": [
     {
      "allergens": [],
-     "description": "Thé vert,Menthe,Sucre",
+     "description": "L'attaya, le thé traditionnel sénégalais, servi glacé : une boisson ambrée sur glace pilée, coiffée d'une mousse légère et d'un brin de menthe fraîche.",
      "happyHour": null,
      "id": "m5609293f2bb25f92f06cd5bd",
      "imageSource": "AI_ENHANCED",
@@ -2659,11 +3212,17 @@
      "name": "Attaya Glacé",
      "optionGroups": [],
      "price": 4900,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "thé",
+      "rafraîchissant",
+      "menthe",
+      "sénégalais"
+     ]
     },
     {
      "allergens": [],
-     "description": "Citronnelle,Pamplemousse,Eau gazeuse,Sucre",
+     "description": "Un mocktail sans alcool à la citronnelle, servi bien frais sur glace avec une tige de citronnelle. Une boisson légère et désaltérante, idéale pour une pause en terrasse.",
      "happyHour": null,
      "id": "m513f597d36e594f28dbbb3a2",
      "imageSource": "AI_ENHANCED",
@@ -2674,11 +3233,16 @@
      "name": "Citronelle Detox",
      "optionGroups": [],
      "price": 5400,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "mocktail",
+      "citronnelle",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Citron,Sucre,Trait de fleur d'oranger",
+     "description": "Une citronnade maison servie bien glacée, avec rondelle de citron vert et brin de menthe. Fraîche et acidulée, sans alcool, idéale pour se désaltérer.",
      "happyHour": null,
      "id": "m1eae6040d57175f12ed8cb6f",
      "imageSource": "AI_ENHANCED",
@@ -2689,11 +3253,17 @@
      "name": "Citronnade du Cabanon",
      "optionGroups": [],
      "price": 4900,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "mocktail",
+      "citron",
+      "rafraîchissant",
+      "menthe"
+     ]
     },
     {
      "allergens": [],
-     "description": "Litchi,Framboise,Ananas,Citron",
+     "description": "Un mocktail rouge vif servi sur glace pilée, garni de fraises fraîches en brochette. Une création sans alcool de L'Atelier du bar, rafraîchissante à souhait.",
      "happyHour": null,
      "id": "mf6e5d38ed14a2b087e21edc2",
      "imageSource": "AI_ENHANCED",
@@ -2704,11 +3274,16 @@
      "name": "Eclipse du dragon",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "mocktail",
+      "rafraîchissant",
+      "fruité"
+     ]
     },
     {
      "allergens": [],
-     "description": "Thé Citron,Orange,Sirop de Framboise,Sucre",
+     "description": "Un thé glacé à la framboise servi sur glace pilée dans un grand verre, garni d'un zeste d'agrume. Une boisson sans alcool fruitée et désaltérante.",
      "happyHour": null,
      "id": "m5fcd034403ea5bbbf69f2841",
      "imageSource": "AI_ENHANCED",
@@ -2719,11 +3294,17 @@
      "name": "Ice Tea Framboise",
      "optionGroups": [],
      "price": 4900,
-     "tags": []
+     "tags": [
+      "mocktail",
+      "sans alcool",
+      "thé glacé",
+      "framboise",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Gingembre,Pamplemousse,Framboise",
+     "description": "Un mocktail rouge vif servi bien frais sur glaçons, garni d'une tranche d'orange et accompagné d'une paille végétale. Une pause sans alcool à savourer en terrasse.",
      "happyHour": null,
      "id": "md838606dbbfb2833d7f69351",
      "imageSource": "AI_ENHANCED",
@@ -2734,11 +3315,16 @@
      "name": "L'Ambroisier",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "mocktail",
+      "sans alcool",
+      "frais",
+      "boisson"
+     ]
     },
     {
      "allergens": [],
-     "description": "Frozen pomme,Sirop d'amaretto,fraise",
+     "description": "Un mocktail glacé façon granité, d'un rouge éclatant, servi avec une rondelle d'agrume séchée. Une boisson sans alcool fraîche et désaltérante, idéale pour une pause ensoleillée.",
      "happyHour": null,
      "id": "m2521fa7b7594450684562445",
      "imageSource": "AI_ENHANCED",
@@ -2749,11 +3335,18 @@
      "name": "Le Cabanon",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "mocktail",
+      "glacé",
+      "rafraîchissant"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Milkshake",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Un milkshake onctueux à l'ananas, frais et fruité, surmonté de crème fouettée et servi avec un quartier d'ananas. Une pause douce et sans alcool.",
      "happyHour": null,
      "id": "me1e11cf5fd18683335583737",
      "imageSource": "AI_GENERATED",
@@ -2764,11 +3357,19 @@
      "name": "Milkshake Ananas",
      "optionGroups": [],
      "price": 6400,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "milkshake",
+      "fruité",
+      "ananas",
+      "frais"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Milkshake vanille",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Un milkshake vanille onctueux et bien frais, servi en grand verre avec une paille : la douceur gourmande d'un classique sans alcool.",
      "happyHour": null,
      "id": "m806a896017b4a15463048a0c",
      "imageSource": "AI_GENERATED",
@@ -2779,11 +3380,19 @@
      "name": "Milkshake vanille",
      "optionGroups": [],
      "price": 6400,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "vanille",
+      "milkshake",
+      "boisson fraîche",
+      "sucré"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Banane",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Un milkshake onctueux à la banane, servi bien frais dans un grand verre, surmonté de crème fouettée et de rondelles de banane.",
      "happyHour": null,
      "id": "m615ea8aeb6f3d02adfb3be64",
      "imageSource": "AI_GENERATED",
@@ -2794,11 +3403,19 @@
      "name": "Milshake Banane",
      "optionGroups": [],
      "price": 6400,
-     "tags": []
+     "tags": [
+      "milkshake",
+      "banane",
+      "sans alcool",
+      "boisson fraîche",
+      "sucré"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chocolat",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Un milkshake au chocolat onctueux et bien frais, servi en grand verre avec chantilly, nappage chocolat et copeaux de chocolat. Une douceur sans alcool à siroter.",
      "happyHour": null,
      "id": "m44212eb31db89dc6a9af1070",
      "imageSource": "AI_GENERATED",
@@ -2809,11 +3426,17 @@
      "name": "Milshake Chocolat",
      "optionGroups": [],
      "price": 6400,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "chocolat",
+      "milkshake",
+      "sucré",
+      "boisson fraîche"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bouye,Bissap,Goyave,Ananas,Créme fraiche",
+     "description": "Un mocktail sans alcool servi bien frais sur glace, à la robe rose et onctueuse, relevé d'une feuille de menthe. Une invitation à l'hospitalité sénégalaise, verre en main.",
      "happyHour": null,
      "id": "ma81e05df0b7220c8dc9a0eb7",
      "imageSource": "AI_ENHANCED",
@@ -2824,11 +3447,15 @@
      "name": "Teranga",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "mocktail",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Maad,Mangue,Romarin",
+     "description": "Un mocktail tropical autour du maad, fruit acidulé emblématique du Sénégal, servi bien frais sur glace avec ses morceaux de fruit en garniture.",
      "happyHour": null,
      "id": "md020c5119185f1f6a46cbbd4",
      "imageSource": "AI_ENHANCED",
@@ -2839,11 +3466,17 @@
      "name": "Tropical Maad",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "mocktail",
+      "sans alcool",
+      "maad",
+      "tropical",
+      "boisson fraîche"
+     ]
     },
     {
      "allergens": [],
-     "description": "Ananas,Coco",
+     "description": "La version sans alcool de la piña colada : une boisson onctueuse et mousseuse, servie bien fraîche en verre haut avec une tranche d'orange.",
      "happyHour": null,
      "id": "m220715ca163f617757c1c33a",
      "imageSource": "AI_ENHANCED",
@@ -2854,11 +3487,17 @@
      "name": "Virgin Colada",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "mocktail",
+      "sans alcool",
+      "onctueux",
+      "tropical",
+      "frais"
+     ]
     },
     {
      "allergens": [],
-     "description": "Purée Ananas,Purée Passion,Menthe fraiche,Eau gazeuse",
+     "description": "Un mocktail vert et onctueux, servi frappé, garni d'une rondelle de citron vert et d'un brin de menthe fraîche. Une pause tropicale sans alcool.",
      "happyHour": null,
      "id": "m3288f7f7deecadf32531c395",
      "imageSource": "AI_ENHANCED",
@@ -2869,11 +3508,17 @@
      "name": "Virgin Island",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "mocktail",
+      "sans alcool",
+      "frais",
+      "tropical",
+      "menthe"
+     ]
     },
     {
      "allergens": [],
-     "description": "Citron,Sucre,Menthe,Eau gazeuse",
+     "description": "La version sans alcool du classique cubain : menthe fraîche et glace pilée, servie avec une paille pour une pause bien rafraîchissante.",
      "happyHour": null,
      "id": "m0e6f5e17f1080013812c07a1",
      "imageSource": "AI_ENHANCED",
@@ -2884,11 +3529,16 @@
      "name": "Virgin Mojito",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "mocktail",
+      "menthe",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Grog sans alcool",
+     "description": "Une boisson chaude et réconfortante, servie avec une rondelle de citron et un bâton de cannelle. Tout l'esprit du grog, sans alcool.",
      "happyHour": null,
      "id": "cmx22kha2018zpabxm6xrkrnq",
      "imageSource": "AI_GENERATED",
@@ -2899,7 +3549,13 @@
      "name": "Virgin Grog",
      "optionGroups": [],
      "price": 5800,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "boisson chaude",
+      "mocktail",
+      "cannelle",
+      "citron"
+     ]
     }
    ],
    "name": "L'Atelier du bar : Mocktails"
@@ -2909,8 +3565,10 @@
    "id": "cmwm7ewmt09ihpagwtb1gh3cj",
    "items": [
     {
-     "allergens": [],
-     "description": "Bloody Mary",
+     "allergens": [
+      "céleri"
+     ],
+     "description": "Le cocktail classique à base de vodka et de jus de tomate, servi sur glace avec une branche de céleri, une tranche de citron et une touche de poivre.",
      "happyHour": null,
      "id": "m1dcd9de2b6f61a2ba498c1ea",
      "imageSource": "AI_GENERATED",
@@ -2921,11 +3579,17 @@
      "name": "Bloody Mary",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "vodka",
+      "tomate",
+      "classique"
+     ]
     },
     {
      "allergens": [],
-     "description": "Vodka,Curaçao bleu, Malibu, Ananas",
+     "description": "Un cocktail en dégradé du bleu turquoise au vert tendre, servi sur glace pilée avec une touche mousseuse et un quartier d'ananas frais.",
      "happyHour": null,
      "id": "mdbbf11906435454295bc514e",
      "imageSource": "AI_ENHANCED",
@@ -2936,11 +3600,16 @@
      "name": "Blue Diamond",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcool",
+      "tropical",
+      "frais"
+     ]
     },
     {
      "allergens": [],
-     "description": "Cachaça, Maad, Citron, Sucre",
+     "description": "Notre version de la caïpirinha autour du maad, fruit acidulé d'Afrique de l'Ouest : servie sur glace pilée, relevée de rondelles de piment rouge et garnie d'une brochette de fruits.",
      "happyHour": null,
      "id": "m257f46108735d5ecc83399bc",
      "imageSource": "AI_ENHANCED",
@@ -2951,11 +3620,17 @@
      "name": "Caipi Maad",
      "optionGroups": [],
      "price": 7200,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "maad",
+      "pimenté",
+      "fruité"
+     ]
     },
     {
      "allergens": [],
-     "description": "Caipirinha",
+     "description": "Le cocktail brésilien emblématique : cachaça, citron vert pilé et sucre, servi sur glace pilée. Frais, acidulé et désaltérant.",
      "happyHour": null,
      "id": "m905eb7df358e4a642088cb42",
      "imageSource": "AI_ENHANCED",
@@ -2966,11 +3641,17 @@
      "name": "Caipirinha",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "brésilien",
+      "citron vert",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Cuba Libre",
+     "description": "Le grand classique cubain : rhum allongé au cola, servi bien frappé sur glaçons avec un quartier de citron vert pour une touche acidulée.",
      "happyHour": null,
      "id": "mf0356e8a7dbc1da57e8d8e17",
      "imageSource": "AI_ENHANCED",
@@ -2981,11 +3662,17 @@
      "name": "Cuba Libre",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "rhum",
+      "classique",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Vodka, Liqueur de café, Expresso, Sucre",
+     "description": "Un cocktail au café servi frais dans une coupe, coiffé d'une mousse crémeuse et de trois grains de café. Idéal pour prolonger la soirée.",
      "happyHour": null,
      "id": "m38f781cb103acc09eeb75e60",
      "imageSource": "AI_ENHANCED",
@@ -2996,11 +3683,16 @@
      "name": "Expresso Martini",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "café",
+      "alcool",
+      "signature bar"
+     ]
     },
     {
      "allergens": [],
-     "description": "Tequila, Triple sec, Citron, Sucre",
+     "description": "La margarita version glacée : une texture pilée et rafraîchissante, servie dans un verre au bord givré de sel et garnie d'une rondelle de citron vert.",
      "happyHour": null,
      "id": "m391dc46a51383cf6b62e7ac6",
      "imageSource": "AI_GENERATED",
@@ -3011,11 +3703,16 @@
      "name": "Frozen Margarita",
      "optionGroups": [],
      "price": 7200,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "glacé",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bombay Saphire, Sirop de basilic, Citron, Basilic frais",
+     "description": "Un cocktail frais à base de gin et de basilic, servi sur glace pilée avec une feuille de basilic. Une boisson vive et herbacée, idéale pour se rafraîchir.",
      "happyHour": null,
      "id": "m82286e0210e0b56b5b99cbee",
      "imageSource": "UPLOAD",
@@ -3026,11 +3723,17 @@
      "name": "Gin Basilic",
      "optionGroups": [],
      "price": 6800,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "gin",
+      "basilic",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bombaye Saphire, Tonic, Baies roses, Concombre, Angostura",
+     "description": "Gin tonic servi bien frais sur glace, avec une lamelle de concombre, quelques baies roses et un trait d'Angostura. Une version désaltérante à savourer face à l'océan.",
      "happyHour": null,
      "id": "m5ad55fae4990b9cb7d13ef65",
      "imageSource": "UPLOAD",
@@ -3041,11 +3744,17 @@
      "name": "Ginto du Cabanon",
      "optionGroups": [],
      "price": 6800,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "gin",
+      "alcoolisé",
+      "rafraîchissant",
+      "signature"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bombaye Saphire, Pamplemousse, Kiwi, Citron, Basilic, Gingembre",
+     "description": "Un cocktail vert et rafraîchissant servi sur glace, garni de basilic frais et d'une rondelle de citron vert. Une création de l'Atelier du bar, vive et désaltérante.",
      "happyHour": null,
      "id": "m0756336f2563882ac81706ce",
      "imageSource": "UPLOAD",
@@ -3056,11 +3765,16 @@
      "name": "Green Gordon",
      "optionGroups": [],
      "price": 6800,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "rafraîchissant",
+      "herbacé"
+     ]
     },
     {
      "allergens": [],
-     "description": "Jack Daniel's, Cointreau, Citron, Sucre, Sprite",
+     "description": "Un long drink pétillant servi bien frais sur glace, aux notes acidulées de citron, garni d'un quartier de citron. Un cocktail désaltérant pour accompagner vos soirées.",
      "happyHour": null,
      "id": "m72a1e4b42501e2d515bff04c",
      "imageSource": "AI_ENHANCED",
@@ -3071,11 +3785,17 @@
      "name": "Lynchburg Lemonade",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "citron",
+      "pétillant",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Rhum Havana Club 7, Rhum blanc, Triple sec, Citron, Orgeat",
+     "description": "Notre Mai Tai maison, servi sur glace pilée dans un verre court, décoré d'une tranche d'ananas et d'une cerise. Un cocktail aux teintes orangées, à savourer bien frais.",
      "happyHour": null,
      "id": "m1894cd662c7823622b70dafb",
      "imageSource": "UPLOAD",
@@ -3086,11 +3806,16 @@
      "name": "Mai Tai du Cabanon",
      "optionGroups": [],
      "price": 8900,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "tropical",
+      "signature du bar"
+     ]
     },
     {
      "allergens": [],
-     "description": "Vodka, Mangue, Piment Thai",
+     "description": "Un cocktail à la mangue servi bien frais sur glace, relevé d'une touche de piment pour une finale qui réchauffe. Garni de lamelles de mangue et d'un petit piment.",
      "happyHour": null,
      "id": "m012c3f3f588b7ca62a8f82b5",
      "imageSource": "AI_ENHANCED",
@@ -3101,11 +3826,17 @@
      "name": "Mango Fire",
      "optionGroups": [],
      "price": 6800,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "mangue",
+      "pimenté",
+      "fruité",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Jack Daniel's, Angostura, Eau gazeuse, Sucre, Menthe fraiche",
+     "description": "Le classique du Kentucky servi sur glace pilée, parfumé à la menthe fraîche. Une boisson ambrée, fraîche et aromatique, à siroter tranquillement.",
      "happyHour": null,
      "id": "ma73cf873dc7faaa11cc48e6b",
      "imageSource": "UPLOAD",
@@ -3116,11 +3847,17 @@
      "name": "Mint Julep",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "menthe",
+      "classique",
+      "frais"
+     ]
     },
     {
      "allergens": [],
-     "description": "Rhum agricol, Citron ,Menthe , Eau gazeuse, Sucre",
+     "description": "Le cocktail cubain par excellence : menthe fraîche et citron vert pilés, servis sur glace pilée dans un grand verre bien frais.",
      "happyHour": null,
      "id": "m68df9aeaa31d1ff7c4c3edbd",
      "imageSource": "AI_GENERATED",
@@ -3131,11 +3868,17 @@
      "name": "Mojito",
      "optionGroups": [],
      "price": 6900,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcool",
+      "rafraîchissant",
+      "menthe",
+      "citron vert"
+     ]
     },
     {
      "allergens": [],
-     "description": "Pina Colada",
+     "description": "Le cocktail tropical par excellence, servi frappé et onctueux dans un verre hurricane, garni d'une tranche d'ananas et d'une cerise.",
      "happyHour": null,
      "id": "md688929d623f8c1f824e4be5",
      "imageSource": "AI_GENERATED",
@@ -3146,11 +3889,18 @@
      "name": "Pina Colada",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "tropical",
+      "frappé",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Vodka, Liqueur de passion, Vanille, Citron, Prosecco",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un cocktail doré et mousseux servi en coupe, couronné d'une demi-passion fraîche, accompagné de son petit verre de bulles à côté.",
      "happyHour": null,
      "id": "mda0bbd3a03aca4991b261a0e",
      "imageSource": "AI_ENHANCED",
@@ -3161,11 +3911,16 @@
      "name": "Porn Star Martini",
      "optionGroups": [],
      "price": 8900,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcool",
+      "fruit de la passion",
+      "pétillant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bombaye Saphire, Triple sec, Citron, Sucre, Concombre",
+     "description": "Un cocktail vert pâle servi sur glace pilée, habillé de rubans de concombre le long du verre et d'une brochette de concombre en garniture. Frais et désaltérant.",
      "happyHour": null,
      "id": "m7e75e81ab1a6cd32828680bb",
      "imageSource": "UPLOAD",
@@ -3176,11 +3931,18 @@
      "name": "Royal Garden",
      "optionGroups": [],
      "price": 7200,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcool",
+      "frais",
+      "concombre"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Vin blanc, Jus, Fruits",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Notre sangria blanche, servie bien fraîche avec des morceaux de fruits : une boisson légère et désaltérante, idéale à partager à l'apéritif.",
      "happyHour": null,
      "id": "mb1575b7179f8b7cde0114f71",
      "imageSource": "UPLOAD",
@@ -3191,11 +3953,19 @@
      "name": "Sangria Blanche",
      "optionGroups": [],
      "price": 6500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "vin blanc",
+      "fruité",
+      "rafraîchissant"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Vin rouge, Jus, Fruits",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Une sangria rouge servie bien fraîche au verre, à base de vin rouge, pour un moment convivial à l'apéritif ou en accompagnement de votre repas.",
      "happyHour": null,
      "id": "m5f2790966f10e14970cf91f3",
      "imageSource": "UPLOAD",
@@ -3206,11 +3976,19 @@
      "name": "Sangria rouge",
      "optionGroups": [],
      "price": 6500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "vin rouge",
+      "apéritif",
+      "rafraîchissant"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Apérol, Prosecco, Eau gazeuse, Jus, Fruits",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Le Spritz Aperol servi dans un grand verre ballon sur glace, avec une tranche d'orange et quelques morceaux de fraise. Pétillant, doux-amer et rafraîchissant pour l'apéritif.",
      "happyHour": null,
      "id": "md37fc4e7d17b1b4b989bf158",
      "imageSource": "AI_GENERATED",
@@ -3221,11 +3999,17 @@
      "name": "Spritz Aperol",
      "optionGroups": [],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcoolisé",
+      "apéritif",
+      "pétillant",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Téquila Sunrise",
+     "description": "Le cocktail classique à la tequila, servi sur glace dans un verre haut, avec son dégradé du rouge profond à l'orange doré, garni d'une tranche d'orange et d'une cerise.",
      "happyHour": null,
      "id": "m1e7f7a80f1a64cf8d2ada20b",
      "imageSource": "AI_GENERATED",
@@ -3236,11 +4020,17 @@
      "name": "Téquila Sunrise",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "alcool",
+      "tequila",
+      "classique",
+      "rafraîchissant"
+     ]
     },
     {
      "allergens": [],
-     "description": "Whisky Sour",
+     "description": "Le classique du bar : whisky secoué avec citron, coiffé d'une mousse blanche onctueuse et garni d'une rondelle d'agrume séchée et d'un brin de romarin.",
      "happyHour": null,
      "id": "m43110ba1a9199a3cd001483a",
      "imageSource": "AI_ENHANCED",
@@ -3251,7 +4041,13 @@
      "name": "Whisky Sour",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "cocktail",
+      "whisky",
+      "classique",
+      "acidulé",
+      "alcoolisé"
+     ]
     }
    ],
    "name": "L'Atelier du bar : Cocktails"
@@ -3261,8 +4057,10 @@
    "id": "m30b62d1e8e75bcce954ba1f4",
    "items": [
     {
-     "allergens": [],
-     "description": "Champagne Brut",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne Brut Veuve Pelletier, servi bien frais dans son seau à glace. Des bulles fines et une robe dorée pour accompagner vos moments à partager.",
      "happyHour": null,
      "id": "mc74453162052f9f67a84f4a4",
      "imageSource": "AI_GENERATED",
@@ -3273,11 +4071,19 @@
      "name": "Veuve Pelletier",
      "optionGroups": [],
      "price": 75000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "brut",
+      "bulles",
+      "alcool",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Brut",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Le Champagne Brut Cordon Rouge de la maison G.H. Mumm, reconnaissable à son ruban rouge. Une bouteille à partager, servie bien fraîche pour vos célébrations.",
      "happyHour": null,
      "id": "cmx0ftrgm0572pamm09142p3i",
      "imageSource": "AI_GENERATED",
@@ -3288,11 +4094,19 @@
      "name": "Mumm - Cordon Rouge",
      "optionGroups": [],
      "price": 95000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "brut",
+      "bouteille",
+      "à partager",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Moët & Chandon - Brut Imperial",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Bouteille de champagne Moët & Chandon Brut Impérial. Un brut à servir bien frais pour l'apéritif ou les célébrations.",
      "happyHour": null,
      "id": "m227902fc08cdc8e9214e8223",
      "imageSource": "AI_ENHANCED",
@@ -3303,11 +4117,19 @@
      "name": "Moët & Chandon - Brut Imperial",
      "optionGroups": [],
      "price": 110000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "brut",
+      "bouteille 75 cl",
+      "alcool",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Brut",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne brut de la maison Bollinger, fondée en 1829 à Aÿ. Bouteille de 75 cl à partager pour vos célébrations, à servir bien frais.",
      "happyHour": null,
      "id": "m24fac6fe483571fa14a4dd73",
      "imageSource": "UPLOAD",
@@ -3318,11 +4140,19 @@
      "name": "Bollinger-Spécial Cuvée",
      "optionGroups": [],
      "price": 170000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "brut",
+      "bouteille 75 cl",
+      "à partager",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Brut Millésimé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Dom Pérignon Vintage 2013, champagne brut millésimé, servi bien frais en seau à glace. Une bouteille d'exception pour vos célébrations.",
      "happyHour": null,
      "id": "m9c65763162350e5c6eef18ee",
      "imageSource": "AI_GENERATED",
@@ -3333,11 +4163,19 @@
      "name": "Dom Pérignon 2013",
      "optionGroups": [],
      "price": 320000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "millésimé",
+      "brut",
+      "alcool",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Brut Millésimé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Dom Pérignon millésime 2012, champagne brut servi bien frais. Une bouteille à partager pour célébrer un moment d'exception.",
      "happyHour": null,
      "id": "cmwzb4mx6024epaqespr288vg",
      "imageSource": "AI_GENERATED",
@@ -3348,11 +4186,19 @@
      "name": "Dom Pérignon 2012",
      "optionGroups": [],
      "price": 360000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "millésimé",
+      "brut",
+      "alcool",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Brut",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Le champagne brut de la maison Ruinart, fondée en 1729, servi en bouteille. Des bulles fines et une bouche fraîche, idéales pour trinquer ou accompagner l'apéritif.",
      "happyHour": null,
      "id": "m05ef914fd055c179d02383f3",
      "imageSource": "UPLOAD",
@@ -3363,11 +4209,19 @@
      "name": "Ruinart Brut",
      "optionGroups": [],
      "price": 145000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "brut",
+      "bouteille",
+      "à partager",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Brut",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne Brut de la maison Louis Roederer, servi bien frais à table. Une bulle fine pour accompagner vos célébrations et vos moments à partager.",
      "happyHour": null,
      "id": "mae6b811d75a9645e4421e218",
      "imageSource": "AI_ENHANCED",
@@ -3378,11 +4232,19 @@
      "name": "Louis Roederer",
      "optionGroups": [],
      "price": 195000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "brut",
+      "bouteille",
+      "à partager",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Blanc de Blancs",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne Ruinart Blanc de Blancs Brut, issu à 100 % de chardonnay. Idéal pour célébrer une grande occasion.",
      "happyHour": null,
      "id": "m6a5b1c28eae425f95c123ee1",
      "imageSource": "UPLOAD",
@@ -3393,11 +4255,19 @@
      "name": "Ruinart - Blanc de Blancs",
      "optionGroups": [],
      "price": 220000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "brut",
+      "chardonnay",
+      "alcool",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Rosé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne rosé Grand Cru de la maison Hervé Dubois, servi bien frais. Une robe rose saumon et de fines bulles, idéal pour l'apéritif ou une célébration.",
      "happyHour": null,
      "id": "cmx0fwv5n058opammv29x7zs2",
      "imageSource": "AI_GENERATED",
@@ -3408,11 +4278,19 @@
      "name": "Hervé Dubois rosé - Grand Cru",
      "optionGroups": [],
      "price": 95000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "rosé",
+      "grand cru",
+      "alcool",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Rosé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Le champagne rosé de la maison Bollinger, servi frais en bouteille. Une bulle fine et élégante pour célébrer un moment à partager.",
      "happyHour": null,
      "id": "md69a93b6bb94f9dd47dc6b87",
      "imageSource": "AI_GENERATED",
@@ -3423,11 +4301,19 @@
      "name": "Bollinger",
      "optionGroups": [],
      "price": 210000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "rosé",
+      "bouteille",
+      "à partager",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Rosé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Le champagne rosé de la maison Nicolas Feuillatte, servi en bouteille. Idéal pour trinquer à plusieurs ou accompagner un moment de fête.",
      "happyHour": null,
      "id": "m0260c91a185881a24e4474ec",
      "imageSource": "UPLOAD",
@@ -3438,11 +4324,19 @@
      "name": "Nicolas Feuillate",
      "optionGroups": [],
      "price": 115000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "rosé",
+      "alcool",
+      "à partager",
+      "fête"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Impérial Rosé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Le champagne rosé Impérial de la maison Moët & Chandon, à servir bien frais pour accompagner vos célébrations et vos moments à partager.",
      "happyHour": null,
      "id": "m8c50a2a350bb2030e6a6fec0",
      "imageSource": "UPLOAD",
@@ -3453,11 +4347,19 @@
      "name": "Moët et Chandon impérial rosé",
      "optionGroups": [],
      "price": 135000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "rosé",
+      "alcool",
+      "bouteille",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Rosé Millésimé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne millésimé 2015 de la maison Louis Roederer, fondée en 1776. Une bouteille d'une seule année de récolte, à partager pour vos célébrations.",
      "happyHour": null,
      "id": "ma2e5d9a93b7a432835cff1d2",
      "imageSource": "AI_ENHANCED",
@@ -3468,11 +4370,19 @@
      "name": "Louis Roederer - 2015",
      "optionGroups": [],
      "price": 239000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "millésimé",
+      "2015",
+      "Louis Roederer",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Rosé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne rosé de la maison Ruinart, fondée en 1729. Des bulles fines à partager pour accompagner vos célébrations.",
      "happyHour": null,
      "id": "m1501071533a8c591b3cf368a",
      "imageSource": "AI_ENHANCED",
@@ -3483,11 +4393,19 @@
      "name": "Ruinart",
      "optionGroups": [],
      "price": 210000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "rosé",
+      "Ruinart",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne Rosé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Champagne rosé de la maison Veuve Clicquot, servi bien frais pour vos célébrations et soirées entre amis.",
      "happyHour": null,
      "id": "mf3b90ca6e197c4ec2d6ae802",
      "imageSource": "AI_GENERATED",
@@ -3498,11 +4416,19 @@
      "name": "Veuve Cliquot",
      "optionGroups": [],
      "price": 170000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "rosé",
+      "alcool",
+      "à partager",
+      "fête"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Prosecco",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Prosecco Superiore Valdobbiadene DOCG de la maison Corner, cuvée Grand Cuvée. Un vin effervescent italien à partager pour l'apéritif ou les occasions festives.",
      "happyHour": null,
      "id": "me64ec5010a41a9da82e48a93",
      "imageSource": "UPLOAD",
@@ -3513,11 +4439,19 @@
      "name": "Corner DOGG - Valdobbiadenne",
      "optionGroups": [],
      "price": 38000,
-     "tags": []
+     "tags": [
+      "prosecco",
+      "vin effervescent",
+      "italie",
+      "bouteille",
+      "apéritif"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Champagne sans alcool",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Freixenet 0.0 blanc pétillant sans alcool, servi bien frais. Une bouteille à bulles fines pour trinquer sans alcool à table ou en terrasse.",
      "happyHour": null,
      "id": "mdf25d272b1b1e9a36897599f",
      "imageSource": "AI_GENERATED",
@@ -3528,7 +4462,12 @@
      "name": "Freixenet blanc - 0°",
      "optionGroups": [],
      "price": 19600,
-     "tags": []
+     "tags": [
+      "sans alcool",
+      "pétillant",
+      "bouteille",
+      "à partager"
+     ]
     }
    ],
    "name": "Champagnes"
@@ -3538,8 +4477,10 @@
    "id": "m95b307db1e652bdcd321a593",
    "items": [
     {
-     "allergens": [],
-     "description": "Champagne Veuve Pelletier",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Une coupe de Champagne Veuve Pelletier servie bien fraîche, aux fines bulles dorées. Idéale pour l'apéritif ou pour trinquer à une belle occasion.",
      "happyHour": null,
      "id": "mea9eb2e51d7571d46cdacbbd",
      "imageSource": "UPLOAD",
@@ -3550,11 +4491,19 @@
      "name": "Coupe de Champagne",
      "optionGroups": [],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "champagne",
+      "vin au verre",
+      "bulles",
+      "apéritif",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Valdobbiadenne (Proseco)",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Une coupe de Prosecco de Valdobbiadene, vin effervescent italien aux fines bulles, servie bien fraîche à l'apéritif ou pour accompagner votre repas.",
      "happyHour": null,
      "id": "m7d9c0afbbe0b186fd0c25bde",
      "imageSource": "AI_ENHANCED",
@@ -3565,11 +4514,19 @@
      "name": "Coupe de Prosecco",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "vin effervescent",
+      "prosecco",
+      "italie",
+      "apéritif",
+      "au verre"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Sauvignon / Il est explosif et cela nous donne envie d'y tremper les lèvres rapidement.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de vin blanc vif et expressif, servi bien frais, qui donne envie d'y tremper les lèvres sans attendre.",
      "happyHour": null,
      "id": "cmwxon2z301eppa4dop5vg0wv",
      "imageSource": "AI_GENERATED",
@@ -3580,11 +4537,17 @@
      "name": "V.v Chardonnay",
      "optionGroups": [],
      "price": 5600,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "au verre",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Le Sylvaner est un vin magique !! Magique de fraîcheur, de tension, de vivacité et de nervosité.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de Sylvaner, vin blanc sec et vif, tout en fraîcheur et en tension. Servi bien frais, idéal pour accompagner vos plats ou se désaltérer.",
      "happyHour": null,
      "id": "m6eba23eeb8260f90e8922244",
      "imageSource": "AI_GENERATED",
@@ -3595,11 +4558,19 @@
      "name": "V.v Sylvaner",
      "optionGroups": [],
      "price": 5900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "au verre",
+      "sylvaner",
+      "frais",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Macon Village Terres secrètes. Robe or jaune doré brillant. Nez frais et balsamique sur fruits blancs.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de Mâcon-Villages Terres Secrètes à la robe or jaune brillant, au nez frais et balsamique sur les fruits blancs.",
      "happyHour": null,
      "id": "m7be78b183d15eaa10c0dfa12",
      "imageSource": "AI_GENERATED",
@@ -3610,11 +4581,19 @@
      "name": "V.v Macon blanc",
      "optionGroups": [],
      "price": 6900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "au verre",
+      "Bourgogne",
+      "Mâcon-Villages",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "\"Syrah - Braucol\" Belle robe rose pâle limpide.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de rosé Petits Clément, assemblage de Syrah et Braucol, à la robe rose pâle et limpide. Servi bien frais, idéal pour accompagner l'apéritif ou un repas léger.",
      "happyHour": null,
      "id": "m2d2cddf897a96a5da6d4031f",
      "imageSource": "AI_GENERATED",
@@ -3625,11 +4604,19 @@
      "name": "V.v Petits Clément rosé",
      "optionGroups": [],
      "price": 5600,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "au verre",
+      "Syrah",
+      "Braucol",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Nez Frais et agrumé sur la framboise et l'amande fraîche.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un gris de la gamme Terre Marine servi au verre : nez frais et agrumé, sur des notes de framboise et d'amande fraîche. À déguster bien frais.",
      "happyHour": null,
      "id": "m206e13afb8099b8ae3500350",
      "imageSource": "AI_GENERATED",
@@ -3640,11 +4627,19 @@
      "name": "V.v Terre Marine Gris",
      "optionGroups": [],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "vin",
+      "vin gris",
+      "au verre",
+      "frais",
+      "agrumé"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Arôme gourmand d'écorce d'orange et de groseille.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de rosé M de Minuty, servi bien frais, aux arômes gourmands d'écorce d'orange et de groseille. Idéal pour accompagner un moment en terrasse.",
      "happyHour": null,
      "id": "cmwz1hh5t00fqpaqedplj4mcu",
      "imageSource": "AI_GENERATED",
@@ -3655,11 +4650,19 @@
      "name": "V.V M de Minuty",
      "optionGroups": [],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "au verre",
+      "Provence",
+      "fruité",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Merlot Duras. Côtes du Tarn\nBelle robe rouge cerise. Nez fruité de cassis et groseille.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de rouge des Côtes du Tarn, assemblage de merlot et de duras. Robe cerise et nez fruité de cassis et de groseille.",
      "happyHour": null,
      "id": "m0cb5317c360331696e6521e3",
      "imageSource": "AI_GENERATED",
@@ -3670,11 +4673,19 @@
      "name": "V.v Petit Clément rouge",
      "optionGroups": [],
      "price": 5600,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "au verre",
+      "Côtes du Tarn",
+      "merlot",
+      "fruité"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Vieilles vignes. Côtes du Rhône.\nNez expressif avec ses parfums fruités et épicés évoquant la fraise confiturée.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de Côtes du Rhône rouge issu de vieilles vignes, fruité et épicé, aux notes gourmandes de fraise confiturée.",
      "happyHour": null,
      "id": "m862a7fe24c80848b7388e27c",
      "imageSource": "AI_GENERATED",
@@ -3685,11 +4696,19 @@
      "name": "V.v St Privat",
      "optionGroups": [],
      "price": 6400,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Côtes du Rhône",
+      "vieilles vignes",
+      "au verre",
+      "fruité"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Médoc. \nLe bouquet est franc et on y perçoit de façon nette et précise des fruits bleus bien mûrs.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de vin rouge du Médoc au bouquet franc, où s'expriment avec netteté des notes de fruits bleus bien mûrs.",
      "happyHour": null,
      "id": "me1b0252b3eb9ccff72251427",
      "imageSource": "AI_GENERATED",
@@ -3700,7 +4719,13 @@
      "name": "V.v Château Les Artigues",
      "optionGroups": [],
      "price": 7900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Médoc",
+      "Bordeaux",
+      "au verre",
+      "alcool"
+     ]
     }
    ],
    "name": "Vins au verre"
@@ -3710,8 +4735,10 @@
    "id": "cmx1vvcjt00qnpawit6rerzid",
    "items": [
     {
-     "allergens": [],
-     "description": "Les Petits Cléments\"Merlot - Duras\"",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Les Petits Clément, un vin rouge qui associe le merlot et le duras, cépage du Sud-Ouest. Une bouteille à partager autour d'un repas.",
      "happyHour": null,
      "id": "m770656541d137b6713576f57",
      "imageSource": "AI_ENHANCED",
@@ -3722,11 +4749,19 @@
      "name": "Les Petits Cléments\"Merlot - Duras\"",
      "optionGroups": [],
      "price": 23900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "merlot",
+      "duras",
+      "bouteille",
+      "Sud-Ouest"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Les Parcelles-Famille Cros Pujol\"Merlot\"",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge de cépage Merlot signé Famille Cros-Pujol, mis en bouteille à la propriété en France. Une bouteille à partager pour accompagner votre repas.",
      "happyHour": null,
      "id": "m0e3cf15f5f666e75a02d1233",
      "imageSource": "AI_ENHANCED",
@@ -3737,11 +4772,19 @@
      "name": "Les Parcelles-Famille Cros Pujol\"Merlot\"",
      "optionGroups": [],
      "price": 25400,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "merlot",
+      "France",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château La Négly\"La Côte\"",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge du Château La Négly, cuvée « La Côte », AOP La Clape en Languedoc. Une bouteille de la Famille Paux-Rosset à partager autour d'un repas.",
      "happyHour": null,
      "id": "m18e117058e72c0ea9db49472",
      "imageSource": "UPLOAD",
@@ -3752,11 +4795,19 @@
      "name": "Château La Négly\"La Côte\"",
      "optionGroups": [],
      "price": 42900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "La Clape",
+      "Languedoc",
+      "AOP",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Purple Malbec Château Lagrezette",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Bouteille de Purple « The Original » Malbec du Château Lagrezette, un vin rouge issu du cépage malbec. À partager autour d'un bon repas.",
      "happyHour": null,
      "id": "md21eb31ff3c219cbb6b2c831",
      "imageSource": "UPLOAD",
@@ -3767,11 +4818,18 @@
      "name": "Purple Malbec Château Lagrezette",
      "optionGroups": [],
      "price": 29600,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "malbec",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Tortue - Vignoble Uby",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge du Vignoble Uby, reconnaissable à son étiquette ornée d'une tortue. Une bouteille à partager pour accompagner votre repas.",
      "happyHour": null,
      "id": "meaf8c1b85cfe9386f83499de",
      "imageSource": "AI_GENERATED",
@@ -3782,11 +4840,17 @@
      "name": "Tortue - Vignoble Uby",
      "optionGroups": [],
      "price": 27800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "bouteille",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Les 2 Crétes de Castelmaure 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rouge des Corbières (AOP), millésime 2018, signé Castelmaure et mis en bouteille à la propriété. Une bouteille à partager autour d'un plat de viande ou d'un repas convivial.",
      "happyHour": null,
      "id": "m2f3d4e6edf45b1a822ad84c9",
      "imageSource": "AI_ENHANCED",
@@ -3797,11 +4861,19 @@
      "name": "Les 2 Crétes de Castelmaure 2018",
      "optionGroups": [],
      "price": 35800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Corbières",
+      "AOP",
+      "millésime 2018",
+      "Languedoc"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Domaine de Longueroche",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge AOC Corbières, cuvée Tradition 2019 du Domaine de Longueroche, mis en bouteille au domaine par Roger Bertrand, vigneron éleveur. Bouteille de 75 cl.",
      "happyHour": null,
      "id": "m76f47ae7f0fd0a463ee4db26",
      "imageSource": "UPLOAD",
@@ -3812,7 +4884,13 @@
      "name": "Domaine de Longueroche",
      "optionGroups": [],
      "price": 29800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Corbières",
+      "AOC",
+      "France",
+      "75 cl"
+     ]
     },
     {
      "allergens": [],
@@ -5517,7 +6595,7 @@
    "items": [
     {
      "allergens": [],
-     "description": "Aberlour 12ans",
+     "description": "Single malt du Speyside vieilli 12 ans en double fût (chêne américain et fût de sherry), pour un équilibre entre notes fruitées et épicées. À déguster sec ou sur glace.",
      "happyHour": null,
      "id": "mbd4c71b30687434e73ef7941",
      "imageSource": "UPLOAD",
@@ -5561,11 +6639,17 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "single malt",
+      "Écosse",
+      "Speyside",
+      "12 ans"
+     ]
     },
     {
      "allergens": [],
-     "description": "Absolut Vodka",
+     "description": "La vodka suédoise Absolut, pure et nette en bouche. À savourer bien fraîche sur glaçons ou en base de vos cocktails préférés.",
      "happyHour": null,
      "id": "m8c44dfd85ee79ad6a3d8d5bc",
      "imageSource": "AI_GENERATED",
@@ -5609,11 +6693,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "vodka",
+      "spiritueux",
+      "alcool",
+      "suède",
+      "sur glace"
+     ]
     },
     {
      "allergens": [],
-     "description": "Armagnac",
+     "description": "Bas-Armagnac de la maison Delord, distillerie familiale depuis 1893. Une eau-de-vie gasconne ambrée, à déguster lentement en digestif.",
      "happyHour": null,
      "id": "m5070d593fd6ad77157c7258f",
      "imageSource": "UPLOAD",
@@ -5624,11 +6714,17 @@
      "name": "Armagnac",
      "optionGroups": [],
      "price": 9500,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "armagnac",
+      "digestif",
+      "France",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Armagnac Chabot XO",
+     "description": "Armagnac Chabot XO Superior, eau-de-vie de Gascogne à la robe ambrée, présenté dans son flacon rayonnant emblématique. À déguster lentement en digestif.",
      "happyHour": null,
      "id": "m3b080fcb66fed9fa6f0c3b7a",
      "imageSource": "UPLOAD",
@@ -5639,11 +6735,19 @@
      "name": "Armagnac Chabot XO",
      "optionGroups": [],
      "price": 25000,
-     "tags": []
+     "tags": [
+      "armagnac",
+      "XO",
+      "digestif",
+      "spiritueux",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Baileys",
+     "allergens": [
+      "lait"
+     ],
+     "description": "Liqueur irlandaise à la crème et au whiskey, servie sur glaçons dans un verre bas. Douce et onctueuse, parfaite en digestif.",
      "happyHour": null,
      "id": "m1699f29c0472cd89940fd6d7",
      "imageSource": "AI_GENERATED",
@@ -5654,11 +6758,17 @@
      "name": "Baileys",
      "optionGroups": [],
      "price": 6500,
-     "tags": []
+     "tags": [
+      "liqueur",
+      "digestif",
+      "crémeux",
+      "sur glace",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bas Armagnac Castarede",
+     "description": "Bas Armagnac VSOP de la maison Castarède, fondée en 1832 à Mauléon-d'Armagnac (Gers). Une eau-de-vie AOC ambrée à 40 % vol., à déguster en digestif.",
      "happyHour": null,
      "id": "m2f57dffb9361c5a0cb681cd5",
      "imageSource": "UPLOAD",
@@ -5669,11 +6779,17 @@
      "name": "Bas Armagnac Castarede",
      "optionGroups": [],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "armagnac",
+      "VSOP",
+      "digestif",
+      "France",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bellevoye Blanc",
+     "description": "Whisky français triple malt Bellevoye, affiné en finition fûts de Sauternes. Une bouteille à la robe ambrée, à déguster pur ou sur glace.",
      "happyHour": null,
      "id": "m233a80a52bc70fe5714afab3",
      "imageSource": "UPLOAD",
@@ -5717,11 +6833,19 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "France",
+      "triple malt",
+      "finition Sauternes",
+      "spiritueux"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bellevoye Noir",
+     "allergens": [
+      "gluten (orge maltée)"
+     ],
+     "description": "Whisky français triple malt Bellevoye, édition tourbée. Une bouteille ambrée au caractère fumé, présentée dans son coffret noir et or.",
      "happyHour": null,
      "id": "m5dc2a3d7fd97e459c949cb87",
      "imageSource": "UPLOAD",
@@ -5765,11 +6889,19 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "France",
+      "triple malt",
+      "tourbé",
+      "coffret"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bellevoye Rouge",
+     "allergens": [
+      "gluten (céréales maltées)"
+     ],
+     "description": "Whisky français triple malt Bellevoye Rouge, affiné en finition Grand Cru. Présenté dans son flacon ciselé et son coffret rouge, idéal à déguster ou à offrir.",
      "happyHour": null,
      "id": "m781680c07c924bb2f511d4cc",
      "imageSource": "UPLOAD",
@@ -5813,11 +6945,19 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "France",
+      "triple malt",
+      "finition Grand Cru",
+      "coffret"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bellevoye Violet",
+     "allergens": [
+      "gluten (orge maltée)"
+     ],
+     "description": "Whisky français triple malt Bellevoye Violet, affiné en finition prune. Une bouteille élégante à déguster sec ou sur glace.",
      "happyHour": null,
      "id": "m38ba7853c6173258f493b38d",
      "imageSource": "UPLOAD",
@@ -5861,11 +7001,17 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "français",
+      "triple malt",
+      "finition prune",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bombay Saphir",
+     "description": "Gin Bombay Sapphire servi sur glace, relevé d'un quartier de citron vert. Un verre net et rafraîchissant, idéal pour ouvrir la soirée.",
      "happyHour": null,
      "id": "m9c6d10b460f58ed24e28b6e1",
      "imageSource": "AI_GENERATED",
@@ -5909,11 +7055,16 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "gin",
+      "spiritueux",
+      "alcool",
+      "apéritif"
+     ]
     },
     {
      "allergens": [],
-     "description": "Botanist",
+     "description": "The Botanist, gin sec de l'île d'Islay en Écosse, distillé avec 22 plantes cueillies sur l'île. Servi sur glace, pour des notes florales et herbacées.",
      "happyHour": null,
      "id": "mb77c5e27767ae3719c957b4c",
      "imageSource": "AI_GENERATED",
@@ -5957,11 +7108,17 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "gin",
+      "écosse",
+      "islay",
+      "spiritueux",
+      "botanique"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bourbon Jack Daniel's",
+     "description": "Jack Daniel's Old No.7, le whiskey du Tennessee (40 % vol.) aux notes boisées et légèrement sucrées, à déguster sec, sur glace ou en cocktail.",
      "happyHour": null,
      "id": "maf45ff514112fdc809264d52",
      "imageSource": "UPLOAD",
@@ -6005,11 +7162,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "whiskey",
+      "spiritueux",
+      "alcool",
+      "tennessee",
+      "jack daniel's"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bourbon JD Silver",
+     "description": "Jack Daniel's Silver Select, un Tennessee whiskey Single Barrel : chaque bouteille provient d'un seul fût. À déguster sec ou avec un glaçon.",
      "happyHour": null,
      "id": "mfd619120f41534c67d2f50a1",
      "imageSource": "UPLOAD",
@@ -6053,11 +7216,17 @@
       }
      ],
      "price": 9400,
-     "tags": []
+     "tags": [
+      "whiskey",
+      "Tennessee",
+      "single barrel",
+      "Jack Daniel's",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Bourbon Woodford",
+     "description": "Woodford Reserve Distiller's Select, bourbon whiskey straight du Kentucky titrant 43,2 % vol. Une bouteille de 70 cl à la robe ambrée, à déguster sec, sur glace ou en cocktail.",
      "happyHour": null,
      "id": "mafe72484e7904b6d29cda403",
      "imageSource": "UPLOAD",
@@ -6101,11 +7270,19 @@
       }
      ],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "bourbon",
+      "whiskey",
+      "Kentucky",
+      "spiritueux",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bulldog",
+     "allergens": [
+      "céréales (distillées)"
+     ],
+     "description": "Bulldog London Dry Gin, distillé à partir de grains 100 % britanniques. Un gin sec et net, à savourer sur glace ou allongé en gin tonic.",
      "happyHour": null,
      "id": "m5483ce028bdca316b2b3721e",
      "imageSource": "AI_GENERATED",
@@ -6149,11 +7326,17 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "gin",
+      "london dry",
+      "spiritueux",
+      "alcool",
+      "sur glace"
+     ]
     },
     {
      "allergens": [],
-     "description": "Calvados",
+     "description": "Calvados AOC de la Cave de la Loterie, vieilli 12 ans. Une eau-de-vie de cidre normande, à déguster en digestif. 41,7 % vol.",
      "happyHour": null,
      "id": "m0ae3aff5f51ea91481300e9d",
      "imageSource": "UPLOAD",
@@ -6164,11 +7347,17 @@
      "name": "Calvados",
      "optionGroups": [],
      "price": 9500,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "calvados",
+      "digestif",
+      "normandie",
+      "12 ans"
+     ]
     },
     {
      "allergens": [],
-     "description": "Calvados Lecompte",
+     "description": "Calvados Pays d'Auge de la maison Lecompte, eau-de-vie de cidre normande issue d'une double distillation. Notes de pomme mûrie et de bois, à déguster en digestif.",
      "happyHour": null,
      "id": "m769b0acd248064707a051d4c",
      "imageSource": "UPLOAD",
@@ -6179,11 +7368,17 @@
      "name": "Calvados Lecompte",
      "optionGroups": [],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "calvados",
+      "digestif",
+      "Normandie",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Campari",
+     "description": "L'amer italien au rouge éclatant, servi sur glace avec une tranche d'orange. Une amertume franche et des notes d'agrumes, idéal en apéritif.",
      "happyHour": null,
      "id": "mb164b2705487ae0f3c0c117b",
      "imageSource": "AI_GENERATED",
@@ -6227,11 +7422,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "apéritif",
+      "amer",
+      "italien",
+      "alcool",
+      "sur glace"
+     ]
     },
     {
      "allergens": [],
-     "description": "Chivas 12ans",
+     "description": "Chivas Regal 12 ans, blended Scotch whisky vieilli 12 ans. À déguster sec, sur glace ou allongé, selon votre préférence.",
      "happyHour": null,
      "id": "m3d3049527cccbc616e1281de",
      "imageSource": "UPLOAD",
@@ -6275,11 +7476,17 @@
       }
      ],
      "price": 11000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "scotch",
+      "12 ans",
+      "spiritueux",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Chivas 18ans",
+     "description": "Chivas Regal 18 ans Gold Signature, blended scotch whisky vieilli 18 ans en Écosse. 40 % vol., à déguster pur ou sur glace.",
      "happyHour": null,
      "id": "m51e08534eaba101596640b24",
      "imageSource": "UPLOAD",
@@ -6323,11 +7530,17 @@
       }
      ],
      "price": 20000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "scotch",
+      "alcool",
+      "18 ans",
+      "blended"
+     ]
     },
     {
      "allergens": [],
-     "description": "Cognac Hennessy XO",
+     "description": "Cognac Hennessy X.O, servi dans sa carafe emblématique. Une robe ambrée profonde, à déguster lentement, nature ou sur glace.",
      "happyHour": null,
      "id": "m935e6f7d2246cb8b225e1911",
      "imageSource": "UPLOAD",
@@ -6338,11 +7551,17 @@
      "name": "Cognac Hennessy XO",
      "optionGroups": [],
      "price": 25000,
-     "tags": []
+     "tags": [
+      "cognac",
+      "spiritueux",
+      "digestif",
+      "alcool",
+      "premium"
+     ]
     },
     {
      "allergens": [],
-     "description": "Cognac V.S.O.P",
+     "description": "Un cognac V.S.O.P à la robe ambrée, servi dans un verre ballon pour en apprécier les arômes. À déguster lentement, en digestif ou pour prolonger la soirée.",
      "happyHour": null,
      "id": "mf2a0417dc5d81c77ba255c39",
      "imageSource": "AI_GENERATED",
@@ -6353,11 +7572,16 @@
      "name": "Cognac V.S.O.P",
      "optionGroups": [],
      "price": 9500,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "cognac",
+      "digestif",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Cognac XO",
+     "description": "Cognac XO, eau-de-vie de vin longuement vieillie en fût, à la robe ambrée profonde. À déguster pur ou sur glace, idéalement en fin de repas.",
      "happyHour": null,
      "id": "mc0ac72b28f459a1b4d2050b5",
      "imageSource": "UPLOAD",
@@ -6368,11 +7592,16 @@
      "name": "Cognac XO",
      "optionGroups": [],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "cognac",
+      "digestif",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Dimple",
+     "description": "Dimple 15 ans, blended Scotch whisky vieilli 15 ans, reconnaissable à sa bouteille au verre creusé et cerclé d'un filet doré. Une maison écossaise fondée en 1893, à savourer pur ou sur glace.",
      "happyHour": null,
      "id": "mf1651e6062ac1f69e24a215a",
      "imageSource": "UPLOAD",
@@ -6416,11 +7645,17 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "scotch",
+      "blended",
+      "15 ans",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Eau de vie Framboise",
+     "description": "Eau-de-vie de framboise Vieille Réserve, limpide et parfumée, aux arômes intenses de fruit rouge. À déguster bien fraîche en digestif.",
      "happyHour": null,
      "id": "m90a60e874df7952140474a8a",
      "imageSource": "UPLOAD",
@@ -6431,11 +7666,17 @@
      "name": "Eau de vie Framboise",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "digestif",
+      "framboise",
+      "eau-de-vie",
+      "alcool fort"
+     ]
     },
     {
      "allergens": [],
-     "description": "Eau de vie Mirabelle",
+     "description": "Eau de vie de mirabelle de la maison Edmond Briottet, à Dijon : un spiritueux limpide aux arômes fruités de mirabelle, idéal en digestif.",
      "happyHour": null,
      "id": "m8ea28f8ee9068c6c5d0adf96",
      "imageSource": "UPLOAD",
@@ -6446,11 +7687,17 @@
      "name": "Eau de vie Mirabelle",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "eau de vie",
+      "mirabelle",
+      "digestif",
+      "France"
+     ]
     },
     {
      "allergens": [],
-     "description": "Eau de vie Poire",
+     "description": "Eau-de-vie de poire servie dans une carafe où repose un fruit entier. Un alcool clair aux notes fruitées, à déguster en digestif.",
      "happyHour": null,
      "id": "m33b93f3e025868ee2d8760bb",
      "imageSource": "AI_ENHANCED",
@@ -6461,11 +7708,16 @@
      "name": "Eau de vie Poire",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "digestif",
+      "poire",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Eau de vie Prune",
+     "description": "Eau-de-vie de prune d'ente élevée en fûts de chêne, issue du cœur de chauffe. Robe ambrée et notes de prune, à savourer en digestif. 42 % vol.",
      "happyHour": null,
      "id": "mca10ecc260d37e21c4da657b",
      "imageSource": "UPLOAD",
@@ -6476,11 +7728,17 @@
      "name": "Eau de vie Prune",
      "optionGroups": [],
      "price": 7500,
-     "tags": []
+     "tags": [
+      "digestif",
+      "prune",
+      "eau-de-vie",
+      "fût de chêne",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Get 27",
+     "description": "Get 27, liqueur de menthe française fabriquée à base de menthes poivrées selon une recette secrète depuis 1796. Une fraîcheur intense, à déguster sur glace pilée.",
      "happyHour": null,
      "id": "m7296a0df60d12c178aa32954",
      "imageSource": "AI_ENHANCED",
@@ -6491,11 +7749,17 @@
      "name": "Get 27",
      "optionGroups": [],
      "price": 6500,
-     "tags": []
+     "tags": [
+      "liqueur",
+      "menthe",
+      "alcool",
+      "digestif",
+      "français"
+     ]
     },
     {
      "allergens": [],
-     "description": "Get 31",
+     "description": "Liqueur de menthe française à base de menthes poivrées, selon une recette secrète depuis 1796. Une fraîcheur intense, à déguster sur glace pilée.",
      "happyHour": null,
      "id": "m826b5fdc4e0e2bb3278bb30b",
      "imageSource": "AI_ENHANCED",
@@ -6510,7 +7774,7 @@
     },
     {
      "allergens": [],
-     "description": "Gin Citadelle",
+     "description": "Gin Citadelle, gin de France servi dans un verre droit. À déguster nature ou à allonger selon vos envies.",
      "happyHour": null,
      "id": "m31791b9c2fbcb4d2238067fd",
      "imageSource": "AI_GENERATED",
@@ -6554,11 +7818,16 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "gin",
+      "spiritueux",
+      "alcool",
+      "France"
+     ]
     },
     {
      "allergens": [],
-     "description": "Gin de Paris",
+     "description": "Un gin clair et aromatique venu de Paris, à savourer sur glace ou en gin tonic avec un zeste de citron vert.",
      "happyHour": null,
      "id": "meb759116dac7960169179f15",
      "imageSource": "AI_GENERATED",
@@ -6602,11 +7871,16 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "gin",
+      "spiritueux",
+      "alcool",
+      "apéritif"
+     ]
     },
     {
      "allergens": [],
-     "description": "Glenfidich 12ans",
+     "description": "Single malt Scotch whisky Glenfiddich vieilli 12 ans en fûts de xérès Oloroso et de bourbon, puis affiné en fûts de chêne. Un malt équilibré, à déguster sec ou sur glace.",
      "happyHour": null,
      "id": "m9fbd1ec2f3f4e1a0db5010e6",
      "imageSource": "UPLOAD",
@@ -6650,11 +7924,19 @@
       }
      ],
      "price": 11000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "single malt",
+      "écosse",
+      "12 ans",
+      "spiritueux"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Glenfidich 18ans",
+     "allergens": [
+      "orge (malt)"
+     ],
+     "description": "Glenfiddich 18 ans, single malt écossais vieilli en fûts de xérès Oloroso et de bourbon, pour un whisky riche et élégant à déguster lentement.",
      "happyHour": null,
      "id": "m3942f872186cfc43381ac1a5",
      "imageSource": "UPLOAD",
@@ -6702,11 +7984,17 @@
       }
      ],
      "price": 20000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "single malt",
+      "écosse",
+      "18 ans",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "Glenlivet",
+     "description": "The Glenlivet 12 ans Double Oak : un single malt écossais vieilli en fûts de chêne, issu de la distillerie fondée en 1824. À déguster sec ou sur glace.",
      "happyHour": null,
      "id": "mb6470a534a4d4b78cea5bc6a",
      "imageSource": "UPLOAD",
@@ -6717,11 +8005,17 @@
      "name": "Glenlivet",
      "optionGroups": [],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "single malt",
+      "écosse",
+      "12 ans",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Glenmorangie",
+     "description": "Glenmorangie The Original 12 ans, single malt écossais des Highlands vieilli en fûts de bourbon. À déguster sec ou avec un trait d'eau.",
      "happyHour": null,
      "id": "ma45535e4f83f4958ad7ce16b",
      "imageSource": "UPLOAD",
@@ -6732,11 +8026,19 @@
      "name": "Glenmorangie",
      "optionGroups": [],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "single malt",
+      "écosse",
+      "12 ans",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Grappa",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Grappa Classic Psenner, eau-de-vie italienne du Haut-Adige issue de la distillation du marc de raisin. Un digestif clair et franc, à déguster en fin de repas.",
      "happyHour": null,
      "id": "m4d8c7fd0dda1fbc8425466bb",
      "imageSource": "UPLOAD",
@@ -6747,11 +8049,17 @@
      "name": "Grappa",
      "optionGroups": [],
      "price": 6500,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "digestif",
+      "italien",
+      "grappa",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Absolut Vodka",
+     "description": "Rhum cubain blanc Havana Club Añejo 3 Años, vieilli trois ans. Léger et souple, idéal pour vos mojitos, daïquiris ou à déguster avec des glaçons.",
      "happyHour": null,
      "id": "mdf0762b43a5d94c6e7a932d0",
      "imageSource": "UPLOAD",
@@ -6795,11 +8103,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "rhum",
+      "cubain",
+      "rhum blanc",
+      "cocktail",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Hendrick's",
+     "description": "Gin Hendrick's distillé et embouteillé en Écosse, servi sur glace avec une rondelle de concombre pour une note fraîche et florale.",
      "happyHour": null,
      "id": "mab707e6a3da69f947f6b111a",
      "imageSource": "AI_GENERATED",
@@ -6843,11 +8157,16 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "gin",
+      "spiritueux",
+      "écosse",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "JD Apple",
+     "description": "Jack Daniel's Tennessee Apple : le whiskey du Tennessee Jack Daniel's associé à une liqueur de pomme. À déguster sur glace ou allongé.",
      "happyHour": null,
      "id": "m673a83ea35c5e1cb9cd22148",
      "imageSource": "UPLOAD",
@@ -6891,11 +8210,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "whiskey",
+      "pomme",
+      "Jack Daniel's",
+      "Tennessee",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "JD Fire",
+     "description": "Liqueur à la cannelle des créateurs du Jack Daniel's Tennessee Whiskey, 35 % vol. Une chaleur épicée et douce, à déguster en shot ou sur glace.",
      "happyHour": null,
      "id": "mbf22b6747d6b24e7dfaf31df",
      "imageSource": "AI_ENHANCED",
@@ -6939,11 +8264,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "whiskey",
+      "cannelle",
+      "liqueur",
+      "Jack Daniel's",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "JD Gentleman",
+     "description": "Gentleman Jack de Jack Daniel's, whiskey du Tennessee filtré deux fois au charbon d'érable pour une texture plus douce. Bouteille de 75 cl, 40 % vol.",
      "happyHour": null,
      "id": "m9bc09cc0d5cef91b7533a00e",
      "imageSource": "UPLOAD",
@@ -6987,11 +8318,17 @@
       }
      ],
      "price": 9400,
-     "tags": []
+     "tags": [
+      "whiskey",
+      "Tennessee",
+      "Jack Daniel's",
+      "bouteille 75 cl",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "JD honey",
+     "description": "Jack Daniel's Tennessee Honey : le whiskey du Tennessee marié à une liqueur de miel, pour une gorgée douce et ronde (35 % vol.). À savourer sec, sur glace ou en long drink.",
      "happyHour": null,
      "id": "mc967b35f3f534b2c0d6d22bb",
      "imageSource": "UPLOAD",
@@ -7035,11 +8372,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "whiskey",
+      "miel",
+      "Tennessee",
+      "Jack Daniel's",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "JD Single Barrel",
+     "description": "Jack Daniel's Single Barrel Select, Tennessee whiskey de Lynchburg issu d'un seul fût et titrant 45 % vol. Une robe ambrée profonde, à déguster sec ou sur glace.",
      "happyHour": null,
      "id": "mbf655b0800e88607faea1bb6",
      "imageSource": "UPLOAD",
@@ -7083,11 +8426,17 @@
       }
      ],
      "price": 9400,
-     "tags": []
+     "tags": [
+      "whiskey",
+      "tennessee",
+      "single barrel",
+      "jack daniel's",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "JW Black Label",
+     "description": "Johnnie Walker Black Label, blended Scotch whisky vieilli 12 ans. À déguster sec, sur glace ou allongé, selon votre envie.",
      "happyHour": null,
      "id": "mc736262610d17d6f66885b46",
      "imageSource": "AI_ENHANCED",
@@ -7131,11 +8480,17 @@
       }
      ],
      "price": 8500,
-     "tags": []
+     "tags": [
+      "whisky",
+      "scotch",
+      "12 ans",
+      "spiritueux",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "JW Double Black",
+     "description": "Blended Scotch whisky Johnnie Walker Double Black, distillé et assemblé en Écosse. Un profil fumé et intense, à la finale souple, à savourer sec ou sur glace.",
      "happyHour": null,
      "id": "m5b5755c4b727487ea1214b0d",
      "imageSource": "AI_ENHANCED",
@@ -7179,11 +8534,17 @@
       }
      ],
      "price": 11000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "scotch",
+      "fumé",
+      "Johnnie Walker",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Limoncello",
+     "description": "Liqueur italienne Rossi d'Asiago aux citrons de Sicile (Limone di Siracusa IGP), 32 % vol. À déguster bien glacée, en digestif ou en fin de repas.",
      "happyHour": null,
      "id": "m2b391444c89535de678f58ac",
      "imageSource": "AI_ENHANCED",
@@ -7194,11 +8555,17 @@
      "name": "Limoncello",
      "optionGroups": [],
      "price": 6500,
-     "tags": []
+     "tags": [
+      "digestif",
+      "liqueur",
+      "citron",
+      "italien",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Manzana",
+     "description": "Liqueur Manzana saveur pomme verte, 18 % vol., en bouteille de 70 cl. Fraîche et fruitée, à servir bien frappée en shot ou sur glace.",
      "happyHour": null,
      "id": "m667915a069cd98dddb898a18",
      "imageSource": "AI_ENHANCED",
@@ -7209,11 +8576,17 @@
      "name": "Manzana",
      "optionGroups": [],
      "price": 6500,
-     "tags": []
+     "tags": [
+      "liqueur",
+      "pomme",
+      "alcool",
+      "bouteille 70cl",
+      "à partager"
+     ]
     },
     {
      "allergens": [],
-     "description": "Mare Gin",
+     "description": "Gin Mare servi en verre ballon sur glace, avec tonic, rondelle d'orange, romarin et basilic frais pour des notes herbacées et méditerranéennes.",
      "happyHour": null,
      "id": "m4f7004eb28a414b06533141e",
      "imageSource": "AI_GENERATED",
@@ -7257,11 +8630,17 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "gin",
+      "spiritueux",
+      "alcool",
+      "gin tonic",
+      "méditerranéen"
+     ]
     },
     {
      "allergens": [],
-     "description": "Martini Blanc",
+     "description": "Le Martini Blanc, vermouth italien aux notes douces et herbacées, servi bien frais sur glace avec une rondelle de citron. Idéal en apéritif.",
      "happyHour": null,
      "id": "m56bb22b5682e6e9f15733288",
      "imageSource": "AI_GENERATED",
@@ -7272,11 +8651,16 @@
      "name": "Martini Blanc",
      "optionGroups": [],
      "price": 6000,
-     "tags": []
+     "tags": [
+      "apéritif",
+      "vermouth",
+      "alcool",
+      "sur glace"
+     ]
     },
     {
      "allergens": [],
-     "description": "Martini Rouge",
+     "description": "Le vermouth rouge Martini Rosso, aux notes d'herbes aromatiques et légèrement amères, servi bien frais sur glace avec une tranche d'agrume. Idéal à l'apéritif.",
      "happyHour": null,
      "id": "ma258f6e0db7ff15ece759431",
      "imageSource": "AI_GENERATED",
@@ -7287,11 +8671,16 @@
      "name": "Martini Rouge",
      "optionGroups": [],
      "price": 6000,
-     "tags": []
+     "tags": [
+      "apéritif",
+      "vermouth",
+      "alcool",
+      "sur glace"
+     ]
     },
     {
      "allergens": [],
-     "description": "Monkey 47",
+     "description": "Gin sec de la Forêt-Noire (Schwarzwald Dry Gin), servi pur dans un verre. Un spiritueux allemand reconnaissable à sa bouteille ambrée et son bouchon en liège.",
      "happyHour": null,
      "id": "m6276a4a3be6b111a7290bc4c",
      "imageSource": "AI_GENERATED",
@@ -7335,11 +8724,17 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "gin",
+      "spiritueux",
+      "alcool",
+      "allemand",
+      "premium"
+     ]
     },
     {
      "allergens": [],
-     "description": "Nikka Barrel",
+     "description": "Whisky japonais Nikka From the Barrel, assemblage de malt et de grain embouteillé à 51,4 % vol. Un flacon carré emblématique pour une dégustation intense, pur ou avec quelques gouttes d'eau.",
      "happyHour": null,
      "id": "m1be4503fc70a869a86d844f2",
      "imageSource": "AI_ENHANCED",
@@ -7383,11 +8778,19 @@
       }
      ],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "japonais",
+      "spiritueux",
+      "blend",
+      "dégustation"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Nikka Coffee Grain",
+     "allergens": [
+      "céréales contenant du gluten"
+     ],
+     "description": "Whisky de grain japonais Nikka Coffey Grain, distillé en alambic Coffey et titré à 45 % vol. Une référence de la maison Nikka, à savourer pur ou en cocktail.",
      "happyHour": null,
      "id": "m5debfcc0a27315007fd8d090",
      "imageSource": "UPLOAD",
@@ -7431,11 +8834,17 @@
       }
      ],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "japonais",
+      "spiritueux",
+      "alcool",
+      "whisky de grain"
+     ]
     },
     {
      "allergens": [],
-     "description": "Nikka Tailored",
+     "description": "The Nikka Tailored, whisky japonais blended premium, présenté dans sa carafe à bouchon en bois et son coffret. À déguster sec, avec un glaçon ou quelques gouttes d'eau.",
      "happyHour": null,
      "id": "m3ad8899d62fc64f5405aa9d5",
      "imageSource": "UPLOAD",
@@ -7479,11 +8888,17 @@
       }
      ],
      "price": 20000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "japonais",
+      "blended",
+      "premium",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "Pastis 51",
+     "description": "Le pastis 51 servi dans un grand verre avec glaçons et sa carafe d'eau fraîche, pour un apéritif anisé et désaltérant à doser selon vos envies.",
      "happyHour": null,
      "id": "mf4aa637f88e6c6109812668c",
      "imageSource": "AI_GENERATED",
@@ -7494,11 +8909,16 @@
      "name": "Pastis 51",
      "optionGroups": [],
      "price": 5500,
-     "tags": []
+     "tags": [
+      "apéritif",
+      "anisé",
+      "alcool",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "Plantation XO",
+     "description": "Plantation XO 20th Anniversary, rhum vieilli de la Barbade, élaboré par Maison Ferrand. Un rhum ambré à savourer pur ou sur glace, idéal en digestif.",
      "happyHour": null,
      "id": "mc020987f204ab96cc62551e1",
      "imageSource": "UPLOAD",
@@ -7509,11 +8929,19 @@
      "name": "Plantation XO",
      "optionGroups": [],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "rhum",
+      "XO",
+      "Barbade",
+      "digestif",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Porto blanc",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de porto blanc à la robe dorée, servi dans un verre à pied. Idéal en apéritif, à savourer tranquillement.",
      "happyHour": null,
      "id": "m6e72dd02e8a6caa6a3d003d4",
      "imageSource": "AI_GENERATED",
@@ -7524,11 +8952,18 @@
      "name": "Porto blanc",
      "optionGroups": [],
      "price": 6000,
-     "tags": []
+     "tags": [
+      "porto",
+      "vin muté",
+      "apéritif",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Porto Rouge",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un verre de porto rouge, vin muté à la robe rubis et aux notes de fruits rouges, servi dans un verre à dégustation. Idéal en apéritif ou pour accompagner un dessert.",
      "happyHour": null,
      "id": "m0432e0b164ecfb140e1c364a",
      "imageSource": "AI_GENERATED",
@@ -7539,11 +8974,17 @@
      "name": "Porto Rouge",
      "optionGroups": [],
      "price": 6000,
-     "tags": []
+     "tags": [
+      "porto",
+      "vin muté",
+      "apéritif",
+      "au verre",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Quinté R. Arr.",
+     "description": "Rhum arrangé macéré avec ananas, orange, gousses de vanille et bâtons de cannelle. Une note fruitée et épicée, à déguster lentement.",
      "happyHour": null,
      "id": "m44728f20ad152fa49fa6e251",
      "imageSource": "AI_GENERATED",
@@ -7554,11 +8995,17 @@
      "name": "Quinté R. Arr.",
      "optionGroups": [],
      "price": 9000,
-     "tags": []
+     "tags": [
+      "rhum arrangé",
+      "spiritueux",
+      "fruité",
+      "épicé",
+      "digestif"
+     ]
     },
     {
      "allergens": [],
-     "description": "Rhum JM XO",
+     "description": "Très vieux rhum agricole de Martinique, vieilli en fût de chêne. Une robe ambrée et une dégustation tout en rondeur, à savourer pur.",
      "happyHour": null,
      "id": "mf4cf4571e25518e07d2fea11",
      "imageSource": "UPLOAD",
@@ -7569,11 +9016,17 @@
      "name": "Rhum JM XO",
      "optionGroups": [],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "rhum agricole",
+      "Martinique",
+      "XO",
+      "vieilli en fût",
+      "dégustation"
+     ]
     },
     {
      "allergens": [],
-     "description": "Ricard",
+     "description": "Le pastis Ricard, servi dans un grand verre avec glaçons et une carafe d'eau fraîche pour le diluer à votre goût. L'apéritif anisé par excellence.",
      "happyHour": null,
      "id": "md58f2fbc23da6c939e6e7e0b",
      "imageSource": "AI_GENERATED",
@@ -7584,11 +9037,16 @@
      "name": "Ricard",
      "optionGroups": [],
      "price": 5500,
-     "tags": []
+     "tags": [
+      "apéritif",
+      "anisé",
+      "pastis",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Roku Gin",
+     "description": "Roku Gin, gin artisanal japonais à la bouteille hexagonale reconnaissable. À déguster sur glace ou allongé d'un tonic pour un long drink frais.",
      "happyHour": null,
      "id": "m0b0051b5cc51964425e1846d",
      "imageSource": "AI_GENERATED",
@@ -7632,11 +9090,17 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "gin",
+      "spiritueux",
+      "japonais",
+      "alcool",
+      "premium"
+     ]
     },
     {
      "allergens": [],
-     "description": "Ron Zacapa XO",
+     "description": "Rhum guatémaltèque Solera issu de miel vierge de canne à sucre, vieilli en altitude puis affiné en fûts de cognac. Robe ambrée profonde, à déguster lentement.",
      "happyHour": null,
      "id": "ma33aad652a9c5447be294ecd",
      "imageSource": "UPLOAD",
@@ -7647,11 +9111,17 @@
      "name": "Ron Zacapa XO",
      "optionGroups": [],
      "price": 24000,
-     "tags": []
+     "tags": [
+      "rhum",
+      "spiritueux",
+      "guatemala",
+      "vieilli en fût",
+      "premium"
+     ]
     },
     {
      "allergens": [],
-     "description": "Shooter R.Arr.",
+     "description": "Un shooter de rhum arrangé maison, macéré avec bâton de cannelle et morceaux d'ananas. Servi bien ambré, avec un quartier d'ananas en accompagnement.",
      "happyHour": null,
      "id": "m741bc01789f0773611af1e23",
      "imageSource": "AI_GENERATED",
@@ -7662,11 +9132,17 @@
      "name": "Shooter R.Arr.",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "rhum arrangé",
+      "shooter",
+      "alcool",
+      "ananas",
+      "cannelle"
+     ]
     },
     {
      "allergens": [],
-     "description": "Talisker",
+     "description": "Single malt écossais de l'île de Skye, servi dans un verre tumbler. Une robe ambrée et un caractère tourbé et iodé, à déguster lentement, nature ou avec quelques gouttes d'eau.",
      "happyHour": null,
      "id": "med0f3740e9e05c12486a41d7",
      "imageSource": "AI_GENERATED",
@@ -7710,11 +9186,17 @@
       }
      ],
      "price": 12000,
-     "tags": []
+     "tags": [
+      "whisky",
+      "single malt",
+      "tourbé",
+      "Écosse",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Tequila Olmeca",
+     "description": "Un shot de tequila Olmeca servi frais, accompagné de quartiers de citron vert et de gros sel pour le rituel mexicain : sel, shot, citron.",
      "happyHour": null,
      "id": "m32faf13dd71fccff169304a7",
      "imageSource": "AI_GENERATED",
@@ -7758,11 +9240,17 @@
       }
      ],
      "price": 7000,
-     "tags": []
+     "tags": [
+      "tequila",
+      "shot",
+      "alcool",
+      "mexicain",
+      "spiritueux"
+     ]
     },
     {
      "allergens": [],
-     "description": "Tiercé R.Arr.",
+     "description": "Un trio de rhums arrangés maison servi en trois verres sur planche, accompagné d'ananas et de citron vert. Idéal pour comparer les macérations et partager un moment convivial.",
      "happyHour": null,
      "id": "m36c44b267cdf13e37fa58dca",
      "imageSource": "AI_GENERATED",
@@ -7773,11 +9261,17 @@
      "name": "Tiercé R.Arr.",
      "optionGroups": [],
      "price": 6000,
-     "tags": []
+     "tags": [
+      "rhum arrangé",
+      "dégustation",
+      "trio",
+      "alcool",
+      "à partager"
+     ]
     },
     {
      "allergens": [],
-     "description": "Verre 7cl",
+     "description": "Un verre de 7 cl de spiritueux ambré, servi dans un verre tumbler à fond épais. À savourer lentement, sec ou selon votre préférence.",
      "happyHour": null,
      "id": "me3f0ee7901afd3ef3e2e547c",
      "imageSource": "AI_GENERATED",
@@ -7788,11 +9282,16 @@
      "name": "Verre 7cl",
      "optionGroups": [],
      "price": 6000,
-     "tags": []
+     "tags": [
+      "spiritueux",
+      "au verre",
+      "7 cl",
+      "alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Vodka Belvedere",
+     "description": "La vodka Belvedere, au profil net et soyeux, à déguster bien fraîche en shot ou à siroter lentement pour prolonger la soirée.",
      "happyHour": null,
      "id": "m1dbd3efe8df333b683029085",
      "imageSource": "AI_GENERATED",
@@ -7836,11 +9335,16 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "Vodka",
+      "Spiritueux",
+      "Premium",
+      "Alcool"
+     ]
     },
     {
      "allergens": [],
-     "description": "Vodka Ciroc",
+     "description": "Vodka Ciroc, servie bien fraîche avec un seau de glaçons. Un spiritueux net et limpide, à savourer sur glace ou en base de vos cocktails.",
      "happyHour": null,
      "id": "m089abd63a2cf15ae73bb39a1",
      "imageSource": "AI_GENERATED",
@@ -7880,11 +9384,16 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "vodka",
+      "spiritueux",
+      "alcool",
+      "premium"
+     ]
     },
     {
      "allergens": [],
-     "description": "Vodka Grey Goose",
+     "description": "Vodka française Grey Goose, au profil net et doux, servie bien fraîche sur glaçons ou prête à accompagner votre mixer préféré.",
      "happyHour": null,
      "id": "m338f237a8697ca93f97d5924",
      "imageSource": "AI_GENERATED",
@@ -7928,11 +9437,17 @@
       }
      ],
      "price": 9800,
-     "tags": []
+     "tags": [
+      "vodka",
+      "spiritueux",
+      "premium",
+      "alcool",
+      "sur glace"
+     ]
     },
     {
      "allergens": [],
-     "description": "Zacapa Solera 23",
+     "description": "Rhum guatémaltèque Ron Zacapa vieilli selon le système Solera, servi dans un verre de dégustation. Une robe ambrée profonde à savourer lentement.",
      "happyHour": null,
      "id": "mfffe4abb4f38a4d150158de7",
      "imageSource": "AI_GENERATED",
@@ -7943,7 +9458,13 @@
      "name": "Zacapa Solera 23",
      "optionGroups": [],
      "price": 14000,
-     "tags": []
+     "tags": [
+      "rhum",
+      "spiritueux",
+      "Guatemala",
+      "dégustation",
+      "alcool"
+     ]
     }
    ],
    "name": "Spiritueux"
@@ -8456,7 +9977,7 @@
    "items": [
     {
      "allergens": [],
-     "description": "Pression Flag 33cl",
+     "description": "Une Flag à la pression servie bien fraîche en verre de 33cl, dorée et coiffée d'une belle mousse. Idéale pour accompagner vos grillades ou un moment entre amis.",
      "happyHour": null,
      "id": "mdb06e1355e1c6aea45630695",
      "imageSource": "AI_GENERATED",
@@ -8467,11 +9988,17 @@
      "name": "Pression Flag 33cl",
      "optionGroups": [],
      "price": 2900,
-     "tags": []
+     "tags": [
+      "bière",
+      "pression",
+      "boisson fraîche",
+      "alcool",
+      "33cl"
+     ]
     },
     {
      "allergens": [],
-     "description": "Pression Flag 50cl",
+     "description": "Une Flag blonde servie à la pression en 50cl, bien fraîche et coiffée d'une mousse généreuse. Idéale pour se désaltérer entre amis.",
      "happyHour": null,
      "id": "m6d7c9a4c1fab1ada1f9b03b5",
      "imageSource": "AI_GENERATED",
@@ -8482,11 +10009,19 @@
      "name": "Pression Flag 50cl",
      "optionGroups": [],
      "price": 4800,
-     "tags": []
+     "tags": [
+      "bière",
+      "pression",
+      "blonde",
+      "alcool",
+      "50cl"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pression Flag 100cl",
+     "allergens": [
+      "gluten"
+     ],
+     "description": "Un litre de Flag à la pression, servi bien frais dans une grande chope givrée avec sa mousse onctueuse. Idéal à partager entre amis.",
      "happyHour": null,
      "id": "m3ddefb943652a3bb33628e4b",
      "imageSource": "AI_GENERATED",
@@ -8497,7 +10032,13 @@
      "name": "Pression Flag 100cl",
      "optionGroups": [],
      "price": 8700,
-     "tags": []
+     "tags": [
+      "bière",
+      "pression",
+      "Flag",
+      "à partager",
+      "alcool"
+     ]
     },
     {
      "allergens": [],

@@ -278,7 +278,7 @@ def page_index():
       <span class="eyebrow">La maison</span>
       <h2>Une grande table <em>face à l'Atlantique</em></h2>
       <p>Posé sur la pointe des Almadies, à l'extrémité ouest de Dakar, <strong>le Cabanon est un restaurant gastronomique en bord de mer</strong>. Entre les bougainvilliers, les palmiers et le bois de la terrasse, chaque table regarde l'océan.</p>
-      <p>En cuisine, <strong>des produits locaux travaillés avec créativité</strong> : poissons et fruits de mer de la côte, légumes du Sénégal, pain cuit chaque matin et desserts maison, dont le pain perdu que nos habitués réclament. Au bar, des <strong>cocktails et mocktails préparés au comptoir</strong> et une carte des vins pensée pour la mer.</p>
+      <p>En cuisine, <strong>des produits locaux travaillés avec créativité</strong> : poissons et fruits de mer de la côte, légumes du Sénégal, pain cuit chaque matin et desserts maison, dont le pain perdu que nos habitués réclament. Au bar, des <strong>cocktails et mocktails préparés au comptoir</strong> et une carte des vins pensée pour accompagner toutes vos envies.</p>
       <p>On vient pour un déjeuner les pieds presque dans l'eau, un dîner en amoureux, un repas d'affaires ou pour fêter quelque chose. On reste pour le coucher de soleil.</p>
       <a class="btn btn-dark" href="le-cabanon.html" style="margin-top:14px">Le Cabanon en bref</a>
     </div>
@@ -396,8 +396,8 @@ def page_index():
       </div>
       <div class="fetes-meta">
         <span>Menu <strong>100 000 FCFA</strong> par adulte</span>
-        <span>Acompte <strong>50 %</strong></span>
-        <span><strong>Places limitées</strong></span>
+        <span>Arrhes <strong>20 000 FCFA</strong></span>
+        <span><strong>150 places</strong> · jusqu'au 30 déc.</span>
       </div>
       <a class="btn btn-primary" href="fetes.html">Découvrir le menu du Réveillon</a>
       <p class="tbc" style="color:var(--laiton-clair);margin-top:14px">Prix 2025 affichés pour exemple : menu et tarif 2026 à confirmer.</p>
@@ -728,7 +728,7 @@ def page_evenements():
     F = [('le-cabanon-dakar-evenement-table-fleurs-jardin.jpg', 'Table de mariage fleurie dans le jardin', "Jusqu'à 120 invités", 'Mariages & cérémonies', "Cérémonie dans le jardin, cocktail face à la mer, dîner sous les guirlandes. Nous composons le menu et la décoration avec vous.", ['Cocktail, dîner assis ou buffet', 'Décoration florale sur mesure', 'Piste de danse et DJ sur demande']),
          ('le-cabanon-dakar-30-table-evenement-reception.jpg', 'Table dressée pour un dîner privé', '10 à 40 invités', 'Anniversaires & dîners privés', "Une partie de la terrasse ou la salle rien que pour vous, un menu dégustation et un gâteau maison.", ['Menu dégustation en 4 ou 5 services', 'Gâteau et mignardises maison', 'Accord mets et vins']),
          ('le-cabanon-dakar-evenement-table-terrasse.jpg', 'Grande table dressée sur la terrasse couverte', '20 à 120 invités', "Entreprises & fins d'année", "Déjeuners d'équipe, séminaires, repas de fin d'année et lancements de produit, avec facture et devis en 48 h.", ['Formules déjeuner ou dîner', 'Écran et sonorisation sur demande', 'Facturation entreprise']),
-         ('le-cabanon-dakar-28-chef-buffet-terrasse.jpg', 'Le chef devant son buffet en terrasse', "Jusqu'à 150 invités", 'Cocktails dînatoires & buffets', "Pièces salées et sucrées, buffet de la mer, stations de cuisine en direct animées par le chef.", ['Buffet de la mer et du Sénégal', 'Bar à cocktails', 'Animation culinaire en direct'])]
+         ('le-cabanon-dakar-28-chef-buffet-terrasse.jpg', 'Le chef devant son buffet en terrasse', "Jusqu'à 500 invités", 'Cocktails dînatoires & buffets', "Pièces salées et sucrées, buffet de la mer, stations de cuisine en direct animées par le chef.", ['Buffet de la mer et du Sénégal', 'Bar à cocktails', 'Animation culinaire en direct'])]
     formats = ''.join(f'<article class="format reveal"><div class="img"><img src="images/{i}" alt="{a}" loading="lazy"></div><div class="txt"><span class="cap">{c}</span><h3>{t}</h3><p>{d}</p><ul>{"".join(f"<li>{x}</li>" for x in l)}</ul></div></article>' for i, a, c, t, d, l in F)
     body = page_hero('bg-evenement-jardin.jpg', 'Table de réception fleurie dans le jardin du Cabanon', 'Événements',
         'Privatisation et événements <em>en bord de mer</em>', "Mariages, anniversaires, dîners d'entreprise et fins d'année : la terrasse, la salle ou tout le Cabanon, avec un menu sur mesure et une équipe dédiée.",
@@ -743,9 +743,9 @@ def page_evenements():
       </div>
     </div>
     <div class="features">
-      <div class="reveal"><span class="num">150</span><h3>En cocktail</h3><p>Tout le Cabanon privatisé, terrasse et jardin. {TBC}</p></div>
-      <div class="reveal"><span class="num">90</span><h3>Assis en terrasse</h3><p>Grandes tables ou tables rondes face à la mer. {TBC}</p></div>
-      <div class="reveal"><span class="num">40</span><h3>En salle</h3><p>Pour les dîners privés et les réunions. {TBC}</p></div>
+      <div class="reveal"><span class="num">500</span><h3>En cocktail</h3><p>Tout le Cabanon privatisé, terrasse et jardin.</p></div>
+      <div class="reveal"><span class="num">300</span><h3>Assis en terrasse</h3><p>Grandes tables ou tables rondes face à la mer.</p></div>
+      <div class="reveal"><span class="num">50</span><h3>En salle</h3><p>Pour les dîners privés et les réunions.</p></div>
       <div class="reveal"><span class="num">48 h</span><h3>Pour un devis</h3><p>Proposition de menu et budget détaillé.</p></div>
     </div>
   </div>
@@ -792,7 +792,7 @@ def page_evenements():
 # ═════════════════════════════ FÊTES ═════════════════════════════
 def page_fetes():
     p = dict(slug='fetes', crumb='Fêtes', title="Réveillon face à l'océan · Nouvel An 2027 au Cabanon Dakar",
-             desc="Réveillon du 31 décembre 2026 au Cabanon, Almadies : menu dégustation face à l'océan, 100 000 FCFA par adulte, acompte 50 %, places limitées. Réservez sur WhatsApp.",
+             desc="Réveillon du 31 décembre 2026 au Cabanon, Almadies : menu dégustation face à l'océan, 20 000 FCFA d'arrhes, 150 places. Réservez sur WhatsApp.",
              og='le-cabanon-dakar-04-terrasse-vue-mer-guirlandes.jpg', preload=['images/bg-guirlandes-mer.jpg'],
              schema=[{"@context": "https://schema.org", "@type": "Event", "name": "Réveillon face à l'océan · Le Cabanon Dakar",
                       "startDate": "2026-12-31T19:30:00+00:00", "endDate": "2027-01-01T02:00:00+00:00",
@@ -803,21 +803,21 @@ def page_fetes():
                       "offers": {"@type": "Offer", "price": "100000", "priceCurrency": "XOF", "availability": "https://schema.org/LimitedAvailability", "url": SITE + "/fetes"},
                       "organizer": {"@type": "Organization", "name": "Le Cabanon Dakar", "url": SITE + "/"}}])
     msg = "Bonjour Le Cabanon, je souhaite réserver pour le Réveillon du 31 décembre. Nombre de personnes : …"
-    fq = [("Comment réserver le Réveillon ?", "Par WhatsApp : indiquez le nombre d'adultes et d'enfants. Nous vous envoyons le lien de paiement de l'acompte ; la réservation est confirmée à réception."),
-          ("Quel acompte faut-il verser ?", f"50 % du montant total, par Wave, Orange Money, carte ou virement. Le solde se règle le soir même. {TBC}"),
-          ("Jusqu'à quand peut-on réserver ?", f"Jusqu'au 27 décembre 2026, dans la limite des places disponibles. {TBC}"),
+    fq = [("Comment réserver le Réveillon ?", "Par WhatsApp : indiquez le nombre d'adultes et d'enfants. Nous vous envoyons le lien de paiement des arrhes ; la réservation est confirmée à réception."),
+          ("Quelles arrhes faut-il verser ?", f"20 000 FCFA d'arrhes confirment la réservation, par Wave, Orange Money, carte ou virement. Le solde se règle le soir même. {TBC}"),
+          ("Jusqu'à quand peut-on réserver ?", "Jusqu'au 30 décembre 2026, dans la limite des 150 places disponibles."),
           ("Les enfants sont-ils acceptés ?", f"Oui. Un menu enfant à 40 000 FCFA est proposé pour les moins de 12 ans. {TBC}"),
           ("Y a-t-il une option végétarienne ?", "Oui, précisez-le à la réservation : le chef prépare une version végétarienne du menu."),
-          ("Peut-on annuler ?", f"L'acompte est remboursé pour toute annulation avant le 24 décembre. Après cette date, il reste acquis. {TBC}")]
+          ("Peut-on annuler ?", f"Les arrhes sont remboursées pour toute annulation avant le 24 décembre. Après cette date, elles restent acquises. {TBC}")]
     body = page_hero('bg-guirlandes-mer.jpg', 'Terrasse du Cabanon et guirlandes lumineuses au-dessus de la mer', 'Fêtes',
         'Réveillon <em>face à l\'océan</em>', "Le 31 décembre 2026, finissez l'année les pieds presque dans l'eau : le dernier coucher de soleil, un menu dégustation en six temps et minuit sous les guirlandes.",
         eyebrow='31 décembre 2026 · dès 19h30', ctas=btn_wa('Réserver mon Réveillon', msg), pos='center 30%') + f'''
 <section class="proof" aria-label="Les informations du Réveillon">
   <div class="wrap">
     <div class="item"><div class="num">100 000</div><div class="lbl">FCFA par adulte, menu complet {TBC}</div></div>
-    <div class="item"><div class="num">50 %</div><div class="lbl">d'acompte pour confirmer la réservation</div></div>
-    <div class="item"><div class="num">27 déc.</div><div class="lbl">date limite de réservation {TBC}</div></div>
-    <div class="item"><div class="num">120</div><div class="lbl">places seulement, terrasse et salle {TBC}</div></div>
+    <div class="item"><div class="num">20 000 F</div><div class="lbl">d'arrhes pour confirmer la réservation</div></div>
+    <div class="item"><div class="num">30 déc.</div><div class="lbl">date limite de réservation</div></div>
+    <div class="item"><div class="num">150</div><div class="lbl">places seulement, terrasse et salle</div></div>
   </div>
 </section>
 
@@ -840,7 +840,7 @@ def page_fetes():
       <div class="course"><small>La terre</small><h3>Filet de bœuf, jus au poivre de Selim</h3><p>Purée de patate douce, légumes glacés.</p></div>
       <div class="course"><small>Dessert</small><h3>Le pain perdu du Réveillon</h3><p>Brioche caramélisée, glace vanille Bourbon, éclats d'or.</p></div>
       <div class="course"><small>À minuit</small><h3>Mignardises et coupe de champagne</h3><p>Ou cocktail sans alcool, pour trinquer face à la mer.</p></div>
-      <p class="total">100 000 FCFA <small>par adulte · menu enfant 40 000 FCFA · acompte 50 % {TBC}</small></p>
+      <p class="total">100 000 FCFA <small>par adulte · menu enfant 40 000 FCFA · 20 000 FCFA d'arrhes · tarifs en cours de finalisation {TBC}</small></p>
       <div style="margin-top:30px">{btn_wa('Réserver ma table', msg)}</div>
       <p class="tbc" style="color:var(--laiton-clair);margin-top:16px">Menu d'exemple, à confirmer par le chef.</p>
     </div>
@@ -873,7 +873,7 @@ def page_fetes():
     </div>
   </div>
 </section>
-''' + cta_band("Plus que quelques places <em>pour le 31</em>", "Réservez votre Réveillon en un message WhatsApp ; l'acompte de 50 % confirme votre table.", msg, ('carte.html', 'Voir la carte'))
+''' + cta_band("Plus que quelques places <em>pour le 31</em>", "Réservez votre Réveillon en un message WhatsApp ; 20 000 FCFA d'arrhes confirment votre table.", msg, ('carte.html', 'Voir la carte'))
     p['schema'].append(faq_schema(fq))
     render(p, body)
 
@@ -893,16 +893,16 @@ def page_cabanon():
       <div class="fiche">
         <dl>
           <dt>Type</dt><dd>Restaurant gastronomique en bord de mer, bar et terrasse</dd>
-          <dt>Cuisine</dt><dd>Créative, produits de la mer et du marché, grands plats du Sénégal</dd>
+          <dt>Cuisine</dt><dd>Créative, fait maison, produits de la mer et du marché, grands plats du Sénégal</dd>
           <dt>Chef</dt><dd>Joshua Dobson</dd>
-          <dt>Spécialités</dt><dd>Pêche du jour, gambas, thiébou dieune, pain perdu, cocktails maison</dd>
+          <dt>Spécialités</dt><dd>Pêche du jour, gambas, grillades au feu de bois, thiébou dieune du vendredi, pain perdu, cocktails maison</dd>
           <dt>Prix moyen</dt><dd>15 800 à 25 000 FCFA par personne, selon vos choix</dd>
           <dt>Menu lunch</dt><dd>Du mardi au vendredi · entrée + plat ou plat + dessert 12 800 FCFA · entrée + plat + dessert 15 800 FCFA</dd>
           <dt>Horaires</dt><dd>Mardi au samedi, 12h – minuit · Dimanche, 12h – 20h · Fermé le lundi</dd>
           <dt>Adresse</dt><dd>Corniche des Almadies, Dakar, Sénégal · repère : pointe des Almadies {TBC} · <a href="{MAPS}">Itinéraire</a></dd>
           <dt>Parking</dt><dd>Parking accessible sur place</dd>
           <dt>Réservation</dt><dd><a href="{wa()}">WhatsApp {WA_N}</a> · téléphone <a href="{TEL}">{TEL_N}</a></dd>
-          <dt>Capacité</dt><dd>Environ 90 couverts en terrasse, 40 en salle {TBC}</dd>
+          <dt>Capacité</dt><dd>120 couverts en terrasse, 50 en salle</dd>
           <dt>Langues</dt><dd>Français, anglais, wolof</dd>
           <dt>Paiement</dt><dd>Espèces, cartes, Wave, Orange Money {TBC}</dd>
           <dt>Familles</dt><dd>Enfants bienvenus · menu enfant (moins de 12 ans) à la carte</dd>
@@ -913,11 +913,11 @@ def page_cabanon():
       <div class="sec-head" style="margin-bottom:36px"><div><span class="eyebrow">L'histoire</span><h2>Une maison <em>au bout de Dakar</em></h2></div></div>
       <div class="intro-cols" style="grid-template-columns:1fr">
         <div>
-          <p>Le Cabanon est né d'une idée simple : <strong>servir une grande cuisine au plus près de l'océan</strong>, sans cérémonie inutile. Sur la pointe des Almadies, là où le continent africain s'avance le plus loin dans l'Atlantique, la terrasse en bois regarde le soleil se coucher tous les soirs de l'année.</p>
-          <p>Le décor s'est construit au fil des saisons : des <strong>bougainvilliers</strong> qui couvrent la terrasse, des palmiers, du bois brut, des œuvres d'artistes et des guirlandes qui s'allument à la nuit tombée.</p>
+          <p>Ouvert en mai 2018, Le Cabanon est né d'une idée simple : <strong>servir une grande cuisine au plus près de l'océan</strong>, sans cérémonie inutile. Sur la pointe des Almadies, là où le continent africain s'avance le plus loin dans l'Atlantique, la terrasse en bois regarde le soleil se coucher tous les soirs de l'année.</p>
+          <p>Le décor s'est construit au fil des saisons : des <strong>bougainvilliers</strong> qui couvrent la terrasse, des palmiers, du bois brut, des œuvres d'artistes, des guirlandes et un éclairage tamisé qui s'allument à la nuit tombée.</p>
           <p>En cuisine, la brigade travaille <strong>la pêche des pirogues de Ngor</strong>, les légumes des Niayes et les fruits de Casamance. Les desserts et le pain sont faits sur place, et le pain perdu est devenu la signature de la maison.</p>
           <p>Au fil des années, le Cabanon a réuni plus de <strong>1 100 avis Google</strong> (4,2/5) et se classe premier des restaurants en bord de mer sur SénéGuide. Ses clients citent toujours les mêmes choses : la vue, le coucher de soleil, le service attentionné et le pain perdu.</p>
-          <p class="tbc">Historique à compléter avec le restaurant (année d'ouverture, fondateurs).</p>
+          <p class="tbc">Historique à compléter avec le restaurant (fondateurs).</p>
         </div>
       </div>
     </div>
@@ -937,7 +937,7 @@ def page_cabanon():
       <div class="reveal"><span class="num">01</span><h3>La terrasse</h3><p>Face à l'océan, sous les bougainvilliers. Les meilleures tables pour le coucher du soleil.</p></div>
       <div class="reveal"><span class="num">02</span><h3>La salle</h3><p>Ouverte sur le jardin, à l'abri du vent, pour les dîners plus calmes.</p></div>
       <div class="reveal"><span class="num">03</span><h3>Le bar</h3><p>Le comptoir à cocktails, pour un verre à l'heure dorée.</p></div>
-      <div class="reveal"><span class="num">04</span><h3>Les transats</h3><p>Pour prolonger le déjeuner face à la mer, un café à la main.</p></div>
+      <div class="reveal"><span class="num">04</span><h3>La plage lounge</h3><p>Pour prolonger le déjeuner ou le dîner face à la mer, un cocktail à la main.</p></div>
     </div>
   </div>
 </section>
@@ -1039,7 +1039,7 @@ def page_reserver():
       <div class="reveal"><span class="num">45′</span><h3>Pour le couchant</h3><p>Réservez 45 minutes avant le coucher du soleil pour en profiter de l'apéritif au dessert.</p></div>
       <div class="reveal"><span class="num">15′</span><h3>De tolérance</h3><p>Au-delà de 15 minutes de retard, prévenez-nous : la table peut être redonnée. {TBC}</p></div>
       <div class="reveal"><span class="num">10+</span><h3>Groupes</h3><p>Au-delà de 10 personnes, nous préparons un menu de groupe. <a href="evenements.html">Événements →</a></p></div>
-      <div class="reveal"><span class="num">31.12</span><h3>Réveillon</h3><p>Réservation avec acompte de 50 %. <a href="fetes.html">Le menu →</a></p></div>
+      <div class="reveal"><span class="num">31.12</span><h3>Réveillon</h3><p>Réservation avec 20 000 FCFA d'arrhes, jusqu'au 30 décembre. <a href="fetes.html">Le menu →</a></p></div>
     </div>
   </div>
 </section>
