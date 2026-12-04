@@ -2825,17 +2825,55 @@
     },
     {
      "allergens": [],
-     "description": null,
+     "description": "Plat + dessert + attaya. \nDu mardi au vendredi une entrée un plat européen ou sénégalais et un dessert différents chaque jour.",
      "happyHour": null,
-     "id": "cmwxl599000nwpa4dzz0rps5n",
+     "id": "cmx946s4c02e5pa5orqn5a76j",
      "imageSource": null,
      "imageUrl": null,
-     "isAvailable": false,
+     "isAvailable": true,
      "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Dessert du jour",
+     "menuCourses": [
+      {
+       "choices": [
+        {
+         "name": "Plat du jour",
+         "priceDelta": 0,
+         "productId": "cmwxl05l700nipa4ddndds6mj"
+        },
+        {
+         "name": "Plat Africain du jour",
+         "priceDelta": 0,
+         "productId": "cmwxl3b0400nrpa4dbzum5ofm"
+        }
+       ],
+       "name": "Plat"
+      },
+      {
+       "choices": [
+        {
+         "name": "Dessert du jour",
+         "priceDelta": 0,
+         "productId": "cmwxl599000nwpa4dzz0rps5n"
+        }
+       ],
+       "name": "Dessert",
+       "optional": true
+      },
+      {
+       "choices": [
+        {
+         "name": "Attaya",
+         "priceDelta": 0,
+         "productId": "m404a79b7709832482ac152b2"
+        }
+       ],
+       "name": "Attaya",
+       "optional": true
+      }
+     ],
+     "name": "Menu Lunch (P-D)",
      "optionGroups": [],
-     "price": 0,
+     "price": 12800,
      "tags": []
     },
     {
@@ -3021,21 +3059,6 @@
      "name": "Menu Kids",
      "optionGroups": [],
      "price": 9500,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": null,
-     "happyHour": null,
-     "id": "cmx24eu8z01iapabxkyj2idt7",
-     "imageSource": null,
-     "imageUrl": null,
-     "isAvailable": false,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Glace vanille Enfants",
-     "optionGroups": [],
-     "price": 0,
      "tags": []
     }
    ],
