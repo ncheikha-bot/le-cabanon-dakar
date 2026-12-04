@@ -844,8 +844,8 @@ def page_fetes():
       <div class="course"><small>Desserts</small><ul class="choix">
         <li>Paris-Brest framboise et pistache</li><li>Ganache au chocolat et pop-corn caramélisé</li><li>Tarte Tatin, glace vanille maison</li><li>Truffes au chocolat</li></ul></div>
       <div class="formules">
-        <div><b>Entrée + plat</b> ou <b>plat + dessert</b><span class="fp">Tarif à venir</span></div>
-        <div><b>Entrée + plat + dessert</b><span class="fp">Tarif à venir</span></div>
+        <div><span><b>Entrée + plat</b> ou <b>plat + dessert</b></span><span class="fp">Tarif à venir</span></div>
+        <div><span><b>Entrée + plat + dessert</b></span><span class="fp">Tarif à venir</span></div>
       </div>
       <p class="total-note">Enfants de moins de 12 ans : <strong>−25 %</strong> sur la formule choisie · <strong>20 000 FCFA d'arrhes</strong> pour confirmer la réservation</p>
       <div style="margin-top:30px">{btn_wa('Réserver ma table', msg)}</div>
