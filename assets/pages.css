@@ -426,3 +426,16 @@ footer{border-top:1px solid rgba(201,164,108,.18)}
 .lunch-card b{font-weight:600}
 .lunch-card .lp{margin-left:auto;white-space:nowrap;font:400 24px/1 var(--serif);color:#8A6A35}
 @media (max-width:560px){.lunch-card li{flex-wrap:wrap}.lunch-card .lp{margin-left:0;width:100%}}
+
+/* ── Menu du Réveillon (carte au choix) ── */
+.tasting .choix{list-style:none;margin:12px 0 0;padding:0}
+.tasting .choix li{font:300 clamp(20px,1.9vw,25px)/1.35 var(--serif);padding:5px 0}
+.tasting .garn{margin:16px auto 0;max-width:520px;font-size:14px;line-height:1.6;color:rgba(255,255,255,.62);font-style:italic}
+.tasting .garn b{font-style:normal;font-weight:600;color:rgba(255,255,255,.82)}
+.tasting .formules{margin-top:30px;border-top:1px solid rgba(201,164,108,.4);padding-top:8px;text-align:left}
+.tasting .formules div{display:flex;align-items:baseline;gap:14px;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.08)}
+.tasting .formules b{font-weight:600}
+.tasting .formules .fp{margin-left:auto;white-space:nowrap;font:300 italic 22px/1 var(--serif);color:var(--laiton-clair)}
+.tasting .total-note{margin-top:20px;font-size:14.5px;color:rgba(255,255,255,.72)}
+.tasting .total-note strong{color:var(--laiton-clair);font-weight:600}
+@media (max-width:560px){.tasting .formules div{flex-wrap:wrap;gap:6px}.tasting .formules .fp{margin-left:0;width:100%}}

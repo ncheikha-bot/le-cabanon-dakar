@@ -388,14 +388,14 @@ def page_index():
     <div class="fetes-card reveal">
       <span class="eyebrow">Réveillon du 31 décembre 2026</span>
       <h2>Réveillon <em>face à l'océan</em></h2>
-      <p>Un menu dégustation pour finir l'année les pieds presque dans l'eau, le dernier coucher de soleil de 2026 en entrée.</p>
+      <p>Un menu de fête pour finir l'année les pieds presque dans l'eau : foie gras poêlé, souris d'agneau, pavé de thiof, Paris-Brest… et le dernier coucher de soleil de 2026 en entrée.</p>
       <div class="countdown" id="countdown" aria-label="Compte à rebours jusqu'au Réveillon">
         <div><b data-u="d">00</b><span>jours</span></div>
         <div><b data-u="h">00</b><span>heures</span></div>
         <div><b data-u="m">00</b><span>minutes</span></div>
       </div>
       <div class="fetes-meta">
-        <span>Menu <strong>100 000 FCFA</strong> par adulte</span>
+        <span>Menu <strong>2 ou 3 plats</strong> au choix</span>
         <span>Arrhes <strong>20 000 FCFA</strong></span>
         <span><strong>150 places</strong> · jusqu'au 30 déc.</span>
       </div>
@@ -792,29 +792,29 @@ def page_evenements():
 # ═════════════════════════════ FÊTES ═════════════════════════════
 def page_fetes():
     p = dict(slug='fetes', crumb='Fêtes', title="Réveillon face à l'océan · Nouvel An 2027 au Cabanon Dakar",
-             desc="Réveillon du 31 décembre 2026 au Cabanon, Almadies : menu dégustation face à l'océan, 20 000 FCFA d'arrhes, 150 places. Réservez sur WhatsApp.",
+             desc="Réveillon du 31 décembre 2026 au Cabanon, Almadies : menu de fête face à l'océan, 20 000 FCFA d'arrhes, 150 places. Réservez sur WhatsApp.",
              og='le-cabanon-dakar-04-terrasse-vue-mer-guirlandes.jpg', preload=['images/bg-guirlandes-mer.jpg'],
              schema=[{"@context": "https://schema.org", "@type": "Event", "name": "Réveillon face à l'océan · Le Cabanon Dakar",
                       "startDate": "2026-12-31T19:30:00+00:00", "endDate": "2027-01-01T02:00:00+00:00",
                       "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode", "eventStatus": "https://schema.org/EventScheduled",
                       "location": {"@type": "Place", "name": "Le Cabanon Dakar", "address": {"@type": "PostalAddress", "streetAddress": "Corniche des Almadies", "addressLocality": "Dakar", "addressCountry": "SN"}},
                       "image": SITE + "/images/le-cabanon-dakar-04-terrasse-vue-mer-guirlandes.jpg",
-                      "description": "Menu dégustation du Réveillon, face à l'océan.",
-                      "offers": {"@type": "Offer", "price": "100000", "priceCurrency": "XOF", "availability": "https://schema.org/LimitedAvailability", "url": SITE + "/fetes"},
+                      "description": "Menu du Réveillon face à l'océan : entrée, plat et dessert au choix.",
+                      "offers": {"@type": "Offer", "priceCurrency": "XOF", "availability": "https://schema.org/LimitedAvailability", "url": SITE + "/fetes"},
                       "organizer": {"@type": "Organization", "name": "Le Cabanon Dakar", "url": SITE + "/"}}])
     msg = "Bonjour Le Cabanon, je souhaite réserver pour le Réveillon du 31 décembre. Nombre de personnes : …"
     fq = [("Comment réserver le Réveillon ?", "Par WhatsApp : indiquez le nombre d'adultes et d'enfants. Nous vous envoyons le lien de paiement des arrhes ; la réservation est confirmée à réception."),
           ("Quelles arrhes faut-il verser ?", f"20 000 FCFA d'arrhes confirment la réservation, par Wave, Orange Money, carte ou virement. Le solde se règle le soir même. {TBC}"),
           ("Jusqu'à quand peut-on réserver ?", "Jusqu'au 30 décembre 2026, dans la limite des 150 places disponibles."),
-          ("Les enfants sont-ils acceptés ?", f"Oui. Un menu enfant à 40 000 FCFA est proposé pour les moins de 12 ans. {TBC}"),
-          ("Y a-t-il une option végétarienne ?", "Oui, précisez-le à la réservation : le chef prépare une version végétarienne du menu."),
+          ("Les enfants sont-ils acceptés ?", "Oui. Les moins de 12 ans bénéficient de 25 % de réduction sur la formule choisie."),
+          ("Y a-t-il une option végétarienne ?", f"Précisez-le à la réservation : le chef adapte le menu. {TBC}"),
           ("Peut-on annuler ?", f"Les arrhes sont remboursées pour toute annulation avant le 24 décembre. Après cette date, elles restent acquises. {TBC}")]
     body = page_hero('bg-guirlandes-mer.jpg', 'Terrasse du Cabanon et guirlandes lumineuses au-dessus de la mer', 'Fêtes',
-        'Réveillon <em>face à l\'océan</em>', "Le 31 décembre 2026, finissez l'année les pieds presque dans l'eau : le dernier coucher de soleil, un menu dégustation en six temps et minuit sous les guirlandes.",
+        'Réveillon <em>face à l\'océan</em>', "Le 31 décembre 2026, finissez l'année les pieds presque dans l'eau : le dernier coucher de soleil, un menu de fête au choix et minuit sous les guirlandes.",
         eyebrow='31 décembre 2026 · dès 19h30', ctas=btn_wa('Réserver mon Réveillon', msg), pos='center 30%') + f'''
 <section class="proof" aria-label="Les informations du Réveillon">
   <div class="wrap">
-    <div class="item"><div class="num">100 000</div><div class="lbl">FCFA par adulte, menu complet {TBC}</div></div>
+    <div class="item"><div class="num">2 ou 3</div><div class="lbl">plats au choix : entrée, plat, dessert</div></div>
     <div class="item"><div class="num">20 000 F</div><div class="lbl">d'arrhes pour confirmer la réservation</div></div>
     <div class="item"><div class="num">30 déc.</div><div class="lbl">date limite de réservation</div></div>
     <div class="item"><div class="num">150</div><div class="lbl">places seulement, terrasse et salle</div></div>
@@ -832,17 +832,23 @@ def page_fetes():
   </div>
   <div class="wrap">
     <div class="tasting reveal">
-      <span class="eyebrow">Menu du Réveillon 2026</span>
-      <h2>Six temps <em>pour finir l'année</em></h2>
-      <div class="course"><small>Mise en bouche</small><h3>Huître de la Somone, granité au bissap</h3><p>Et le pain de campagne sorti du four.</p></div>
-      <div class="course"><small>Entrée</small><h3>Tartare de thiof, caviar de citron vert</h3><p>Mangue de Casamance, huile de baobab.</p></div>
-      <div class="course"><small>La mer</small><h3>Gambas rôties, beurre aux agrumes</h3><p>Risotto crémeux au gombo.</p></div>
-      <div class="course"><small>La terre</small><h3>Filet de bœuf, jus au poivre de Selim</h3><p>Purée de patate douce, légumes glacés.</p></div>
-      <div class="course"><small>Dessert</small><h3>Le pain perdu du Réveillon</h3><p>Brioche caramélisée, glace vanille Bourbon, éclats d'or.</p></div>
-      <div class="course"><small>À minuit</small><h3>Mignardises et coupe de champagne</h3><p>Ou cocktail sans alcool, pour trinquer face à la mer.</p></div>
-      <p class="total">100 000 FCFA <small>par adulte · menu enfant 40 000 FCFA · 20 000 FCFA d'arrhes · tarifs en cours de finalisation {TBC}</small></p>
+      <span class="eyebrow">Menu Réveillon · jeudi 31 décembre 2026</span>
+      <h2>Le menu <em>du Réveillon</em></h2>
+      <div class="course"><small>Mises en bouche</small><ul class="choix">
+        <li>Gougère truffée au parmesan</li><li>Tartelette de bœuf Angus fumé</li></ul></div>
+      <div class="course"><small>Entrées</small><ul class="choix">
+        <li>Roulade de saumon fumé au cream cheese</li><li>Tranche de brie pané, confiture de myrtilles et noix</li><li>Foie gras poêlé, potimarron &amp; pommes à la sauge</li></ul></div>
+      <div class="course"><small>Plats</small><ul class="choix">
+        <li>Souris d'agneau confite au miel et romarin</li><li>Volaille farcie aux champignons, marrons et cranberries</li><li>Tournedos de filet du Brésil, sauce au foie gras et poivre de Penja</li><li>Pavé de thiof poêlé, beurre blanc iodé et fenouil</li><li>Camerone snackée, bisque au piment d'Espelette</li><li>Porchetta aux herbes fines (poitrine de porc roulée)</li></ul>
+        <p class="garn"><b>Assortiment de garnitures à partager</b><br>Gratin dauphinois, carottes au miel et étoile de badiane, champignons sautés, pommes de terre rôties, potimarron, chou sauté.</p></div>
+      <div class="course"><small>Desserts</small><ul class="choix">
+        <li>Paris-Brest framboise et pistache</li><li>Ganache au chocolat et pop-corn caramélisé</li><li>Tarte Tatin, glace vanille maison</li><li>Truffes au chocolat</li></ul></div>
+      <div class="formules">
+        <div><b>Entrée + plat</b> ou <b>plat + dessert</b><span class="fp">Tarif à venir</span></div>
+        <div><b>Entrée + plat + dessert</b><span class="fp">Tarif à venir</span></div>
+      </div>
+      <p class="total-note">Enfants de moins de 12 ans : <strong>−25 %</strong> sur la formule choisie · <strong>20 000 FCFA d'arrhes</strong> pour confirmer la réservation</p>
       <div style="margin-top:30px">{btn_wa('Réserver ma table', msg)}</div>
-      <p class="tbc" style="color:var(--laiton-clair);margin-top:16px">Menu d'exemple, à confirmer par le chef.</p>
     </div>
   </div>
 </section>
@@ -851,10 +857,10 @@ def page_fetes():
   <div class="wrap intro-cols">
     <div class="reveal"><span class="eyebrow">La soirée</span><h2>Du couchant <em>à minuit</em></h2><p style="margin-top:20px">Arrivez avant le coucher du soleil : la soirée commence par un verre en terrasse, face à l'océan.</p></div>
     <ol class="deroule reveal">
-      <li><span class="h">18h40</span><h3>Le dernier coucher de soleil</h3><p>Accueil en terrasse et cocktail de bienvenue, avec ou sans alcool.</p></li>
-      <li><span class="h">20h00</span><h3>Le dîner</h3><p>Menu dégustation en six temps, servi à table.</p></li>
+      <li><span class="h">18h40</span><h3>Le dernier coucher de soleil</h3><p>Accueil en terrasse, face à l'océan, pour le dernier coucher de soleil de l'année.</p></li>
+      <li><span class="h">20h00</span><h3>Le dîner</h3><p>Le menu du Réveillon, en deux ou trois temps, servi à table.</p></li>
       <li><span class="h">22h30</span><h3>La musique</h3><p>DJ en terrasse sous les guirlandes. {TBC}</p></li>
-      <li><span class="h">00h00</span><h3>Minuit face à la mer</h3><p>Mignardises, coupe et vœux pour 2027.</p></li>
+      <li><span class="h">00h00</span><h3>Minuit face à la mer</h3><p>Truffes au chocolat et vœux pour 2027. {TBC}</p></li>
     </ol>
   </div>
 </section>
@@ -1011,7 +1017,7 @@ def page_reserver():
         <a class="contact" href="{wa()}">{I_WA}<div><b>WhatsApp</b><span>Le plus rapide · {WA_N}</span></div></a>
         <a class="contact" href="{TEL}">{I_TEL}<div><b>Appeler</b><span>{TEL_N} · pendant les heures d'ouverture</span></div></a>
         <a class="contact" href="{MAPS}">{I_PIN}<div><b>Itinéraire</b><span>Corniche des Almadies, Dakar</span></div></a>
-        <a class="contact" href="mailto:contact@lecabanondakar.org">{I_MAIL}<div><b>E-mail</b><span>Pour les groupes et les devis {TBC}</span></div></a>
+        <a class="contact" href="mailto:lecabanondakar@gmail.com">{I_MAIL}<div><b>E-mail</b><span>lecabanondakar@gmail.com · groupes et devis</span></div></a>
       </div>
       <div class="sun-card compact" data-sun>
         <div class="sun-art" aria-hidden="true"><img src="images/coucher-soleil-carte-320.jpg" alt="" width="320" height="320" loading="lazy"></div>

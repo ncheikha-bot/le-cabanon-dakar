@@ -2758,104 +2758,6 @@
    "id": "cmwustn1m06kspao6ez8dsdgi",
    "items": [
     {
-     "allergens": [
-      "gluten",
-      "lait",
-      "sésame"
-     ],
-     "description": "Un burger à la taille des petits : steak haché, cheddar fondant, salade et tomate dans un pain moelleux au sésame, servi avec des frites dorées.",
-     "happyHour": null,
-     "id": "cmvwtwyhy033cpar9ltceab61",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/b37a90e4-53b7-4cc7-a8ed-d8204f775018.webp",
-     "isAvailable": false,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Burger enfant",
-     "optionGroups": [],
-     "price": 9500,
-     "tags": [
-      "enfant",
-      "burger",
-      "frites",
-      "menu"
-     ]
-    },
-    {
-     "allergens": [
-      "poisson",
-      "gluten",
-      "œuf"
-     ],
-     "description": "Deux filets de poisson en pâte à frire dorée, servis avec des frites, une salade de laitue et tomate, un quartier de citron et une petite sauce crémeuse. Une portion pensée pour les enfants.",
-     "happyHour": null,
-     "id": "cmvwuaeq80340par9hzs8fkm9",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/ecbd08fe-ea0b-442a-99b9-1861eb442f55.webp",
-     "isAvailable": false,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Fish and chips enfant",
-     "optionGroups": [
-      {
-       "maxSelect": 1,
-       "minSelect": 1,
-       "name": "DESSERT",
-       "options": [
-        {
-         "name": "CREPE ENFANT",
-         "priceDelta": 0
-        },
-        {
-         "name": "BOULE DE GLACE",
-         "priceDelta": 0
-        }
-       ],
-       "required": true
-      }
-     ],
-     "price": 9500,
-     "tags": [
-      "enfant",
-      "poisson",
-      "frit",
-      "frites",
-      "menu"
-     ]
-    },
-    {
-     "allergens": [],
-     "description": null,
-     "happyHour": null,
-     "id": "cmvwuisu7034epar9w34nh6mb",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/994823d4-72ed-469b-a718-89fda329966b.webp",
-     "isAvailable": false,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Poulet enfant",
-     "optionGroups": [
-      {
-       "maxSelect": 1,
-       "minSelect": 1,
-       "name": "DESSERT",
-       "options": [
-        {
-         "name": "CREPE ENFANT",
-         "priceDelta": 0
-        },
-        {
-         "name": "BOULE DE GLACE",
-         "priceDelta": 0
-        }
-       ],
-       "required": true
-      }
-     ],
-     "price": 9500,
-     "tags": []
-    },
-    {
      "allergens": [],
      "description": "Une formule complète pour la pause déjeuner : entrée, plat et dessert, servis avec un attaya. Chaque jour une proposition différente du mardi au vendredi seulement.",
      "happyHour": null,
@@ -2925,51 +2827,6 @@
      "allergens": [],
      "description": null,
      "happyHour": null,
-     "id": "cmwxky7ox00nfpa4dxgvlb7xh",
-     "imageSource": null,
-     "imageUrl": null,
-     "isAvailable": false,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Entrée du jour",
-     "optionGroups": [],
-     "price": 0,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": null,
-     "happyHour": null,
-     "id": "cmwxl05l700nipa4ddndds6mj",
-     "imageSource": null,
-     "imageUrl": null,
-     "isAvailable": false,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Plat du jour",
-     "optionGroups": [],
-     "price": 0,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": null,
-     "happyHour": null,
-     "id": "cmwxl3b0400nrpa4dbzum5ofm",
-     "imageSource": null,
-     "imageUrl": null,
-     "isAvailable": false,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Plat Africain du jour",
-     "optionGroups": [],
-     "price": 0,
-     "tags": []
-    },
-    {
-     "allergens": [],
-     "description": null,
-     "happyHour": null,
      "id": "cmwxl599000nwpa4dzz0rps5n",
      "imageSource": null,
      "imageUrl": null,
@@ -2983,7 +2840,7 @@
     },
     {
      "allergens": [],
-     "description": "Entrée + plat ou plat + dessert + attaya. Du mardi au vendredi une entrée un plat européen ou sénégalais et un dessert différents chaque jour.",
+     "description": "Entrée + plat + attaya. \nDu mardi au vendredi une entrée un plat européen ou sénégalais différents chaque jour.",
      "happyHour": null,
      "id": "cmwxlm36a00qwpa4dzw3d962f",
      "imageSource": "AI_GENERATED",
@@ -3016,17 +2873,6 @@
         }
        ],
        "name": "Plat du jour"
-      },
-      {
-       "choices": [
-        {
-         "name": "Dessert du jour",
-         "priceDelta": 0,
-         "productId": "cmwxl599000nwpa4dzz0rps5n"
-        }
-       ],
-       "name": "Dessert du jour",
-       "optional": true
       },
       {
        "choices": [
