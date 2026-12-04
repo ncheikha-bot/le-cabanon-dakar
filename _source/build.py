@@ -400,7 +400,6 @@ def page_index():
         <span><strong>150 places</strong> · jusqu'au 30 déc.</span>
       </div>
       <a class="btn btn-primary" href="fetes.html">Découvrir le menu du Réveillon</a>
-      <p class="tbc" style="color:var(--laiton-clair);margin-top:14px">Prix 2025 affichés pour exemple : menu et tarif 2026 à confirmer.</p>
     </div>
   </div>
 </section>
@@ -804,11 +803,11 @@ def page_fetes():
                       "organizer": {"@type": "Organization", "name": "Le Cabanon Dakar", "url": SITE + "/"}}])
     msg = "Bonjour Le Cabanon, je souhaite réserver pour le Réveillon du 31 décembre. Nombre de personnes : …"
     fq = [("Comment réserver le Réveillon ?", "Par WhatsApp : indiquez le nombre d'adultes et d'enfants. Nous vous envoyons le lien de paiement des arrhes ; la réservation est confirmée à réception."),
-          ("Quelles arrhes faut-il verser ?", f"20 000 FCFA d'arrhes confirment la réservation, par Wave, Orange Money, carte ou virement. Le solde se règle le soir même. {TBC}"),
+          ("Quelles arrhes faut-il verser ?", f"20 000 FCFA d'arrhes confirment la réservation, par Wave, Orange Money, carte ou virement. Le solde se règle le soir même."),
           ("Jusqu'à quand peut-on réserver ?", "Jusqu'au 30 décembre 2026, dans la limite des 150 places disponibles."),
           ("Les enfants sont-ils acceptés ?", "Oui. Les moins de 12 ans bénéficient de 25 % de réduction sur la formule choisie."),
-          ("Y a-t-il une option végétarienne ?", f"Précisez-le à la réservation : le chef adapte le menu. {TBC}"),
-          ("Peut-on annuler ?", f"Les arrhes sont remboursées pour toute annulation avant le 24 décembre. Après cette date, elles restent acquises. {TBC}")]
+          ("Y a-t-il une option végétarienne ?", f"Précisez-le à la réservation : le chef adapte le menu."),
+          ("Peut-on annuler ?", f"Les arrhes sont remboursées pour toute annulation avant le 24 décembre. Après cette date, elles restent acquises.")]
     body = page_hero('bg-guirlandes-mer.jpg', 'Terrasse du Cabanon et guirlandes lumineuses au-dessus de la mer', 'Fêtes',
         'Réveillon <em>face à l\'océan</em>', "Le 31 décembre 2026, finissez l'année les pieds presque dans l'eau : le dernier coucher de soleil, un menu de fête au choix et minuit sous les guirlandes.",
         eyebrow='31 décembre 2026 · dès 19h30', ctas=btn_wa('Réserver mon Réveillon', msg), pos='center 30%') + f'''
@@ -859,8 +858,8 @@ def page_fetes():
     <ol class="deroule reveal">
       <li><span class="h">18h40</span><h3>Le dernier coucher de soleil</h3><p>Accueil en terrasse, face à l'océan, pour le dernier coucher de soleil de l'année.</p></li>
       <li><span class="h">20h00</span><h3>Le dîner</h3><p>Le menu du Réveillon, en deux ou trois temps, servi à table.</p></li>
-      <li><span class="h">22h30</span><h3>La musique</h3><p>DJ en terrasse sous les guirlandes. {TBC}</p></li>
-      <li><span class="h">00h00</span><h3>Minuit face à la mer</h3><p>Truffes au chocolat et vœux pour 2027. {TBC}</p></li>
+      <li><span class="h">22h30</span><h3>La musique</h3><p>DJ en terrasse sous les guirlandes.</p></li>
+      <li><span class="h">00h00</span><h3>Minuit face à la mer</h3><p>Truffes au chocolat et vœux pour 2027.</p></li>
     </ol>
   </div>
 </section>
