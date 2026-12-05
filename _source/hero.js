@@ -13,22 +13,21 @@
   const logo = document.getElementById('nightLogo'), quote = document.getElementById('nightQuote');
   const night = document.getElementById('heroNight');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  // Deux cadrages de la même photo : paysage (ordinateur, élargi) et portrait (mobile, original)
+  // Deux cadrages de la même photo : paysage (ordinateur, élargi) et portrait (mobile, original).
+  // Le navigateur choisit lui-même le fichier (<picture> : orientation + taille d'écran) ;
+  // le canvas reprend exactement l'image qu'il a téléchargée.
   const SCENES = {
-    land: { src: 'images/hero-coucher-soleil-table-paysage.jpg', SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70,
-            TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]] },
-    port: { src: 'images/hero-coucher-soleil-table-portrait.jpg', SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675,
-            TABLES: [[0.524,0.82]] }
+    land: { SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70, TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]] },
+    port: { SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675, TABLES: [[0.524,0.82]] }
   };
-  let IMG = new Image(), SUN, HZ, SEA_END, TABLES, scene = '';
-  function pick(){
-    const k = (cv.clientWidth || innerWidth) > (cv.clientHeight || innerHeight) ? 'land' : 'port';
-    if (k === scene) return false;
-    scene = k; const S = SCENES[k];
+  const IMG = document.getElementById('heroImg');
+  let SUN, HZ, SEA_END, TABLES, loaded = '';
+  function useImg(){
+    if (!IMG.complete || !IMG.naturalWidth || IMG.currentSrc === loaded) return;
+    loaded = IMG.currentSrc;
+    const S = SCENES[/paysage/.test(loaded) ? 'land' : 'port'];
     SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES;
-    ready = false; const im = new Image(); im.src = S.src; IMG = im;
-    im.decode().then(() => { if (IMG !== im) return; ready = true; buildMask(); layout(); }).catch(() => {});
-    return true;
+    ready = true; buildMask(); layout();
   }
   let ready = false, W, H, DPR, L = {}, mask, starLayer, stars = [], sparks = [], RING = [232,214,180];
 
@@ -85,7 +84,6 @@
   function resize(){
     DPR = Math.min(devicePixelRatio||1, 2);
     W = cv.clientWidth; H = cv.clientHeight;
-    pick();
     cv.width = W*DPR; cv.height = H*DPR; ctx.setTransform(DPR,0,0,DPR,0,0);
     layout();
   }
@@ -227,5 +225,6 @@
   new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) start_(); }).observe(hero);
   addEventListener('resize', resize);
   if (window.ResizeObserver) new ResizeObserver(() => { if (cv.clientWidth !== W || cv.clientHeight !== H) resize(); }).observe(cv);
-  resize(); start_();
+  IMG.addEventListener('load', useImg);
+  resize(); useImg(); start_();
 })();

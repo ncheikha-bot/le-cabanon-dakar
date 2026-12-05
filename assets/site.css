@@ -693,3 +693,4 @@ footer{border-top:1px solid rgba(201,164,108,.18)}
 .tasting .total-note{margin-top:20px;font-size:14.5px;color:rgba(255,255,255,.72)}
 .tasting .total-note strong{color:var(--laiton-clair);font-weight:600}
 @media (max-width:560px){.tasting .formules div{flex-wrap:wrap;gap:6px}.tasting .formules .fp{margin-left:0;width:100%}}
+.hero-src{display:none}

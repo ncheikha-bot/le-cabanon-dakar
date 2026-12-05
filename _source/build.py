@@ -267,8 +267,7 @@ def page_index():
     p = dict(slug='index', title="Le Cabanon · Restaurant bord de mer aux Almadies, Dakar",
              desc="Cuisine créative et produits locaux face à l'océan, sur la Corniche des Almadies. Bar à cocktails, carte des vins. Réservez votre table.",
              og='coucher-soleil-6-table-gambas-rayons.jpg', crumb='Accueil', schema=[RESTAURANT],
-             preload=[('images/hero-coucher-soleil-table-paysage.jpg', '(orientation: landscape)'), ('images/hero-coucher-soleil-table-portrait.jpg', '(orientation: portrait)')],
-             extra_js=f'\n<script>\n{hero_js}\n</script>')
+                          extra_js=f'\n<script>\n{hero_js}\n</script>')
     hero = hero.replace('href="#reserver"', f'href="{wa()}"').replace('href="#carte"', 'href="carte.html"')
     body = hero + f'''
 <!-- ═════════ LA MAISON ═════════ -->

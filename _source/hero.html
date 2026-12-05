@@ -2,6 +2,10 @@
 <!-- ═════════ HERO MOTION ═════════ -->
 <section class="hero" aria-label="Le coucher du soleil sur l'Atlantique depuis la terrasse du Cabanon">
   <div class="hero-sticky">
+    <picture>
+      <source media="(orientation: landscape)" sizes="100vw" srcset="images/hero-coucher-soleil-table-paysage-1440.jpg 1440w, images/hero-coucher-soleil-table-paysage-1920.jpg 1920w, images/hero-coucher-soleil-table-paysage-2880.jpg 2880w, images/hero-coucher-soleil-table-paysage-3840.jpg 3840w">
+      <img id="heroImg" class="hero-src" hidden src="images/hero-coucher-soleil-table-portrait.jpg" alt="" aria-hidden="true" fetchpriority="high" decoding="async">
+    </picture>
     <canvas id="sky" aria-hidden="true"></canvas>
     <div class="hero-scrim"></div>
     <div class="hero-night" id="heroNight">
