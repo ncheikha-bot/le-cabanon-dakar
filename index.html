@@ -404,19 +404,27 @@
   // Le navigateur choisit lui-même le fichier (<picture> : orientation + taille d'écran) ;
   // le canvas reprend exactement l'image qu'il a téléchargée.
   const SCENES = {
-    land: { SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70, TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]] },
-    port: { SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675, TABLES: [[0.524,0.82]] }
+    land: { SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70, TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]],
+            CITY: [0.57, 0.995, 0.488, 0.557], NOCITY: [0.885, 0.955, 0, 0.522], NL: 90, VIDEO: 'images/hero-mer-paysage.mp4', VFIT: [-0.0063, 0.0225, 1.025] },
+    port: { SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675, TABLES: [[0.524,0.82]],
+            CITY: [0.48, 0.999, 0.474, 0.528], NOCITY: [0, 0, 0, 0], NL: 55 }
   };
   const IMG = document.getElementById('heroImg');
-  let SUN, HZ, SEA_END, TABLES, loaded = '';
+  let SUN, HZ, SEA_END, TABLES, CITY, NOCITY, NL, VFIT, loaded = '';
   function useImg(){
     if (!IMG.complete || !IMG.naturalWidth || IMG.currentSrc === loaded) return;
     loaded = IMG.currentSrc;
     const S = SCENES[/paysage/.test(loaded) ? 'land' : 'port'];
-    SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES;
+    SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES; CITY = S.CITY; NOCITY = S.NOCITY; NL = S.NL; VFIT = S.VFIT;
+    // Mer animée (vidéo) sur grand écran uniquement
+    if (S.VIDEO && !reduce){
+      if (!VID){ VID = document.createElement('video'); VID.muted = true; VID.loop = true; VID.playsInline = true;
+        VID.setAttribute('playsinline',''); VID.preload = 'auto'; VID.src = S.VIDEO; }
+      VID.play().catch(()=>{});
+    } else if (VID){ VID.pause(); VID = null; }
     ready = true; buildMask(); layout();
   }
-  let ready = false, W, H, DPR, L = {}, mask, starLayer, stars = [], sparks = [], RING = [232,214,180];
+  let ready = false, W, H, DPR, L = {}, mask, trailMul, seaMask, seaLayer, VID = null, birds = [], lights = [], starLayer, stars = [], sparks = [], RING = [232,214,180];
 
   const hex = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
   const mix = (a,b,k) => a.map((v,i) => Math.round(v+(b[i]-v)*k));
@@ -449,6 +457,62 @@
       if (px<0||py<0||px>=mw||py>=mh) continue; const k=(py*mw+px)*4, l=rd[k]*.3+rd[k+1]*.59+rd[k+2]*.11;
       if (l>150){ acc[0]+=rd[k]; acc[1]+=rd[k+1]; acc[2]+=rd[k+2]; n++; } }
     RING = n ? acc.map(v=>Math.round(v/n)) : [232,214,180];
+
+    // Masque de la mer : eau entre l'horizon et le rivage (exclut rochers et rambarde)
+    const sw = 480, sh = Math.round(sw*IMG.naturalHeight/IMG.naturalWidth);
+    const sc = document.createElement('canvas'); sc.width = sw; sc.height = sh;
+    const sxc = sc.getContext('2d'); sxc.drawImage(IMG,0,0,sw,sh);
+    const sid = sxc.getImageData(0,0,sw,sh), sd = sid.data;
+    for (let y=0;y<sh;y++){ const fy = y/sh, band = smooth(HZ+.002, HZ+.012, fy) * (1 - smooth(SEA_END-.03, SEA_END, fy));
+      for (let i=0;i<sw;i++){ const k=(y*sw+i)*4, l=sd[k]*.3+sd[k+1]*.59+sd[k+2]*.11;
+        sd[k]=sd[k+1]=sd[k+2]=255; sd[k+3]=Math.round(band*smooth(55,95,l)*255); } }
+    sxc.putImageData(sid,0,0);
+    const sb = document.createElement('canvas'); sb.width = sw/2; sb.height = Math.round(sh/2);
+    sb.getContext('2d').drawImage(sc,0,0,sb.width,sb.height); sxc.clearRect(0,0,sw,sh); sxc.drawImage(sb,0,0,sw,sh);
+    seaMask = sc;
+
+    // Reflet du soleil sur l'eau : calque qui le ramène au niveau de la mer voisine
+    // (appliqué en « multiply » au fur et à mesure que le soleil se couche)
+    const tm = document.createElement('canvas'); tm.width = mw; tm.height = mh;
+    const tx = tm.getContext('2d'); tx.fillStyle = '#fff'; tx.fillRect(0,0,mw,mh);
+    const tid = tx.getImageData(0,0,mw,mh), td = tid.data, lum = k => rd[k]*.3+rd[k+1]*.59+rd[k+2]*.11;
+    const yA = Math.ceil(HZ*mh), yB = Math.floor(SEA_END*mh), hw = mw*0.085;
+    for (let y=yA; y<yB; y++){
+      let side = 0, ns = 0;
+      for (let i=Math.round(cx0-mw*.17); i<=Math.round(cx0+mw*.17); i++){
+        if (i<0||i>=mw||Math.abs(i-cx0)<mw*.1) continue;
+        const l = lum((y*mw+i)*4); if (l>60){ side+=l; ns++; } }
+      if (!ns) continue; side /= ns;
+      const fy = 1 - smooth(SEA_END-.04, SEA_END, y/mh);
+      for (let i=Math.max(0,Math.floor(cx0-hw)); i<=Math.min(mw-1,Math.ceil(cx0+hw)); i++){
+        const k=(y*mw+i)*4, l = lum(k), w = Math.exp(-(((i-cx0)/(hw*.55))**2)) * fy;
+        const v = 1 - w*(1 - Math.min(1, Math.max(.25, side/Math.max(l,1))));
+        td[k]=td[k+1]=td[k+2]=Math.round(v*255); td[k+3]=255; } }
+    tx.putImageData(tid,0,0);
+    const sm = document.createElement('canvas'); sm.width = mw/4; sm.height = Math.round(mh/4);
+    sm.getContext('2d').drawImage(tm,0,0,sm.width,sm.height);
+    tx.imageSmoothingQuality = 'high'; tx.drawImage(sm,0,0,mw,mh); trailMul = tm;
+
+    // Lumières de la ville : points pris sur les immeubles (pas le ciel, pas les palmes)
+    const cw = 900, ch = Math.round(cw*IMG.naturalHeight/IMG.naturalWidth);
+    const cc = document.createElement('canvas'); cc.width = cw; cc.height = ch;
+    const cxx = cc.getContext('2d'); cxx.drawImage(IMG,0,0,cw,ch);
+    const cd = cxx.getImageData(0,0,cw,ch).data, cand = [];
+    for (let y=Math.floor(CITY[2]*ch); y<CITY[3]*ch; y++) for (let i=Math.floor(CITY[0]*cw); i<CITY[1]*cw; i++){
+      const fx = i/cw, fy = y/ch;
+      if (fx>=NOCITY[0] && fx<=NOCITY[1] && fy>=NOCITY[2] && fy<=NOCITY[3]) continue;
+      const k=(y*cw+i)*4, l=cd[k]*.3+cd[k+1]*.59+cd[k+2]*.11;
+      const up = ((y-3)*cw+i)*4, lu = cd[up]*.3+cd[up+1]*.59+cd[up+2]*.11;
+      if (l < 150 && lu < 175) cand.push([fx, fy]);
+    }
+    lights = [];
+    for (let n=0; n<NL && cand.length; n++){
+      const [fx, fy] = cand.splice(Math.floor(Math.random()*cand.length),1)[0];
+      const shore = fy > CITY[3] - .012;
+      lights.push({ fx, fy, on: .6 + Math.random()*.3, r: .55 + Math.random()*.6,
+        c: shore || Math.random()<.35 ? [255,196,120] : (Math.random()<.5 ? [255,232,190] : [235,240,255]),
+        fl: Math.random()<.12 ? 3+Math.random()*5 : 0, p: Math.random()*6.28, shore });
+    }
   }
   // Sur écran large : on montre la photo de la cime des palmes jusqu'aux tables
   // (gens attablés compris) ; les côtés sont prolongés par un fond flou.
@@ -456,7 +520,7 @@
     if (!ready) return;
     const iw = IMG.naturalWidth, ih = IMG.naturalHeight;
     let dh, dw, oy;
-    if (W > H){ dw = W; dh = ih*W/iw; oy = clamp(H*0.62 - HZ*dh, H - dh, 0); }
+    if (W > H){ const s = Math.max(W/iw, H/ih); dw = iw*s; dh = ih*s; oy = clamp(H*0.62 - HZ*dh, H - dh, 0); }
     else {
       const s = Math.max(W/iw, H/ih); dh = ih*s; dw = iw*s;
       oy = clamp(H*HZ - HZ*dh, H - dh, 0);
@@ -464,6 +528,12 @@
     L = { s: dh/ih, dw, dh, ox: (W - dw)/2, oy };
     L.px = fx => L.ox + fx*L.dw; L.py = fy => L.oy + fy*L.dh;
     starLayer = document.createElement('canvas'); starLayer.width = W; starLayer.height = H;
+    seaLayer = document.createElement('canvas'); seaLayer.width = W; seaLayer.height = H;
+    // Quelques oiseaux : un petit groupe et deux isolés, qui traversent lentement le ciel
+    const by = L.py(HZ);
+    birds = [[0,.62,0],[.03,.645,.6],[.055,.61,1.3],[.45,.70,2.1],[.72,.77,3.4]].map(([dx,fy,p],i) => ({
+      x0: (i<3 ? .15 : 0) + dx, fy: fy*by/H, p, sp: i<3 ? .011 : .008 + i*.002, s: (i<3 ? 1 : .8) * Math.max(5, W*.005),
+      flap: 5.5 + (i%3)*1.2, dir: i===3 ? -1 : 1 }));
     stars = Array.from({length: Math.round(W*H/2600)}, () => ({x:Math.random()*W, y:Math.random()*L.py(HZ), r:Math.random()*1.2+.25, p:Math.random()*6.28}));
     const w0 = L.dw*0.05;
     sparks = Array.from({length: 140}, () => { const k = Math.pow(Math.random(),1.4); return {k, dx:(Math.random()-.5), p:Math.random()*6.28, sp:2+Math.random()*4, w0}; });
@@ -505,6 +575,21 @@
     ctx.save(); ctx.translate(sx,sy); ctx.scale(z,z); ctx.translate(-sx,-sy);
     ctx.drawImage(IMG, L.ox, L.oy, L.dw, L.dh);
     ctx.restore();
+    // 1 ter · La mer bouge : vidéo de la mer, limitée à l'eau (rochers et premier plan restent nets)
+    if (VID && VID.readyState >= 2){
+      const off = seaLayer.getContext('2d');
+      off.globalCompositeOperation = 'source-over'; off.clearRect(0,0,W,H);
+      off.save(); off.translate(sx,sy); off.scale(z,z); off.translate(-sx,-sy);
+      // recalage (la vidéo est cadrée un peu plus large que la photo) et mise au ton de la photo
+      const vx = L.ox + VFIT[0]*L.dw, vy = L.oy + VFIT[1]*L.dh, vw = L.dw*VFIT[2], vh = L.dh*VFIT[2];
+      off.drawImage(VID, vx, vy, vw, vh);
+      off.globalCompositeOperation = 'lighter'; off.globalAlpha = .142; off.drawImage(VID, vx, vy, vw, vh);
+      off.globalAlpha = 1; off.globalCompositeOperation = 'multiply'; off.fillStyle = 'rgb(236,255,246)'; off.fillRect(vx, vy, vw, vh);
+      off.restore();
+      off.globalCompositeOperation = 'destination-in';
+      off.drawImage(seaMask, L.ox+(L.ox-sx)*(z-1), L.oy+(L.oy-sy)*(z-1), L.dw*z, L.dh*z);
+      ctx.drawImage(seaLayer,0,0);
+    }
     const Z = (x,y) => [sx+(x-sx)*z, sy+(y-sy)*z];
     const [, hyz] = Z(0,hy), [, sez] = Z(0,se);
 
@@ -515,6 +600,14 @@
       g.addColorStop(0, rgb(RING,1)); g.addColorStop(r1/r2, rgb(RING,1)); g.addColorStop(1, rgb(RING,0));
       off.fillStyle = g; off.fillRect(sx-r2,sy-r2,r2*2,r2*2);
     }, z, sx, sy, 'source-over');
+
+    // 1 ter · Le reflet du soleil sur l'eau s'éteint à mesure qu'il se couche
+    const ta = smooth(.45, .86, t);
+    if (ta > 0){
+      ctx.globalCompositeOperation = 'multiply'; ctx.globalAlpha = ta;
+      ctx.drawImage(trailMul, L.ox+(L.ox-sx)*(z-1), L.oy+(L.oy-sy)*(z-1), L.dw*z, L.dh*z);
+      ctx.globalAlpha = 1; ctx.globalCompositeOperation = 'source-over';
+    }
 
     // 2 · La lumière tourne : doré → rose → nuit
     ctx.globalCompositeOperation = 'multiply';
@@ -564,6 +657,24 @@
       }
     }
 
+    // 4 bis · Oiseaux : silhouettes qui battent des ailes, rentrent avant la nuit (cachés par les palmes)
+    const ba = 1 - smooth(.62, .8, t);
+    if (ba > 0 && !reduce){
+      masked(off => {
+        off.strokeStyle = `rgba(28,20,24,${.85*ba})`; off.lineCap = 'round'; off.lineJoin = 'round';
+        for (const b of birds){
+          const span = 1.3, u = ((b.x0 + time*b.sp) % span + span) % span - .15;
+          const x = (b.dir > 0 ? u : 1 - u) * W, y = b.fy*H + Math.sin(time*.7 + b.p)*b.s*1.5;
+          const w = Math.sin(time*b.flap + b.p), s = b.s;
+          off.lineWidth = Math.max(1, s*.22);
+          off.beginPath();
+          off.moveTo(x - s, y - w*s*.55); off.quadraticCurveTo(x - s*.45, y - s*.15 - w*s*.25, x, y + s*.08);
+          off.quadraticCurveTo(x + s*.45, y - s*.15 - w*s*.25, x + s, y - w*s*.55);
+          off.stroke();
+        }
+      }, z, sx, sy, 'source-over');
+    }
+
     // 5 · Étoiles, seulement dans le ciel
     const sa = smooth(.72, 1, t);
     if (sa > 0){
@@ -586,6 +697,26 @@
         const g = ctx.createRadialGradient(x,y,0,x,y,r);
         g.addColorStop(0, `rgba(255,214,150,${.9*na*fl})`); g.addColorStop(.18, `rgba(255,170,90,${.45*na*fl})`); g.addColorStop(1,'rgba(255,140,60,0)');
         ctx.fillStyle = g; ctx.fillRect(x-r,y-r,r*2,r*2);
+      }
+    }
+    // 7 · La ville s'allume : fenêtres et lampadaires, un à un
+    if (na > 0){
+      ctx.globalCompositeOperation = 'lighter';
+      const u = Math.max(.8, L.dw*z/1440);
+      for (const l of lights){
+        let a = smooth(l.on, l.on+.05, t);
+        if (a <= 0) continue;
+        if (l.fl) a *= .75 + .25*Math.sin(time*l.fl + l.p);
+        const [x,y] = Z(L.px(l.fx), L.py(l.fy)), r = l.r*u;
+        const g = ctx.createRadialGradient(x,y,0,x,y,r*5);
+        g.addColorStop(0, rgb(l.c,.9*a)); g.addColorStop(.18, rgb(l.c,.35*a)); g.addColorStop(1, rgb(l.c,0));
+        ctx.fillStyle = g; ctx.fillRect(x-r*5,y-r*5,r*10,r*10);
+        // reflet des lumières du rivage dans l'eau
+        if (l.shore){
+          const rh = r*14, rg = ctx.createLinearGradient(0,y,0,y+rh);
+          rg.addColorStop(0, rgb(l.c,.22*a)); rg.addColorStop(1, rgb(l.c,0));
+          ctx.fillStyle = rg; ctx.fillRect(x-r*.6, y+r, r*1.2, rh);
+        }
       }
     }
     ctx.globalCompositeOperation = 'source-over';
