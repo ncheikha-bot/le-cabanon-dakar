@@ -54,7 +54,7 @@ def head(p):
         crumbs.append({"@type": "ListItem", "position": 2, "name": p['crumb'], "item": canon})
     schema = p.get('schema', []) + [{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": crumbs}]
     ld = '\n'.join(f'<script type="application/ld+json">\n{json.dumps(s, ensure_ascii=False, indent=1)}\n</script>' for s in schema)
-    pre = ''.join(f'<link rel="preload" as="image" href="{x}">\n' for x in p.get('preload', []))
+    pre = ''.join((f'<link rel="preload" as="image" href="{x[0]}" media="{x[1]}">\n' if isinstance(x, tuple) else f'<link rel="preload" as="image" href="{x}">\n') for x in p.get('preload', []))
     return f'''<!doctype html>
 <html lang="fr">
 <head>
@@ -267,7 +267,7 @@ def page_index():
     p = dict(slug='index', title="Le Cabanon · Restaurant bord de mer aux Almadies, Dakar",
              desc="Cuisine créative et produits locaux face à l'océan, sur la Corniche des Almadies. Bar à cocktails, carte des vins. Réservez votre table.",
              og='coucher-soleil-6-table-gambas-rayons.jpg', crumb='Accueil', schema=[RESTAURANT],
-             preload=['images/coucher-soleil-3-palmiers-soleil-horizon.jpg'],
+             preload=[('images/hero-coucher-soleil-table-paysage.jpg', '(orientation: landscape)'), ('images/hero-coucher-soleil-table-portrait.jpg', '(orientation: portrait)')],
              extra_js=f'\n<script>\n{hero_js}\n</script>')
     hero = hero.replace('href="#reserver"', f'href="{wa()}"').replace('href="#carte"', 'href="carte.html"')
     body = hero + f'''

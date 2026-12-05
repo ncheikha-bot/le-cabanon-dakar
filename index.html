@@ -14,7 +14,8 @@
 <meta property="og:description" content="Cuisine créative et produits locaux face à l'océan, sur la Corniche des Almadies. Bar à cocktails, carte des vins. Réservez votre table.">
 <meta property="og:image" content="images/coucher-soleil-6-table-gambas-rayons.jpg">
 <meta name="theme-color" content="#081119">
-<link rel="preload" as="image" href="images/coucher-soleil-3-palmiers-soleil-horizon.jpg">
+<link rel="preload" as="image" href="images/hero-coucher-soleil-table-paysage.jpg" media="(orientation: landscape)">
+<link rel="preload" as="image" href="images/hero-coucher-soleil-table-portrait.jpg" media="(orientation: portrait)">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Manrope:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -384,7 +385,7 @@
 <script>
 /* ─────────────────────────────────────────────────────────────
    HERO MOTION : le vrai coucher de soleil du Cabanon
-   Photo : soleil entre les palmes, au-dessus de l'Atlantique.
+   Photo : soleil sous les palmes, table en bois face aux rochers et à l'Atlantique.
    Animation par-dessus la photo : halo du soleil qui respire,
    paillettes sur le chemin de lumière, léger zoom ; au scroll, la
    lumière passe du doré au rose puis à la nuit, les étoiles
@@ -397,10 +398,23 @@
   const logo = document.getElementById('nightLogo'), quote = document.getElementById('nightQuote');
   const night = document.getElementById('heroNight');
   const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
-  const IMG = new Image(); IMG.src = 'images/coucher-soleil-3-palmiers-soleil-horizon.jpg';
-  const SUN = [0.502, 0.292], HZ = 0.488, SEA_END = 0.66;
-  // Bougies posées sur les plateaux des tables (repérées sur la photo)
-  const TABLES = [[0.355,0.787],[0.385,0.749],[0.70,0.751],[0.83,0.752],[0.965,0.756],[0.19,0.832]];
+  // Deux cadrages de la même photo : paysage (ordinateur, élargi) et portrait (mobile, original)
+  const SCENES = {
+    land: { src: 'images/hero-coucher-soleil-table-paysage.jpg', SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70,
+            TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]] },
+    port: { src: 'images/hero-coucher-soleil-table-portrait.jpg', SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675,
+            TABLES: [[0.524,0.82]] }
+  };
+  let IMG = new Image(), SUN, HZ, SEA_END, TABLES, scene = '';
+  function pick(){
+    const k = (cv.clientWidth || innerWidth) > (cv.clientHeight || innerHeight) ? 'land' : 'port';
+    if (k === scene) return false;
+    scene = k; const S = SCENES[k];
+    SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES;
+    ready = false; const im = new Image(); im.src = S.src; IMG = im;
+    im.decode().then(() => { if (IMG !== im) return; ready = true; buildMask(); layout(); }).catch(() => {});
+    return true;
+  }
   let ready = false, W, H, DPR, L = {}, mask, starLayer, stars = [], sparks = [], RING = [232,214,180];
 
   const hex = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
@@ -456,10 +470,10 @@
   function resize(){
     DPR = Math.min(devicePixelRatio||1, 2);
     W = cv.clientWidth; H = cv.clientHeight;
+    pick();
     cv.width = W*DPR; cv.height = H*DPR; ctx.setTransform(DPR,0,0,DPR,0,0);
     layout();
   }
-  IMG.decode().then(() => { ready = true; buildMask(); layout(); }).catch(() => {});
 
   let t = 0, start = performance.now();
   function targetT(now){
