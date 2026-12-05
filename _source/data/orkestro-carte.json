@@ -3028,6 +3028,11 @@
          ],
          "priceDelta": 0,
          "productId": "cmvwuaeq80340par9hzs8fkm9"
+        },
+        {
+         "name": "Filet de Zébu enfant",
+         "priceDelta": 0,
+         "productId": "cmxb12gtf0i0vpa5ogxlthq01"
         }
        ],
        "name": "Plat"
@@ -3035,7 +3040,7 @@
       {
        "choices": [
         {
-         "name": "CREPE ENFANT",
+         "name": "Crêpe Enfant",
          "priceDelta": 0,
          "productId": "cmw0wjfsc01a2pa8jw7i332yc"
         },
