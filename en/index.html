@@ -405,7 +405,9 @@
   // le canvas reprend exactement l'image qu'il a téléchargée.
   const SCENES = {
     land: { SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70, TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]],
-            CITY: [0.57, 0.995, 0.488, 0.557], NOCITY: [0.885, 0.955, 0, 0.522], NL: 90, VIDEO: '../images/hero-mer-paysage-hd.mp4', VFIT: [-0.0031, 0.0222, 1.024], VCOL: [.027, 251, 250, 255], OPEN: [0, 0.62, 0.578, 0.665] },
+            CITY: [0.57, 0.995, 0.488, 0.557], NOCITY: [0.885, 0.955, 0, 0.522], NL: 90, VIDEO: '../images/hero-mer-paysage-hd.mp4', VFIT: [-0.0031, 0.0222, 1.024], VCOL: [.027, 251, 250, 255], OPEN: [0, 0.62, 0.578, 0.665],
+            // version 4K, chargée seulement sur les écrans très définis (Retina, grands moniteurs)
+            HI: { VIDEO: '../images/hero-mer-paysage-4k.mp4', VFIT: [0.0042, 0.0328, 1.011], VCOL: [.008, 255, 251, 252] } },
     port: { SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675, TABLES: [[0.524,0.82]],
             CITY: [0.48, 0.999, 0.474, 0.528], NOCITY: [0, 0, 0, 0], NL: 55,
             VIDEO: '../images/hero-mer-portrait-hd.mp4', VFIT: [0.0056, 0, 1.016], VCOL: [.027, 249, 248, 255], OPEN: [0, 1, 0.545, 0.668], MOBILE: true }
@@ -420,10 +422,12 @@
     // Mer animée (vidéo) sur grand écran uniquement
     // sur mobile, pas de vidéo si l'utilisateur économise ses données ou si la connexion est lente
     const cn = navigator.connection, slow = cn && (cn.saveData || /(^|-)2g|3g/.test(cn.effectiveType||''));
+    const V = (S.HI && !slow && innerWidth*(devicePixelRatio||1) >= 2200 && !/[?&]sd\b/.test(location.search)) ? S.HI : S;
+    if (V !== S){ VFIT = V.VFIT; VCOL = V.VCOL; }
     if (S.VIDEO && !reduce && !(S.MOBILE && slow)){
       if (!VID){ VID = document.createElement('video'); VID.muted = true; VID.loop = true; VID.playsInline = true;
         VID.setAttribute('playsinline',''); VID.preload = 'auto'; }
-      if (!VID.src.endsWith(S.VIDEO)) VID.src = S.VIDEO;
+      if (!VID.src.endsWith(V.VIDEO)) VID.src = V.VIDEO;
       VID.play().catch(()=>{});
     } else if (VID){ VID.pause(); VID = null; }
     ready = true; buildMask(); layout();
