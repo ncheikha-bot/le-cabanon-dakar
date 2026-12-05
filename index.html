@@ -389,7 +389,7 @@
    HERO MOTION : le vrai coucher de soleil du Cabanon
    Photo : soleil sous les palmes, table en bois face aux rochers et à l'Atlantique.
    Animation par-dessus la photo : halo du soleil qui respire,
-   paillettes sur le chemin de lumière, léger zoom ; au scroll, la
+   mer animée (vidéo) sur le chemin de lumière, léger zoom ; au scroll, la
    lumière passe du doré au rose puis à la nuit, les étoiles
    s'allument dans le ciel (jamais sur les palmes) et des lueurs de
    bougie apparaissent sur les tables.
@@ -405,21 +405,25 @@
   // le canvas reprend exactement l'image qu'il a téléchargée.
   const SCENES = {
     land: { SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70, TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]],
-            CITY: [0.57, 0.995, 0.488, 0.557], NOCITY: [0.885, 0.955, 0, 0.522], NL: 90, VIDEO: 'images/hero-mer-paysage.mp4', VFIT: [-0.0063, 0.0225, 1.025] },
+            CITY: [0.57, 0.995, 0.488, 0.557], NOCITY: [0.885, 0.955, 0, 0.522], NL: 90, VIDEO: 'images/hero-mer-paysage-hd.mp4', VFIT: [-0.0031, 0.0222, 1.024], VCOL: [.027, 251, 250, 255] },
     port: { SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675, TABLES: [[0.524,0.82]],
-            CITY: [0.48, 0.999, 0.474, 0.528], NOCITY: [0, 0, 0, 0], NL: 55 }
+            CITY: [0.48, 0.999, 0.474, 0.528], NOCITY: [0, 0, 0, 0], NL: 55,
+            VIDEO: 'images/hero-mer-portrait-hd.mp4', VFIT: [0.0056, 0, 1.016], VCOL: [.027, 249, 248, 255], MOBILE: true }
   };
   const IMG = document.getElementById('heroImg');
-  let SUN, HZ, SEA_END, TABLES, CITY, NOCITY, NL, VFIT, loaded = '';
+  let SUN, HZ, SEA_END, TABLES, CITY, NOCITY, NL, VFIT, VCOL, loaded = '';
   function useImg(){
     if (!IMG.complete || !IMG.naturalWidth || IMG.currentSrc === loaded) return;
     loaded = IMG.currentSrc;
     const S = SCENES[/paysage/.test(loaded) ? 'land' : 'port'];
-    SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES; CITY = S.CITY; NOCITY = S.NOCITY; NL = S.NL; VFIT = S.VFIT;
+    SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES; CITY = S.CITY; NOCITY = S.NOCITY; NL = S.NL; VFIT = S.VFIT; VCOL = S.VCOL;
     // Mer animée (vidéo) sur grand écran uniquement
-    if (S.VIDEO && !reduce){
+    // sur mobile, pas de vidéo si l'utilisateur économise ses données ou si la connexion est lente
+    const cn = navigator.connection, slow = cn && (cn.saveData || /(^|-)2g|3g/.test(cn.effectiveType||''));
+    if (S.VIDEO && !reduce && !(S.MOBILE && slow)){
       if (!VID){ VID = document.createElement('video'); VID.muted = true; VID.loop = true; VID.playsInline = true;
-        VID.setAttribute('playsinline',''); VID.preload = 'auto'; VID.src = S.VIDEO; }
+        VID.setAttribute('playsinline',''); VID.preload = 'auto'; }
+      if (!VID.src.endsWith(S.VIDEO)) VID.src = S.VIDEO;
       VID.play().catch(()=>{});
     } else if (VID){ VID.pause(); VID = null; }
     ready = true; buildMask(); layout();
@@ -517,7 +521,7 @@
   // Sur écran large : on montre la photo de la cime des palmes jusqu'aux tables
   // (gens attablés compris) ; les côtés sont prolongés par un fond flou.
   function layout(){
-    if (!ready) return;
+    if (!ready || !IMG.naturalWidth) return;  // image en cours de changement (rotation de l'écran)
     const iw = IMG.naturalWidth, ih = IMG.naturalHeight;
     let dh, dw, oy;
     if (W > H){ const s = Math.max(W/iw, H/ih); dw = iw*s; dh = ih*s; oy = clamp(H*0.62 - HZ*dh, H - dh, 0); }
@@ -583,8 +587,8 @@
       // recalage (la vidéo est cadrée un peu plus large que la photo) et mise au ton de la photo
       const vx = L.ox + VFIT[0]*L.dw, vy = L.oy + VFIT[1]*L.dh, vw = L.dw*VFIT[2], vh = L.dh*VFIT[2];
       off.drawImage(VID, vx, vy, vw, vh);
-      off.globalCompositeOperation = 'lighter'; off.globalAlpha = .142; off.drawImage(VID, vx, vy, vw, vh);
-      off.globalAlpha = 1; off.globalCompositeOperation = 'multiply'; off.fillStyle = 'rgb(236,255,246)'; off.fillRect(vx, vy, vw, vh);
+      off.globalCompositeOperation = 'lighter'; off.globalAlpha = VCOL[0]; off.drawImage(VID, vx, vy, vw, vh);
+      off.globalAlpha = 1; off.globalCompositeOperation = 'multiply'; off.fillStyle = `rgb(${VCOL[1]},${VCOL[2]},${VCOL[3]})`; off.fillRect(vx, vy, vw, vh);
       off.restore();
       off.globalCompositeOperation = 'destination-in';
       off.drawImage(seaMask, L.ox+(L.ox-sx)*(z-1), L.oy+(L.oy-sy)*(z-1), L.dw*z, L.dh*z);
@@ -644,17 +648,6 @@
       let g = ctx.createRadialGradient(sx,sy,0,sx,sy,R*.55);
       g.addColorStop(0, rgb(sunCol,.4*sv)); g.addColorStop(.08, rgb(mix(sunCol,[255,150,80],.4),.2*sv)); g.addColorStop(1,'rgba(255,150,80,0)');
       ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
-      // paillettes sur le chemin de lumière
-      const pathW = L.dw*0.16*z;
-      for (const p of sparks){
-        const y = hyz + 3 + p.k*(sez-hyz);
-        const x = sx + p.dx * (pathW*.25 + p.k*pathW);
-        const a = Math.max(0, Math.sin(time*p.sp + p.p)) ** 6 * sv * (1-p.k*.6);
-        if (a < .02) continue;
-        const r = .8 + p.k*2.2;
-        ctx.fillStyle = `rgba(255,240,205,${a})`;
-        ctx.fillRect(x - r*2, y - r*.35, r*4, r*.7);
-      }
     }
 
     // 4 bis · Oiseaux : silhouettes qui battent des ailes, rentrent avant la nuit (cachés par les palmes)
