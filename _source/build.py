@@ -395,7 +395,7 @@ def page_index():
         <div><b data-u="m">00</b><span>minutes</span></div>
       </div>
       <div class="fetes-meta">
-        <span>Menu dès <strong>49 900 FCFA</strong></span>
+        <span>Menu dès <strong>54 000 FCFA</strong></span>
         <span>Arrhes <strong>20 000 FCFA</strong></span>
         <span><strong>150 places</strong> · jusqu'au 30 déc.</span>
       </div>
@@ -791,7 +791,7 @@ def page_evenements():
 # ═════════════════════════════ FÊTES ═════════════════════════════
 def page_fetes():
     p = dict(slug='fetes', crumb='Fêtes', title="Réveillon face à l'océan · Nouvel An 2027 au Cabanon Dakar",
-             desc="Réveillon du 31 décembre 2026 au Cabanon, Almadies : menu de fête face à l'océan dès 49 900 FCFA, 20 000 FCFA d'arrhes, 150 places. Réservez sur WhatsApp.",
+             desc="Réveillon du 31 décembre 2026 au Cabanon, Almadies : menu de fête face à l'océan dès 54 000 FCFA, 20 000 FCFA d'arrhes, 150 places. Réservez sur WhatsApp.",
              og='le-cabanon-dakar-04-terrasse-vue-mer-guirlandes.jpg', preload=['images/bg-guirlandes-mer.jpg'],
              schema=[{"@context": "https://schema.org", "@type": "Event", "name": "Réveillon face à l'océan · Le Cabanon Dakar",
                       "startDate": "2026-12-31T19:30:00+00:00", "endDate": "2027-01-01T02:00:00+00:00",
@@ -799,7 +799,7 @@ def page_fetes():
                       "location": {"@type": "Place", "name": "Le Cabanon Dakar", "address": {"@type": "PostalAddress", "streetAddress": "Corniche des Almadies", "addressLocality": "Dakar", "addressCountry": "SN"}},
                       "image": SITE + "/images/le-cabanon-dakar-04-terrasse-vue-mer-guirlandes.jpg",
                       "description": "Menu du Réveillon face à l'océan : entrée, plat et dessert au choix.",
-                      "offers": {"@type": "Offer", "price": "49900", "priceCurrency": "XOF", "availability": "https://schema.org/LimitedAvailability", "url": SITE + "/fetes"},
+                      "offers": {"@type": "Offer", "price": "54000", "priceCurrency": "XOF", "availability": "https://schema.org/LimitedAvailability", "url": SITE + "/fetes"},
                       "organizer": {"@type": "Organization", "name": "Le Cabanon Dakar", "url": SITE + "/"}}])
     msg = "Bonjour Le Cabanon, je souhaite réserver pour le Réveillon du 31 décembre. Nombre de personnes : …"
     fq = [("Comment réserver le Réveillon ?", "Par WhatsApp : indiquez le nombre d'adultes et d'enfants. Nous vous envoyons le lien de paiement des arrhes ; la réservation est confirmée à réception."),
@@ -813,7 +813,7 @@ def page_fetes():
         eyebrow='31 décembre 2026 · dès 19h30', ctas=btn_wa('Réserver mon Réveillon', msg), pos='center 30%') + f'''
 <section class="proof" aria-label="Les informations du Réveillon">
   <div class="wrap">
-    <div class="item"><div class="num">49 900</div><div class="lbl">FCFA en 2 plats · 59 900 FCFA en 3 plats</div></div>
+    <div class="item"><div class="num">54 000</div><div class="lbl">FCFA en 2 étapes · 64 000 FCFA en 3 étapes</div></div>
     <div class="item"><div class="num">20 000 F</div><div class="lbl">d'arrhes pour confirmer la réservation</div></div>
     <div class="item"><div class="num">30 déc.</div><div class="lbl">date limite de réservation</div></div>
     <div class="item"><div class="num">150</div><div class="lbl">places seulement, terrasse et salle</div></div>
@@ -843,8 +843,8 @@ def page_fetes():
       <div class="course"><small>Desserts</small><ul class="choix">
         <li>Paris-Brest framboise et pistache</li><li>Ganache au chocolat et pop-corn caramélisé</li><li>Tarte Tatin, glace vanille maison</li><li>Truffes au chocolat</li></ul></div>
       <div class="formules">
-        <div><span><b>Entrée + plat</b> ou <b>plat + dessert</b></span><span class="fp">49 900 FCFA</span></div>
-        <div><span><b>Entrée + plat + dessert</b></span><span class="fp">59 900 FCFA</span></div>
+        <div><span><b>Entrée + plat</b> ou <b>plat + dessert</b></span><span class="fp">54 000 FCFA</span></div>
+        <div><span><b>Entrée + plat + dessert</b></span><span class="fp">64 000 FCFA</span></div>
       </div>
       <p class="total-note">Enfants de moins de 12 ans : <strong>−25 %</strong> sur la formule choisie · <strong>20 000 FCFA d'arrhes</strong> pour confirmer la réservation</p>
       <div style="margin-top:30px">{btn_wa('Réserver ma table', msg)}</div>
@@ -857,8 +857,8 @@ def page_fetes():
     <div class="reveal"><span class="eyebrow">La soirée</span><h2>Du couchant <em>à minuit</em></h2><p style="margin-top:20px">Arrivez avant le coucher du soleil : la soirée commence par un verre en terrasse, face à l'océan.</p></div>
     <ol class="deroule reveal">
       <li><span class="h">18h40</span><h3>Le dernier coucher de soleil</h3><p>Accueil en terrasse, face à l'océan, pour le dernier coucher de soleil de l'année.</p></li>
-      <li><span class="h">20h00</span><h3>Le dîner</h3><p>Le menu du Réveillon, en deux ou trois temps, servi à table.</p></li>
-      <li><span class="h">00h00</span><h3>Minuit face à la mer</h3><p>Truffes au chocolat et vœux pour 2027.</p></li>
+      <li><span class="h">20h00</span><h3>Le dîner</h3><p>Le menu du Réveillon, en deux ou trois étapes, servi à table, en musique avec le chanteur guitariste Peter Cole.</p></li>
+      <li><span class="h">00h00</span><h3>Minuit face à la mer</h3><p>Truffes au chocolat et vœux pour 2027, puis la soirée se poursuit avec DJ Aziz.</p></li>
     </ol>
   </div>
 </section>

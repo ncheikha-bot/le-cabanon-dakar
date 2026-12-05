@@ -31,56 +31,12 @@
      "allergens": [
       "poisson"
      ],
-     "description": "Dés de badèche crue marinés façon ceviche, servis dans leur marinade et garnis d'oignon émincé et de jeunes pousses. Une petite assiette fraîche à partager.",
-     "happyHour": null,
-     "id": "m6fca4858c0dd6997df1dc70f",
-     "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/d3458e15-d53f-440c-9ac0-e0bcae476053.jpg",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Ceviche de Badèche",
-     "optionGroups": [
-      {
-       "maxSelect": 1,
-       "minSelect": 1,
-       "name": "MARINADES CRUES",
-       "options": [
-        {
-         "name": "Exotique",
-         "priceDelta": 0
-        },
-        {
-         "name": "THAI",
-         "priceDelta": 0
-        },
-        {
-         "name": "AGRUMES",
-         "priceDelta": 0
-        }
-       ],
-       "required": true
-      }
-     ],
-     "price": 9600,
-     "tags": [
-      "poisson",
-      "cru",
-      "frais",
-      "entrée",
-      "à partager"
-     ]
-    },
-    {
-     "allergens": [
-      "poisson"
-     ],
      "description": "Daurade crue taillée en dés et marinée façon ceviche, servie fraîche avec herbes et oignon rouge. Une petite assiette vive et légère pour ouvrir l'appétit.",
      "happyHour": null,
      "id": "m0104e20a5470c735e449deab",
      "imageSource": "UPLOAD",
      "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/7f462b3e-19b4-4cbd-a5e4-eaf0d25bfacb.jpg",
-     "isAvailable": true,
+     "isAvailable": false,
      "isChefSuggestion": false,
      "menuCourses": [],
      "name": "Ceviche de Daurade",
@@ -119,12 +75,56 @@
      "allergens": [
       "poisson"
      ],
+     "description": "Dés de badèche crue marinés façon ceviche, servis dans leur marinade et garnis d'oignon émincé et de jeunes pousses. Une petite assiette fraîche à partager.",
+     "happyHour": null,
+     "id": "m6fca4858c0dd6997df1dc70f",
+     "imageSource": "UPLOAD",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/d3458e15-d53f-440c-9ac0-e0bcae476053.jpg",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Ceviche de poisson",
+     "optionGroups": [
+      {
+       "maxSelect": 1,
+       "minSelect": 1,
+       "name": "MARINADES CRUES",
+       "options": [
+        {
+         "name": "Exotique",
+         "priceDelta": 0
+        },
+        {
+         "name": "THAI",
+         "priceDelta": 0
+        },
+        {
+         "name": "AGRUMES",
+         "priceDelta": 0
+        }
+       ],
+       "required": true
+      }
+     ],
+     "price": 9600,
+     "tags": [
+      "poisson",
+      "cru",
+      "frais",
+      "entrée",
+      "à partager"
+     ]
+    },
+    {
+     "allergens": [
+      "poisson"
+     ],
      "description": "Dés de thon cru marinés façon ceviche, relevés d'oignon rouge, de piment et de coriandre fraîche, avec des cubes de mangue pour une touche sucrée.",
      "happyHour": null,
      "id": "m64ca2949129e33c4106c4b10",
      "imageSource": "AI_ENHANCED",
      "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/1cab8e3f-6aed-4afb-bbc4-497b85684691.webp",
-     "isAvailable": true,
+     "isAvailable": false,
      "isChefSuggestion": false,
      "menuCourses": [],
      "name": "Ceviche de Thon",
@@ -844,6 +844,38 @@
         },
         {
          "name": "SALADE",
+         "priceDelta": 0
+        }
+       ],
+       "required": true
+      },
+      {
+       "maxSelect": 1,
+       "minSelect": 1,
+       "name": "SAUCES",
+       "options": [
+        {
+         "name": "SAUCE CHIMICHURI",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE VIERGE",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE BEARNAISE",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE CHAMPIGNONS",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE POIVRE",
+         "priceDelta": 0
+        },
+        {
+         "name": "SAUCE AGRUMES",
          "priceDelta": 0
         }
        ],
@@ -4259,7 +4291,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Ruinart",
+     "name": "Ruinart rosé",
      "optionGroups": [],
      "price": 210000,
      "tags": [
@@ -4762,8 +4794,10 @@
      ]
     },
     {
-     "allergens": [],
-     "description": "Paul - Domaine des Homs Bio 2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge bio du Domaine des Homs, cuvée Paul millésime 2019, AOP Minervois signée par le vigneron Jean-Marc de Crozals. Une bouteille languedocienne à partager à table.",
      "happyHour": null,
      "id": "mf71f1a99b891f12e02168969",
      "imageSource": "UPLOAD",
@@ -4774,11 +4808,19 @@
      "name": "Paul - Domaine des Homs Bio 2019",
      "optionGroups": [],
      "price": 49000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "bio",
+      "Minervois",
+      "Languedoc",
+      "2019"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château La Sauvageonne 2017/2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Grand Vin rouge du Château La Sauvageonne, signé Gérard Bertrand, issu des Terrasses du Larzac en Languedoc. Millésime 2017 ou 2019 selon disponibilité.",
      "happyHour": null,
      "id": "m97ad4c23dfa060603775fbd4",
      "imageSource": "UPLOAD",
@@ -4789,7 +4831,13 @@
      "name": "Château La Sauvageonne 2017/2019",
      "optionGroups": [],
      "price": 74000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Languedoc",
+      "Terrasses du Larzac",
+      "Gérard Bertrand",
+      "Grand Vin"
+     ]
     },
     {
      "allergens": [],
@@ -4807,8 +4855,10 @@
      "tags": []
     },
     {
-     "allergens": [],
-     "description": "Chinon\"Clos des Marronniers\" - Domaine du Roncée",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Chinon rouge du Domaine du Roncée, cuvée Clos des Marronniers 2020, issu du Val de Loire. Une bouteille à partager pour accompagner viandes et plats mijotés.",
      "happyHour": null,
      "id": "m960dd2777fbf905fe9b5e0d0",
      "imageSource": "UPLOAD",
@@ -4819,11 +4869,19 @@
      "name": "Chinon\"Clos des Marronniers\" - Domaine du Roncée",
      "optionGroups": [],
      "price": 39500,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Chinon",
+      "Val de Loire",
+      "bouteille",
+      "2020"
+     ]
     },
     {
-     "allergens": [],
-     "description": "St-Nicolas de Bougueil\"La Gardiére\" Domaine Mabileau",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Saint-Nicolas-de-Bourgueil AOC « La Gardière », millésime 2014, signé Jacques & Vincent Mabileau et mis en bouteille au domaine. Un rouge de Loire à partager à table.",
      "happyHour": null,
      "id": "mbdbfe432275c1a1978f5cf36",
      "imageSource": "AI_ENHANCED",
@@ -4834,11 +4892,19 @@
      "name": "St-Nicolas de Bougueil\"La Gardiére\" Domaine Mabileau",
      "optionGroups": [],
      "price": 34800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Loire",
+      "AOC",
+      "bouteille",
+      "2014"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Saumur-Champigny\"Les Tuffes\"-Domaine des Sanzay",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Saumur-Champigny rouge du Domaine des Sanzay, cuvée « Les Tuffes », issu du Val de Loire. À servir avec vos viandes, grillades ou fromages.",
      "happyHour": null,
      "id": "m3e488e9aff7612049b85cbe3",
      "imageSource": "UPLOAD",
@@ -4849,11 +4915,18 @@
      "name": "Saumur-Champigny\"Les Tuffes\"-Domaine des Sanzay",
      "optionGroups": [],
      "price": 34800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Loire",
+      "Saumur-Champigny",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Menetou-Salon - Domaine de l'Ermitage 2020/23",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Pinot Noir de Menetou-Salon, dans la Vallée de la Loire, signé Domaine de l'Ermitage. Un rouge du Centre-Loire à partager à table, millésimes 2020 à 2023.",
      "happyHour": null,
      "id": "mea680f79ddf4bfe2fab67cfa",
      "imageSource": "AI_GENERATED",
@@ -4864,11 +4937,19 @@
      "name": "Menetou-Salon - Domaine de l'Ermitage 2020/23",
      "optionGroups": [],
      "price": 48800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Pinot Noir",
+      "Loire",
+      "Menetou-Salon",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Sancerre\"Les Demoiselles\" 2018/19",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Sancerre rouge « Les Demoiselles », millésimes 2018/19, issu de la Loire. Une bouteille à partager, pour accompagner votre repas.",
      "happyHour": null,
      "id": "m3fcd9a84e63a7064ec5a3ec3",
      "imageSource": "AI_GENERATED",
@@ -4879,11 +4960,19 @@
      "name": "Sancerre\"Les Demoiselles\" 2018/19",
      "optionGroups": [],
      "price": 54900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Sancerre",
+      "Loire",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Côtes du Rhône Villages - Plan de Dieu",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Côtes du Rhône Villages Plan de Dieu « Saint-Mapalis » signé Gabriel Meffre, un rouge de la vallée du Rhône à partager autour d'un bon repas.",
      "happyHour": null,
      "id": "mda2d7d7e1609a5159bb31744",
      "imageSource": "UPLOAD",
@@ -4894,11 +4983,18 @@
      "name": "Côtes du Rhône Villages - Plan de Dieu",
      "optionGroups": [],
      "price": 32500,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "vallée du Rhône",
+      "AOP",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Côtes du Rhône\"Vieilles Vignes\"- Domaine de Saint-Privat",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Côtes du Rhône rouge AOP 2020 issu de vieilles vignes, signé Domaine Saint-Privat (Vignerons de l'Enclave), exploitation certifiée Haute Valeur Environnementale.",
      "happyHour": null,
      "id": "m0406bd9a1a65fcde9619d905",
      "imageSource": "UPLOAD",
@@ -4909,11 +5005,19 @@
      "name": "Côtes du Rhône\"Vieilles Vignes\"- Domaine de Saint-Privat",
      "optionGroups": [],
      "price": 27800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Côtes du Rhône",
+      "AOP",
+      "vieilles vignes",
+      "HVE"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Côtes du Rhône\"Nature\" - Vin Biologique-Famille Perrin",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Côtes du Rhône rouge « Nature » de la Famille Perrin, issu de l'agriculture biologique et mis en bouteille à Orange. Un vin de la vallée du Rhône à partager à table.",
      "happyHour": null,
      "id": "m30e6083ba8e644d1cb031822",
      "imageSource": "UPLOAD",
@@ -4924,11 +5028,19 @@
      "name": "Côtes du Rhône\"Nature\" - Vin Biologique-Famille Perrin",
      "optionGroups": [],
      "price": 35800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "bio",
+      "Côtes du Rhône",
+      "Famille Perrin",
+      "France"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Côtes du Rhône - Chapoutier",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Côtes du Rhône rouge AOP signé M. Chapoutier, millésime 2020. Une bouteille de la vallée du Rhône à partager autour d'un repas.",
      "happyHour": null,
      "id": "m8095f9e112cbdafe0e0e25e2",
      "imageSource": "UPLOAD",
@@ -4939,11 +5051,19 @@
      "name": "Côtes du Rhône - Chapoutier",
      "optionGroups": [],
      "price": 36500,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Côtes du Rhône",
+      "AOP",
+      "vallée du Rhône",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Gigondas - Cuvée Prestige 2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Gigondas rouge de la Vallée du Rhône, millésime 2019, en Cuvée Prestige. Idéal pour accompagner viandes rouges, gibier ou fromages affinés.",
      "happyHour": null,
      "id": "mae7ad2d7daaac37797de2015",
      "imageSource": "UPLOAD",
@@ -4954,11 +5074,19 @@
      "name": "Gigondas - Cuvée Prestige 2019",
      "optionGroups": [],
      "price": 49800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Vallée du Rhône",
+      "Gigondas",
+      "2019",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Saint-Joseph \" Les Challeys\" - Delas 2023",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Saint-Joseph rouge de la maison Delas, cuvée Les Challeys millésime 2023, issu de la vallée du Rhône septentrionale. Une bouteille à partager autour d'une viande grillée ou d'un repas convivial.",
      "happyHour": null,
      "id": "m62357f6b4c378572e3134d87",
      "imageSource": "UPLOAD",
@@ -4969,11 +5097,19 @@
      "name": "Saint-Joseph \" Les Challeys\" - Delas 2023",
      "optionGroups": [],
      "price": 59800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Saint-Joseph",
+      "vallée du Rhône",
+      "Delas",
+      "2023"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Crozes-Hermitage\" Les Meysonniers\" - Chapoutier  2021/22",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Crozes-Hermitage rouge « Les Meysonniers » de la maison M. Chapoutier, millésime 2021/22. Un vin de la Vallée du Rhône septentrionale, à partager autour d'une viande ou d'un plat mijoté.",
      "happyHour": null,
      "id": "m88cf4745818b6976edd7db3a",
      "imageSource": "UPLOAD",
@@ -4984,11 +5120,19 @@
      "name": "Crozes-Hermitage\" Les Meysonniers\" - Chapoutier  2021/22",
      "optionGroups": [],
      "price": 58800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Vallée du Rhône",
+      "Crozes-Hermitage",
+      "Chapoutier",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chateauneuf du Pape\"Château Mont-Redon\" - Abeille Fabre 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Châteauneuf-du-Pape rouge du Château Mont-Redon, famille Abeille-Fabre, millésime 2018, mis en bouteille au château. Un vin de la vallée du Rhône pour accompagner vos viandes et plats en sauce.",
      "happyHour": null,
      "id": "m4aab47e909a1603411826861",
      "imageSource": "UPLOAD",
@@ -4999,7 +5143,13 @@
      "name": "Chateauneuf du Pape\"Château Mont-Redon\" - Abeille Fabre 2018",
      "optionGroups": [],
      "price": 94700,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Châteauneuf-du-Pape",
+      "vallée du Rhône",
+      "millésime 2018",
+      "AOC"
+     ]
     },
     {
      "allergens": [],
@@ -5017,8 +5167,10 @@
      "tags": []
     },
     {
-     "allergens": [],
-     "description": "Châteaunneuf du Pape\" Les Chorégies\" - Clos de l'Oratoire 2015",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Châteauneuf-du-Pape « Les Chorégies » du Clos de l'Oratoire, millésime 2015. Un vin rouge de la vallée du Rhône méridionale, servi en bouteille, à partager autour d'un repas.",
      "happyHour": null,
      "id": "md3c42455c0c746b6d1c7d8c2",
      "imageSource": "AI_GENERATED",
@@ -5029,11 +5181,19 @@
      "name": "Châteaunneuf du Pape\" Les Chorégies\" - Clos de l'Oratoire 2015",
      "optionGroups": [],
      "price": 243000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Châteauneuf-du-Pape",
+      "vallée du Rhône",
+      "millésime 2015",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Hautes-Côtes-de-Nuits - Domaine des Fournaches 2020/22",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Bourgogne rouge de l'appellation Hautes-Côtes-de-Nuits, signé Domaine des Fournaches (Cave des Hautes Côtes). Une bouteille à partager pour accompagner votre repas.",
      "happyHour": null,
      "id": "ma44ac626b150516662d477d5",
      "imageSource": "AI_ENHANCED",
@@ -5044,11 +5204,19 @@
      "name": "Hautes-Côtes-de-Nuits - Domaine des Fournaches 2020/22",
      "optionGroups": [],
      "price": 54900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bourgogne",
+      "Hautes-Côtes-de-Nuits",
+      "bouteille",
+      "contient de l'alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bourgogne - Valentin Vognot - Pinot Noir 2022",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Bourgogne rouge du domaine Valentin Vognot, 100 % pinot noir, millésime 2022. Une bouteille à partager pour accompagner viandes rouges, volailles ou fromages.",
      "happyHour": null,
      "id": "m575e79c3ffbc92281744e1be",
      "imageSource": "UPLOAD",
@@ -5059,11 +5227,19 @@
      "name": "Bourgogne - Valentin Vognot - Pinot Noir 2022",
      "optionGroups": [],
      "price": 37800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "bourgogne",
+      "pinot noir",
+      "2022",
+      "france"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bourgogne - Epineul - Domaine Dampt Fréres - Pinot Noir 2022",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Bourgogne Épineuil 2022 du Domaine Dampt Frères, 100 % pinot noir, issu du nord de la Bourgogne. Une bouteille de rouge à partager à table.",
      "happyHour": null,
      "id": "ma68dfe7b37967f671bd700ac",
      "imageSource": "UPLOAD",
@@ -5074,11 +5250,19 @@
      "name": "Bourgogne - Epineul - Domaine Dampt Fréres - Pinot Noir 2022",
      "optionGroups": [],
      "price": 49800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "pinot noir",
+      "Bourgogne",
+      "millésime 2022",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Mâcon - Terres Secrétes Réserve Vigneron",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Mâcon rouge de la cave Terres Secrètes, cuvée Réserve Vigneron : un vin de Bourgogne du Sud à partager à table, servi en bouteille.",
      "happyHour": null,
      "id": "md9e55b4b0cd7ec7863824330",
      "imageSource": "AI_GENERATED",
@@ -5089,11 +5273,18 @@
      "name": "Mâcon - Terres Secrétes Réserve Vigneron",
      "optionGroups": [],
      "price": 35800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bourgogne",
+      "Mâcon",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chorey Lés Beaunes - Nuiton Beaunoy 2018/19",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chorey-lès-Beaune AOC de la maison Nuiton-Beaunoy, vignerons de Côte d'Or. Un rouge de Bourgogne, millésime 2018/19, à servir avec vos viandes et fromages.",
      "happyHour": null,
      "id": "m259392a1374fc10cd3e3f1c4",
      "imageSource": "UPLOAD",
@@ -5104,11 +5295,18 @@
      "name": "Chorey Lés Beaunes - Nuiton Beaunoy 2018/19",
      "optionGroups": [],
      "price": 56800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bourgogne",
+      "AOC",
+      "Côte d'Or"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Marsannay - Château de Marssanay 2017",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rouge de Bourgogne AOC Marsannay, millésime 2017, mis en bouteille au Château de Marsannay. Une bouteille à partager autour d'un repas.",
      "happyHour": null,
      "id": "m79f3b931f072cbcca6e5a54b",
      "imageSource": "AI_ENHANCED",
@@ -5119,11 +5317,19 @@
      "name": "Marsannay - Château de Marssanay 2017",
      "optionGroups": [],
      "price": 82800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bourgogne",
+      "Marsannay",
+      "2017",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Maranges 1er Cru\"Clos des Loyéres\" - Dom. Y . Girardin & Fils 2023",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Maranges 1er Cru « Clos des Loyères » 2023 du Domaine Y. Girardin & Fils, un rouge de Bourgogne issu d'un climat classé en Premier Cru, au sud de la Côte de Beaune.",
      "happyHour": null,
      "id": "macc058d5eb6deb1c3952e14b",
      "imageSource": "AI_ENHANCED",
@@ -5134,11 +5340,18 @@
      "name": "Maranges 1er Cru\"Clos des Loyéres\" - Dom. Y . Girardin & Fils 2023",
      "optionGroups": [],
      "price": 79800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "bourgogne",
+      "premier cru",
+      "millésime 2023"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pommard\" Cuvée Tradition\" - Dom. Y . Giradin et Fils 2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Pommard « Cuvée Tradition » 2019 du Domaine Y. Girardin et Fils, un rouge de Bourgogne issu du millésime 2019, servi en bouteille pour accompagner vos viandes et plats en sauce.",
      "happyHour": null,
      "id": "m9c6cd4d6db6c1d9bf2def8a7",
      "imageSource": "UPLOAD",
@@ -5149,11 +5362,19 @@
      "name": "Pommard\" Cuvée Tradition\" - Dom. Y . Giradin et Fils 2019",
      "optionGroups": [],
      "price": 129000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bourgogne",
+      "Pommard",
+      "millésime 2019",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Nuits-St-Georges - Aegerter Jean Luc & Paul 2017",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Nuits-Saint-Georges 2017 de la maison Aegerter Jean-Luc & Paul, cuvée Réserve Personnelle. Un rouge de Bourgogne en appellation contrôlée, bouteille de 75 cl.",
      "happyHour": null,
      "id": "m211d28537ce5b1fab683a1f1",
      "imageSource": "AI_ENHANCED",
@@ -5164,11 +5385,19 @@
      "name": "Nuits-St-Georges - Aegerter Jean Luc & Paul 2017",
      "optionGroups": [],
      "price": 168700,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bourgogne",
+      "Nuits-Saint-Georges",
+      "millésime 2017",
+      "75 cl"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Haut-Bessac 2022",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Château Haut-Bessac, millésime 2022 : un vin rouge servi en bouteille, à partager à table pour accompagner viandes et plats mijotés.",
      "happyHour": null,
      "id": "m11a7fd70b521b4d99ed755e8",
      "imageSource": "AI_GENERATED",
@@ -5179,11 +5408,18 @@
      "name": "Château Haut-Bessac 2022",
      "optionGroups": [],
      "price": 34800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "millésime 2022",
+      "bouteille",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Maucaillou 2017",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge de Bordeaux, appellation Moulis-en-Médoc, millésime 2017. Mis en bouteille au château, idéal pour accompagner viandes rouges et plats mijotés.",
      "happyHour": null,
      "id": "mb5642ce283dca10280eaf5f8",
      "imageSource": "UPLOAD",
@@ -5194,11 +5430,19 @@
      "name": "Château Maucaillou 2017",
      "optionGroups": [],
      "price": 79000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Moulis",
+      "Médoc",
+      "2017"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Les Artigues 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Pauillac rouge millésime 2018, Château Les Artigues, pour accompagner viandes rouges et plats en sauce. Bouteille à partager à table.",
      "happyHour": null,
      "id": "mac559b4a7a1003961c621007",
      "imageSource": "UPLOAD",
@@ -5209,11 +5453,19 @@
      "name": "Château Les Artigues 2018",
      "optionGroups": [],
      "price": 36900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Pauillac",
+      "Bordeaux",
+      "2018",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château d'Arcins - Cru Bourgeois 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rouge du Haut-Médoc classé Cru Bourgeois, millésime 2018, mis en bouteille au château. Idéal pour accompagner viandes rouges et grillades.",
      "happyHour": null,
      "id": "mdacae820c61983f888c0a98d",
      "imageSource": "UPLOAD",
@@ -5224,11 +5476,19 @@
      "name": "Château d'Arcins - Cru Bourgeois 2018",
      "optionGroups": [],
      "price": 53900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Haut-Médoc",
+      "Cru Bourgeois",
+      "2018"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Les Hauts de Smith - 2nd vin du Ch. Smith Ht-Lafitte 2015",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Second vin du Château Smith Haut-Lafitte, ce rouge de Pessac-Léognan millésime 2015 offre l'expression d'un grand terroir de Graves. Une bouteille idéale pour accompagner viandes rouges et repas de fête.",
      "happyHour": null,
      "id": "md7b31795968037b7b41df964",
      "imageSource": "AI_ENHANCED",
@@ -5239,11 +5499,19 @@
      "name": "Les Hauts de Smith - 2nd vin du Ch. Smith Ht-Lafitte 2015",
      "optionGroups": [],
      "price": 93600,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Pessac-Léognan",
+      "millésime 2015",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Calon Ségur 2014",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Grand Cru Classé de Saint-Estèphe, reconnaissable à son étiquette au cœur. Un rouge de Bordeaux millésime 2014, à partager autour d'une viande rouge ou d'un plateau de fromages.",
      "happyHour": null,
      "id": "mf9edeee1ca1face1f97decb1",
      "imageSource": "UPLOAD",
@@ -5254,11 +5522,19 @@
      "name": "Château Calon Ségur 2014",
      "optionGroups": [],
      "price": 345000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Saint-Estèphe",
+      "Grand Cru Classé",
+      "millésime 2014"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Haut-Vignoble-Seguin 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rouge de Saint-Estèphe millésime 2018, signé Héritiers Castéja et mis en bouteille au château. Une bouteille de Bordeaux à partager autour d'une viande grillée ou d'un repas entre amis.",
      "happyHour": null,
      "id": "m86f2a054397f5083173293e7",
      "imageSource": "UPLOAD",
@@ -5269,11 +5545,19 @@
      "name": "Château Haut-Vignoble-Seguin 2018",
      "optionGroups": [],
      "price": 62800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Saint-Estèphe",
+      "2018",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Ormez de Pez 2014",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Château Ormes de Pez 2014, vin rouge de Saint-Estèphe classé Cru Bourgeois Exceptionnel. Un millésime bordelais à partager autour d'une viande rouge ou d'un plateau de fromages.",
      "happyHour": null,
      "id": "m299b9b432db98b059eb6248f",
      "imageSource": "UPLOAD",
@@ -5284,11 +5568,19 @@
      "name": "Château Ormez de Pez 2014",
      "optionGroups": [],
      "price": 139000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Saint-Estèphe",
+      "2014",
+      "Cru Bourgeois"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chateau Teyssier 2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Saint-Émilion Grand Cru signé JCP Maltus, millésime 2019. Un vin rouge de Bordeaux rive droite, à partager autour d'une viande rouge ou d'un plat mijoté.",
      "happyHour": null,
      "id": "m54f18c7ad95791ddc997c711",
      "imageSource": "UPLOAD",
@@ -5299,11 +5591,19 @@
      "name": "Chateau Teyssier 2019",
      "optionGroups": [],
      "price": 44800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Saint-Émilion Grand Cru",
+      "2019",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Milon - Grand Cru 2020",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Saint-Émilion Grand Cru du millésime 2020, mis en bouteille au château par les Domaines Bouyer. Un rouge de Bordeaux à partager autour d'une viande ou d'un fromage.",
      "happyHour": null,
      "id": "m691705e36014c6d94ea969b1",
      "imageSource": "UPLOAD",
@@ -5314,11 +5614,19 @@
      "name": "Château Milon - Grand Cru 2020",
      "optionGroups": [],
      "price": 54600,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Saint-Émilion",
+      "Grand Cru",
+      "2020"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Beau-Séjour Bécot - 1er Grand Cru Classé 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Château Beau-Séjour Bécot 2018, Premier Grand Cru Classé de Saint-Émilion. Un grand vin rouge de Bordeaux à partager pour une occasion d'exception.",
      "happyHour": null,
      "id": "m66849b5400cd96766a3834d4",
      "imageSource": "UPLOAD",
@@ -5329,11 +5637,19 @@
      "name": "Château Beau-Séjour Bécot - 1er Grand Cru Classé 2018",
      "optionGroups": [],
      "price": 269000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Saint-Émilion",
+      "Grand Cru",
+      "2018"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Angelus - 1er Grand Cru Classé 2002",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Château Angelus 2002, Premier Grand Cru Classé de Saint-Émilion. Un vin rouge de Bordeaux mis en bouteille au château, avec plus de vingt ans de garde, à déguster pour une grande occasion.",
      "happyHour": null,
      "id": "m494d17c446b36dd5f95c37f0",
      "imageSource": "UPLOAD",
@@ -5344,11 +5660,19 @@
      "name": "Château Angelus - 1er Grand Cru Classé 2002",
      "optionGroups": [],
      "price": 1692000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Saint-Émilion",
+      "Grand Cru Classé",
+      "millésime 2002"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Duhart-Millon - 4éme Cru Classé 2015",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Pauillac 4e Grand Cru Classé 2015 des Domaines Barons de Rothschild (Lafite), mis en bouteille au château. Un rouge de garde structuré, idéal avec viandes rouges et grillades.",
      "happyHour": null,
      "id": "m6c963de6c83e19f770d09511",
      "imageSource": "UPLOAD",
@@ -5359,11 +5683,19 @@
      "name": "Château Duhart-Millon - 4éme Cru Classé 2015",
      "optionGroups": [],
      "price": 299000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Pauillac",
+      "Grand Cru Classé",
+      "millésime 2015"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Prieuré-Lichine - Grand Cru ( 1855) 2017",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Margaux Grand Cru Classé en 1855, millésime 2017, mis en bouteille au château. Un vin rouge de Bordeaux à partager autour d'une belle table.",
      "happyHour": null,
      "id": "m8f5871eb419052aac3103fa5",
      "imageSource": "UPLOAD",
@@ -5374,11 +5706,19 @@
      "name": "Château Prieuré-Lichine - Grand Cru ( 1855) 2017",
      "optionGroups": [],
      "price": 155000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Margaux",
+      "Grand Cru Classé",
+      "2017"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Pontac-Lynch 2014",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rouge de l'appellation Margaux signé Château Pontac-Lynch, Cru Bourgeois du Bordelais, millésime 2014. Mis en bouteille au château, idéal pour accompagner vos viandes.",
      "happyHour": null,
      "id": "m161bb0f6023e4441288da8f3",
      "imageSource": "UPLOAD",
@@ -5389,11 +5729,19 @@
      "name": "Château Pontac-Lynch 2014",
      "optionGroups": [],
      "price": 89000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Margaux",
+      "Cru Bourgeois",
+      "2014"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Labérgoce 2015",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Château Labégorce 2015, vin rouge de l'appellation Margaux à Bordeaux. Un millésime à déguster à table, à partager autour d'une viande ou d'un fromage.",
      "happyHour": null,
      "id": "mbd4488bd785cc89217a8e475",
      "imageSource": "UPLOAD",
@@ -5404,11 +5752,19 @@
      "name": "Château Labérgoce 2015",
      "optionGroups": [],
      "price": 119000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Margaux",
+      "2015",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pavillon Rouge - 2nd vin du Château Margaux 2010",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Pavillon Rouge, second vin du Château Margaux, millésime 2010. Un rouge de Margaux issu d'une grande année bordelaise, à servir pour les belles occasions.",
      "happyHour": null,
      "id": "mca983548259da9926a081bb6",
      "imageSource": "UPLOAD",
@@ -5419,11 +5775,19 @@
      "name": "Pavillon Rouge - 2nd vin du Château Margaux 2010",
      "optionGroups": [],
      "price": 790000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "Margaux",
+      "millésime 2010",
+      "grand vin"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Château Piérrefitte - La Valellé 2015",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un vin rouge de Bordeaux du Château Pierrefitte, cuvée La Valellé, millésime 2015. Une bouteille à partager pour accompagner vos viandes et vos plats mijotés.",
      "happyHour": null,
      "id": "m82ca90b44dadb6b1f3bbbc70",
      "imageSource": "AI_GENERATED",
@@ -5434,11 +5798,19 @@
      "name": "Château Piérrefitte - La Valellé 2015",
      "optionGroups": [],
      "price": 58000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Bordeaux",
+      "2015",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Brouilly - André Vonnier",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Brouilly signé André Vonnier, cru du Beaujolais issu du gamay : un rouge fruité et souple, à partager autour d'une viande grillée ou d'une planche de charcuterie.",
      "happyHour": null,
      "id": "m3b4905b4e79ca6fa8f0ec62e",
      "imageSource": "UPLOAD",
@@ -5449,11 +5821,19 @@
      "name": "Brouilly - André Vonnier",
      "optionGroups": [],
      "price": 34800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Beaujolais",
+      "Brouilly",
+      "gamay",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Arano Crianza - Ribera del Duero",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge espagnol Heredad Arano Crianza, issu de l'appellation Ribera del Duero (Moradillo de Roa). Un rouge élevé en fût, idéal pour accompagner viandes grillées et plats mijotés.",
      "happyHour": null,
      "id": "m54d3cf9a4afd5654fb4d4ca9",
      "imageSource": "UPLOAD",
@@ -5464,11 +5844,18 @@
      "name": "Arano Crianza - Ribera del Duero",
      "optionGroups": [],
      "price": 36800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Espagne",
+      "Ribera del Duero",
+      "Crianza"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Marqués de Riscal\"Reserva\" - Rioja 2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rouge espagnol de la Rioja, millésime 2019, élevé en Reserva par la maison Marqués de Riscal. Une bouteille reconnaissable à son filet doré, idéale pour accompagner viandes et plats mijotés.",
      "happyHour": null,
      "id": "m7a8e7deaf51282f0860f4fb7",
      "imageSource": "AI_ENHANCED",
@@ -5479,11 +5866,19 @@
      "name": "Marqués de Riscal\"Reserva\" - Rioja 2019",
      "optionGroups": [],
      "price": 49900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Rioja",
+      "Espagne",
+      "Reserva",
+      "2019"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Aguaribay - Malbec 2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Malbec argentin millésime 2019 signé Compagnie Bénédictine Baron Edmond de Rothschild, présenté en bouteille. Un vin rouge à servir avec vos viandes grillées.",
      "happyHour": null,
      "id": "m8928b95ef758fd27f8b36794",
      "imageSource": "UPLOAD",
@@ -5494,11 +5889,19 @@
      "name": "Aguaribay - Malbec 2019",
      "optionGroups": [],
      "price": 46800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "malbec",
+      "argentine",
+      "2019",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Terre Degli Eremi - Montepulciano d'Abruzzo",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Montepulciano d'Abruzzo DOC, vin rouge italien des Abruzzes, à partager autour d'un repas. Une bouteille Terre degli Eremi pour accompagner vos plats.",
      "happyHour": null,
      "id": "m8daa5eb7be3bfed923f371ce",
      "imageSource": "AI_ENHANCED",
@@ -5509,11 +5912,19 @@
      "name": "Terre Degli Eremi - Montepulciano d'Abruzzo",
      "optionGroups": [],
      "price": 29800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Italie",
+      "Abruzzes",
+      "DOC",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "I Muri Puglia Primitivo - Vigneti del Salento",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge des Pouilles issu du cépage Primitivo, signé Vigneti del Salento. Une bouteille IGP Puglia du sud de l'Italie, à partager autour d'un repas.",
      "happyHour": null,
      "id": "m0cd9050dfba19f7b8dfe468b",
      "imageSource": "UPLOAD",
@@ -5524,11 +5935,19 @@
      "name": "I Muri Puglia Primitivo - Vigneti del Salento",
      "optionGroups": [],
      "price": 35800,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Italie",
+      "Primitivo",
+      "Pouilles",
+      "IGP"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Gran Passione Rosso-Veneto",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un vin rouge italien de la région de Vénétie, présenté dans une bouteille au blason en relief et à l'étiquette ornée. Une bouteille à partager autour d'un bon repas.",
      "happyHour": null,
      "id": "m3020f6e1b3dd7c2d8d26301b",
      "imageSource": "UPLOAD",
@@ -5539,11 +5958,18 @@
      "name": "Gran Passione Rosso-Veneto",
      "optionGroups": [],
      "price": 37400,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Italie",
+      "Vénétie",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Nero d'Avolo\" Terre di Zigara\" - Sicile",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Nero d'Avola « Terre di Zagara », vin rouge de Sicile en DOC Sicilia. Une bouteille de cépage sicilien emblématique, à partager autour d'un repas.",
      "happyHour": null,
      "id": "m5e480af69d932b4db52c52fe",
      "imageSource": "UPLOAD",
@@ -5554,11 +5980,19 @@
      "name": "Nero d'Avolo\" Terre di Zigara\" - Sicile",
      "optionGroups": [],
      "price": 32900,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Sicile",
+      "Italie",
+      "Nero d'Avola",
+      "DOC"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Valpolicella Ripasso Superiore - Bottega - Veneto 2016",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rouge de Vénétie élaboré selon la méthode Ripasso : une seconde macération sur les marcs d'Amarone lui donne un vin souple et corsé. Millésime 2016, signé Bottega.",
      "happyHour": null,
      "id": "m8ef95f96b3b2d4ed02761832",
      "imageSource": "UPLOAD",
@@ -5569,11 +6003,19 @@
      "name": "Valpolicella Ripasso Superiore - Bottega - Veneto 2016",
      "optionGroups": [],
      "price": 54000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Italie",
+      "Vénétie",
+      "Ripasso",
+      "2016"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Villa Antinori - Toscane",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge de Toscane IGT signé Marchesi Antinori, millésime 2023. Une bouteille italienne de caractère pour accompagner viandes grillées, pâtes et fromages.",
      "happyHour": null,
      "id": "m43aa87d154ee3a63eec88f8f",
      "imageSource": "UPLOAD",
@@ -5584,11 +6026,19 @@
      "name": "Villa Antinori - Toscane",
      "optionGroups": [],
      "price": 59000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Italie",
+      "Toscane",
+      "IGT",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chianti Classico",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chianti Classico DOCG du domaine Rocca di Castagnoli, maison toscane fondée en 1730. Un rouge italien à partager autour d'un repas, servi en bouteille.",
      "happyHour": null,
      "id": "maabb81966b272108a1e69974",
      "imageSource": "UPLOAD",
@@ -5599,11 +6049,19 @@
      "name": "Chianti Classico",
      "optionGroups": [],
      "price": 38000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Italie",
+      "Toscane",
+      "DOCG",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Lyrarakis''Oak Aged'' 2005",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un vin rouge sec de Crète signé Lyrarakis, assemblage Cabernet-Merlot élevé en fût de chêne. Bouteille de 75 cl, 13 % vol., à partager autour d'une viande grillée.",
      "happyHour": null,
      "id": "mbddd6036048a492f99111215",
      "imageSource": "AI_ENHANCED",
@@ -5614,11 +6072,19 @@
      "name": "Lyrarakis''Oak Aged'' 2005",
      "optionGroups": [],
      "price": 78000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Grèce",
+      "Crète",
+      "élevé en fût",
+      "bouteille 75 cl"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Ksara - Réserve du Couvent 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin rouge libanais de la Vallée de la Bekaa, mis en bouteille au Château Ksara. Millésime 2018, 13 % vol., bouteille de 75 cl à partager à table.",
      "happyHour": null,
      "id": "mf4acf07ee6afdbfa83389ba2",
      "imageSource": "AI_ENHANCED",
@@ -5629,11 +6095,19 @@
      "name": "Ksara - Réserve du Couvent 2018",
      "optionGroups": [],
      "price": 44000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Liban",
+      "Bekaa",
+      "bouteille 75 cl",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chateau Kefraya\" Comte de M\" 2008",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Comte de M 2008, le grand vin rouge du Château Kefraya, élevé dans la vallée de la Bekaa au Liban. Un millésime mûri en bouteille, à servir pour un repas d'exception.",
      "happyHour": null,
      "id": "meacbc5b021ee5586b2ab5ccb",
      "imageSource": "UPLOAD",
@@ -5644,11 +6118,19 @@
      "name": "Chateau Kefraya\" Comte de M\" 2008",
      "optionGroups": [],
      "price": 140000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Liban",
+      "Vallée de la Bekaa",
+      "millésime 2008",
+      "grand vin"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chateau Kefraya\" Comte de M\" 2008 Magnum",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Comte de M 2008 du Château Kefraya, grand vin rouge de la vallée de la Bekaa au Liban, servi en magnum 1,5 L. Un millésime à partager autour d'une belle table.",
      "happyHour": null,
      "id": "md4fd16954cb16e4d28af73d3",
      "imageSource": "UPLOAD",
@@ -5659,7 +6141,13 @@
      "name": "Chateau Kefraya\" Comte de M\" 2008 Magnum",
      "optionGroups": [],
      "price": 235000,
-     "tags": []
+     "tags": [
+      "vin rouge",
+      "Liban",
+      "Bekaa",
+      "magnum",
+      "millésime 2008"
+     ]
     }
    ],
    "name": "Vins Rouges"
@@ -5669,8 +6157,10 @@
    "id": "cmx1vw2fa00qqpawi0bp6zyjv",
    "items": [
     {
-     "allergens": [],
-     "description": "Côtes du Tarn\nRobe Or-vert. Nez rappelant la pomme. Bouche fruitée.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Assemblage Sauvignon et Mauzac des Côtes du Tarn, à la robe or-vert. Un nez de pomme et une bouche fruitée, pour accompagner vos plats ou se partager à l'apéritif.",
      "happyHour": null,
      "id": "m99944751b472f820c55760af",
      "imageSource": "AI_ENHANCED",
@@ -5681,11 +6171,19 @@
      "name": "Les Petits Clément\"Sauvignon - Mauzac\"",
      "optionGroups": [],
      "price": 23800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Côtes du Tarn",
+      "Sauvignon",
+      "Mauzac",
+      "fruité"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pays d'Oc\nBelle robe or jaune doré clair. Joli nez bien muscadé souligné de pêche, litchi, mangue et mandarine.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Muscat sec du Pays d'Oc à la robe or jaune clair. Nez muscaté gourmand, porté par des notes de pêche, litchi, mangue et mandarine. Mis en bouteille à la propriété.",
      "happyHour": null,
      "id": "mf901d4e62ed69b6cef3c4fc6",
      "imageSource": "UPLOAD",
@@ -5696,11 +6194,19 @@
      "name": "Terres Blanches \"Muscat sec\"",
      "optionGroups": [],
      "price": 24900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "muscat",
+      "sec",
+      "Pays d'Oc",
+      "aromatique"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pays d'Oc\nPourvu d'une robe or pâle, ce vin brillant et limpide semble pur.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Viognier Jean Dellac, IGP Pays d'Oc : un vin blanc à la robe or pâle, brillante et limpide, d'une belle pureté. Servi en bouteille, idéal à partager.",
      "happyHour": null,
      "id": "md81fe247035808bc54263cea",
      "imageSource": "AI_ENHANCED",
@@ -5711,11 +6217,18 @@
      "name": "Viognier-Jean Dellac",
      "optionGroups": [],
      "price": 23800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "viognier",
+      "Pays d'Oc",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pays d'Oc\nAu nez, on retrouve des arômes de pêches et abricots, de miel et de fruits exotiques.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chardonnay du Pays d'Oc signé Famille Cros-Pujol, au nez de pêche, d'abricot, de miel et de fruits exotiques. Une bouteille à partager.",
      "happyHour": null,
      "id": "mb50964b66e40e76ec0feac73",
      "imageSource": "UPLOAD",
@@ -5726,11 +6239,19 @@
      "name": "Le Coin de Paradis\"Chardonnay\"- Cros-Pujol",
      "optionGroups": [],
      "price": 28800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "chardonnay",
+      "Pays d'Oc",
+      "bouteille",
+      "fruité"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Côtes de Thongue - Languedoc\nRobe brillante aux reflets dorés. Fraîcheur et intensité, notes d'agrumes et de fruits secs.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chardonnay Coussan de J. Boyer, IGP Côtes de Thongue (Languedoc) : robe brillante aux reflets dorés, bouche fraîche et intense sur les agrumes et les fruits secs.",
      "happyHour": null,
      "id": "m884a159f9f52d39c20c0c693",
      "imageSource": "UPLOAD",
@@ -5741,11 +6262,19 @@
      "name": "Coussan\"Chardonnay\"-J Boyer",
      "optionGroups": [],
      "price": 35800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "chardonnay",
+      "Languedoc",
+      "Côtes de Thongue",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Grand Cru Classé de Graves\nFruits jaunes, poires, buis, pointe épicée miellée.",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Grand Cru Classé de Graves (Pessac-Léognan), millésime 2016 : un blanc aux arômes de fruits jaunes et de poire, relevé de notes de buis et d'une pointe épicée miellée.",
      "happyHour": null,
      "id": "m6989391dbc8cf7070b29cae1",
      "imageSource": "AI_GENERATED",
@@ -5756,11 +6285,19 @@
      "name": "Chateau Carbonnieux-2016",
      "optionGroups": [],
      "price": 125000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bordeaux",
+      "Pessac-Léognan",
+      "Grand Cru Classé",
+      "2016"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bourgogne\"Tonnerre Chevalier d'Eon\"-Domaine Dampt Fréres",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chardonnay de Bourgogne Tonnerre signé Domaine Dampt Frères, cuvée Chevalier d'Éon millésime 2023. Un vin blanc bourguignon à servir frais, idéal avec poissons et volailles.",
      "happyHour": null,
      "id": "m33068130e7ea7246f9361f4e",
      "imageSource": "UPLOAD",
@@ -5771,11 +6308,19 @@
      "name": "Bourgogne\"Tonnerre Chevalier d'Eon\"-Domaine Dampt Fréres",
      "optionGroups": [],
      "price": 38800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "bourgogne",
+      "chardonnay",
+      "bouteille",
+      "2023"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chablis Bréchain\"Vielles Vignes\"-Domaine Dampt Fréres 2019/2021",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chablis Vieilles Vignes du Domaine Dampt Frères, millésime 2019 ou 2021 selon disponibilité. Un vin blanc de Bourgogne issu de vieilles vignes, à servir frais.",
      "happyHour": null,
      "id": "m3bc167fab9f254fd52392ba2",
      "imageSource": "UPLOAD",
@@ -5786,11 +6331,19 @@
      "name": "Chablis Bréchain\"Vielles Vignes\"-Domaine Dampt Fréres 2019/2021",
      "optionGroups": [],
      "price": 57800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Chablis",
+      "Bourgogne",
+      "vieilles vignes",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Macon -Villages Terres Secrétes Réserve",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Mâcon-Villages de la cuvée Réserve, signé par les Vignerons des Terres Secrètes. Un vin blanc de Bourgogne du Mâconnais, à servir frais pour accompagner votre repas.",
      "happyHour": null,
      "id": "m071b1c711e6935ff054839c2",
      "imageSource": "AI_ENHANCED",
@@ -5801,11 +6354,18 @@
      "name": "Macon -Villages Terres Secrétes Réserve",
      "optionGroups": [],
      "price": 33800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Mâcon-Villages",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Macon\"Goutte que Goute\" Milly-Lamartine 2019/2022",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Mâcon Milly-Lamartine « Goutte que Goûte », vin blanc de Bourgogne en appellation d'origine protégée, millésimes 2019/2022. Une bouteille à partager à table.",
      "happyHour": null,
      "id": "m0b7fce430372f7c33a596351",
      "imageSource": "AI_ENHANCED",
@@ -5816,11 +6376,19 @@
      "name": "Macon\"Goutte que Goute\" Milly-Lamartine 2019/2022",
      "optionGroups": [],
      "price": 38800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Mâcon",
+      "AOP",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Macon-Lugny- Louis Jadot 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Mâcon-Lugny 2018 de la maison Louis Jadot, vin blanc de Bourgogne en appellation contrôlée. Une bouteille de 75 cl à partager autour de la table.",
      "happyHour": null,
      "id": "me5de80e9d8269c75a3900655",
      "imageSource": "UPLOAD",
@@ -5831,11 +6399,19 @@
      "name": "Macon-Lugny- Louis Jadot 2018",
      "optionGroups": [],
      "price": 49000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Louis Jadot",
+      "AOC",
+      "2018"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Rully - Louis Jadot 2019",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rully blanc de la maison Louis Jadot, millésime 2019, Appellation d'Origine Contrôlée de Bourgogne. Une bouteille 75 cl à partager à table.",
      "happyHour": null,
      "id": "m95697771c0639eefe2ff1933",
      "imageSource": "UPLOAD",
@@ -5846,11 +6422,19 @@
      "name": "Rully - Louis Jadot 2019",
      "optionGroups": [],
      "price": 69000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Louis Jadot",
+      "AOC Rully",
+      "2019"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pernand Vergeless\"Sous les Bois de Noël & Belles Filles\" 2018/2020",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Pernand-Vergelesses blanc « Sous le Bois de Noël et les Belles Filles », signé Les Parcellaires de Saulx, Bourgogne. Millésimes 2018/2020, une bouteille de parcelle à partager à table.",
      "happyHour": null,
      "id": "m1aeb116fd9d03a11cfeef862",
      "imageSource": "AI_ENHANCED",
@@ -5861,11 +6445,19 @@
      "name": "Pernand Vergeless\"Sous les Bois de Noël & Belles Filles\" 2018/2020",
      "optionGroups": [],
      "price": 84000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "bourgogne",
+      "pernand-vergelesses",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pernand Vergelesses - Domaine Laleure-Piot 2016",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Pernand-Vergelesses Premier Cru blanc du Domaine Laleure-Piot, millésime 2016. Un vin de Bourgogne issu d'un domaine familial, à servir frais.",
      "happyHour": null,
      "id": "m978ebcf93be42b62d0c5eae5",
      "imageSource": "UPLOAD",
@@ -5876,11 +6468,18 @@
      "name": "Pernand Vergelesses - Domaine Laleure-Piot 2016",
      "optionGroups": [],
      "price": 96000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Premier Cru",
+      "2016"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Corton-Charlemagne Grand Cru - Domaine Marguerite Carillon 2013",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Grand Cru blanc de Bourgogne signé Domaine Marguerite Carillon, millésime 2013. Une bouteille d'exception issue de la colline de Corton, à partager lors d'un repas raffiné.",
      "happyHour": null,
      "id": "me040d82ea1028c615e1985a0",
      "imageSource": "UPLOAD",
@@ -5891,11 +6490,19 @@
      "name": "Corton-Charlemagne Grand Cru - Domaine Marguerite Carillon 2013",
      "optionGroups": [],
      "price": 215000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Grand Cru",
+      "2013",
+      "AOP"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Meursault\" Bois de Blagny\" - Domaine Saint-Marc 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Meursault blanc du Domaine Saint-Marc, lieu-dit Bois de Blagny, millésime 2018. Un vin blanc de Bourgogne mis en bouteille au domaine, en bouteille de 75 cl, 13 % vol.",
      "happyHour": null,
      "id": "mc93ee32fb58f79b8c7c749cc",
      "imageSource": "AI_ENHANCED",
@@ -5906,11 +6513,19 @@
      "name": "Meursault\" Bois de Blagny\" - Domaine Saint-Marc 2018",
      "optionGroups": [],
      "price": 119900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Meursault",
+      "2018",
+      "bouteille 75 cl"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Meursault\"Charmes\" 1er Cru-Chateau de Meursault 2015",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Meursault-Charmes Premier Cru du Château de Meursault, millésime 2015, mis en bouteille au château. Un grand vin blanc de Bourgogne à partager autour d'une table.",
      "happyHour": null,
      "id": "m34810bd93c1fa87069a20a5a",
      "imageSource": "UPLOAD",
@@ -5921,11 +6536,19 @@
      "name": "Meursault\"Charmes\" 1er Cru-Chateau de Meursault 2015",
      "optionGroups": [],
      "price": 165000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Premier Cru",
+      "millésime 2015",
+      "Meursault"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chassagne Montrachet Les Champs de Morjot 2018",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chassagne-Montrachet blanc du Château de la Charrière, lieu-dit Les Champs de Morjot, millésime 2018. Un vin blanc de Bourgogne à servir frais pour accompagner vos plats.",
      "happyHour": null,
      "id": "m60117a13d64abf436eda979f",
      "imageSource": "UPLOAD",
@@ -5936,11 +6559,19 @@
      "name": "Chassagne Montrachet Les Champs de Morjot 2018",
      "optionGroups": [],
      "price": 129500,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Bourgogne",
+      "Chassagne-Montrachet",
+      "2018",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Sylvaner- Henri Weber",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Sylvaner d'Alsace AOC signé Henri Weber, un vin blanc sec en bouteille de 75 cl. Idéal pour accompagner poissons, fruits de mer ou un apéritif entre amis.",
      "happyHour": null,
      "id": "m07368d2448e8a8b9675d49ce",
      "imageSource": "AI_ENHANCED",
@@ -5951,11 +6582,19 @@
      "name": "Sylvaner- Henri Weber",
      "optionGroups": [],
      "price": 27500,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Alsace",
+      "Sylvaner",
+      "AOC",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Riesling - Henri Weber",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Riesling de la maison Henri Weber, vin d'Alsace AOP. Un blanc sec et vif, idéal pour accompagner poissons, fruits de mer ou cuisine épicée.",
      "happyHour": null,
      "id": "m4f81d6b652bbb0d17e5414a8",
      "imageSource": "AI_ENHANCED",
@@ -5966,11 +6605,19 @@
      "name": "Riesling - Henri Weber",
      "optionGroups": [],
      "price": 29500,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "alsace",
+      "riesling",
+      "aop",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Gewurztraminer - Henri Weber",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Gewurztraminer d'Alsace signé Henri Weber, en bouteille 75 cl. Un blanc aromatique typique du cépage, à servir frais.",
      "happyHour": null,
      "id": "m839b1a3f8497b181ef9a4c14",
      "imageSource": "UPLOAD",
@@ -5981,11 +6628,19 @@
      "name": "Gewurztraminer - Henri Weber",
      "optionGroups": [],
      "price": 35800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Alsace",
+      "Gewurztraminer",
+      "AOC",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Apremont - Le Vigneron Savoyard",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un vin blanc de Savoie, cru Apremont, signé Le Vigneron Savoyard. Une bouteille à partager, idéale pour accompagner vos plats.",
      "happyHour": null,
      "id": "m375d6c047bd4c8fea8c383ac",
      "imageSource": "UPLOAD",
@@ -5996,11 +6651,19 @@
      "name": "Apremont - Le Vigneron Savoyard",
      "optionGroups": [],
      "price": 28500,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Savoie",
+      "Apremont",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Laudun-Domaine Pélaquié",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Côtes du Rhône Villages Laudun blanc signé Domaine Pélaquié, servi en bouteille. À partager autour de la table pour accompagner votre repas.",
      "happyHour": null,
      "id": "mf0ffbeeb0dbd7e518aba9cb8",
      "imageSource": "AI_GENERATED",
@@ -6011,11 +6674,19 @@
      "name": "Laudun-Domaine Pélaquié",
      "optionGroups": [],
      "price": 35800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Côtes du Rhône",
+      "Laudun",
+      "bouteille",
+      "France"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Cairanne\"Les Travers\"",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Cairanne blanc « Les Travers », vin de la vallée du Rhône méridional. Servi bien frais, il accompagne volontiers poissons, volailles et plats de la mer.",
      "happyHour": null,
      "id": "me4129bee8bf395d9dd95a103",
      "imageSource": "AI_GENERATED",
@@ -6026,11 +6697,18 @@
      "name": "Cairanne\"Les Travers\"",
      "optionGroups": [],
      "price": 46800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Côtes du Rhône",
+      "Cairanne",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Crozes -Hermitage\"Petite Ruche\"- Chapoutier",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Crozes-Hermitage blanc « Petite Ruche » de la maison M. Chapoutier, vin de la vallée du Rhône septentrionale en appellation contrôlée. Une bouteille à servir frais pour accompagner votre repas.",
      "happyHour": null,
      "id": "m13774b8440224a57ecbd8941",
      "imageSource": "UPLOAD",
@@ -6041,11 +6719,19 @@
      "name": "Crozes -Hermitage\"Petite Ruche\"- Chapoutier",
      "optionGroups": [],
      "price": 54800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Vallée du Rhône",
+      "Crozes-Hermitage",
+      "Chapoutier",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Menetou-Salon - Domaine de l'Ermitage",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Menetou-Salon blanc du Domaine de l'Ermitage, signé Laurence et Géraud de La Farge. Un vin du Centre-Loire à servir frais, à partager à table.",
      "happyHour": null,
      "id": "m7e35f2d946fc6327fe5811bb",
      "imageSource": "AI_ENHANCED",
@@ -6056,11 +6742,18 @@
      "name": "Menetou-Salon - Domaine de l'Ermitage",
      "optionGroups": [],
      "price": 49700,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Loire",
+      "Menetou-Salon",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Muscadet Sévre-et-Maine\"Mouzillon Tilliéres\"",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Muscadet Sèvre et Maine du cru communal Mouzillon-Tillières, gamme Les Communales, Val de Loire. Un vin blanc à servir frais, idéal avec fruits de mer et poissons.",
      "happyHour": null,
      "id": "m0261c5083870895a1a19557b",
      "imageSource": "UPLOAD",
@@ -6071,11 +6764,19 @@
      "name": "Muscadet Sévre-et-Maine\"Mouzillon Tilliéres\"",
      "optionGroups": [],
      "price": 34800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Loire",
+      "Muscadet",
+      "bouteille 75 cl",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Sancerre - Domaine Reverdy-Ducroux 2021",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Sancerre blanc 2021 du Domaine Reverdy-Ducroux, cuvée Les Caillottes. Un vin de Loire à servir frais, idéal avec poissons, fruits de mer ou fromage de chèvre.",
      "happyHour": null,
      "id": "me59976b082bba168c1729c15",
      "imageSource": "AI_ENHANCED",
@@ -6086,11 +6787,19 @@
      "name": "Sancerre - Domaine Reverdy-Ducroux 2021",
      "optionGroups": [],
      "price": 59800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Sancerre",
+      "Loire",
+      "2021",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Pouilly-Fumé\"Le Grand Plateau\"-Guy Saget 2021",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Pouilly-Fumé « Le Grand Plateau » de la maison Guy Saget, millésime 2021 : un vin blanc de la Loire à servir frais, en bouteille.",
      "happyHour": null,
      "id": "m5844da4c0f023146b9c4c6ce",
      "imageSource": "AI_ENHANCED",
@@ -6101,11 +6810,19 @@
      "name": "Pouilly-Fumé\"Le Grand Plateau\"-Guy Saget 2021",
      "optionGroups": [],
      "price": 58900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Loire",
+      "Pouilly-Fumé",
+      "bouteille",
+      "2021"
+     ]
     },
     {
-     "allergens": [],
-     "description": "\"101 RANGS\"-Chateau de Tracy 2016",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Cuvée « 101 Rangs » du Château de Tracy, millésime 2016 : un Pouilly-Fumé blanc de la Loire, servi en bouteille. Idéal pour accompagner poissons et fruits de mer.",
      "happyHour": null,
      "id": "m6902aa0d7e27b845e1b8110f",
      "imageSource": "UPLOAD",
@@ -6116,11 +6833,19 @@
      "name": "\"101 RANGS\"-Chateau de Tracy 2016",
      "optionGroups": [],
      "price": 279000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Pouilly-Fumé",
+      "Loire",
+      "bouteille",
+      "2016"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Les Petits Cléments\"Muscat Petit Grain\"",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un vin blanc de la gamme Les Petits Cléments, élaboré à partir du cépage Muscat Petit Grain. Une bouteille à partager, à servir bien frais.",
      "happyHour": null,
      "id": "m57b23515333a77e9d9982f1b",
      "imageSource": "AI_ENHANCED",
@@ -6131,11 +6856,18 @@
      "name": "Les Petits Cléments\"Muscat Petit Grain\"",
      "optionGroups": [],
      "price": 27800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "muscat petit grain",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Caprice d'Amélie-Jean Dellac",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Caprice d'Amélie de Jean Dellac, un vin blanc à la robe jaune pâle, servi en bouteille. À déguster bien frais, seul ou pour accompagner votre repas.",
      "happyHour": null,
      "id": "m9d73514c10093bda185a3164",
      "imageSource": "AI_GENERATED",
@@ -6146,11 +6878,18 @@
      "name": "Caprice d'Amélie-Jean Dellac",
      "optionGroups": [],
      "price": 23900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "bouteille",
+      "Jean Dellac",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Les Arguillets",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin blanc moelleux de Bordeaux, Les Arguillets offre une douceur ronde et une belle fraîcheur. À servir bien frais à l'apéritif ou avec un dessert.",
      "happyHour": null,
      "id": "m0b21b7be1340c94a97ceaf19",
      "imageSource": "UPLOAD",
@@ -6161,11 +6900,19 @@
      "name": "Les Arguillets",
      "optionGroups": [],
      "price": 25800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "moelleux",
+      "Bordeaux",
+      "France",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Monbazillac Bajac",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin blanc liquoreux de l'appellation Monbazillac, à la robe dorée. Idéal à l'apéritif, avec un foie gras ou un dessert fruité.",
      "happyHour": null,
      "id": "m51546b7b092a807650f79bd4",
      "imageSource": "UPLOAD",
@@ -6176,11 +6923,19 @@
      "name": "Monbazillac Bajac",
      "optionGroups": [],
      "price": 38800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "liquoreux",
+      "Monbazillac",
+      "France",
+      "bouteille"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Gewurtztraminer Vendanges Tardives - Famille Hauller",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Gewurztraminer d'Alsace issu de vendanges tardives, signé Louis Hauller – Famille Hauller. Un vin blanc doux et aromatique, idéal avec le foie gras, les fromages persillés ou un dessert.",
      "happyHour": null,
      "id": "mda9a408d8c82f7f0fe10726b",
      "imageSource": "UPLOAD",
@@ -6191,11 +6946,19 @@
      "name": "Gewurtztraminer Vendanges Tardives - Famille Hauller",
      "optionGroups": [],
      "price": 69800,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Alsace",
+      "vendanges tardives",
+      "moelleux",
+      "Gewurztraminer"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Tokaji Késoi Szüretelésu - 50cl - Vendanges tardives 2017",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Tokaji vendanges tardives 2017 du domaine Kikelet (Berecz Stéphanie), vin blanc liquoreux de Hongrie en bouteille de 50 cl, idéal au dessert ou en apéritif.",
      "happyHour": null,
      "id": "m6e6edc7b3f3b2b48c7de1415",
      "imageSource": "AI_ENHANCED",
@@ -6206,11 +6969,19 @@
      "name": "Tokaji Késoi Szüretelésu - 50cl - Vendanges tardives 2017",
      "optionGroups": [],
      "price": 23900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "liquoreux",
+      "Hongrie",
+      "vendanges tardives",
+      "50cl"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Récolte d'or 2020",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un Sauternes millésime 2020, vin blanc liquoreux à la robe dorée. À servir bien frais à l'apéritif, avec un foie gras ou un dessert.",
      "happyHour": null,
      "id": "me7d98661ee2ab75017867a65",
      "imageSource": "UPLOAD",
@@ -6221,11 +6992,19 @@
      "name": "Récolte d'or 2020",
      "optionGroups": [],
      "price": 58900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "liquoreux",
+      "Sauternes",
+      "Bordeaux",
+      "2020"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chateau Yquem - 1er Grand Cru Classé",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Château d'Yquem, Sauternes classé Premier Cru Supérieur : un vin blanc liquoreux à la robe dorée, à servir frais en fin de repas ou avec un dessert.",
      "happyHour": null,
      "id": "m10ca56482699d4f0d8d28ec1",
      "imageSource": "UPLOAD",
@@ -6236,11 +7015,19 @@
      "name": "Chateau Yquem - 1er Grand Cru Classé",
      "optionGroups": [],
      "price": 1699000,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "liquoreux",
+      "Sauternes",
+      "Bordeaux",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Escudo Rojo - Baron Philippe de Rothschild",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Le Chardonnay Escudo Rojo signé Baron Philippe de Rothschild, un vin blanc chilien servi bien frais, idéal pour accompagner poissons, volailles ou un moment de partage.",
      "happyHour": null,
      "id": "md1449f3f673acec49dac9aca",
      "imageSource": "AI_GENERATED",
@@ -6251,11 +7038,19 @@
      "name": "Escudo Rojo - Baron Philippe de Rothschild",
      "optionGroups": [],
      "price": 39900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "chardonnay",
+      "bouteille",
+      "chili",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chenin Blanc - Ernst Gouws & Co",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Chenin Blanc d'Afrique du Sud signé Ernst Gouws & Co, présenté en bouteille à capsule à vis. Un vin blanc à servir bien frais, à l'apéritif ou pendant le repas.",
      "happyHour": null,
      "id": "mf1189a03458f3c642500c7e9",
      "imageSource": "AI_ENHANCED",
@@ -6266,7 +7061,12 @@
      "name": "Chenin Blanc - Ernst Gouws & Co",
      "optionGroups": [],
      "price": 42900,
-     "tags": []
+     "tags": [
+      "vin blanc",
+      "Chenin Blanc",
+      "Afrique du Sud",
+      "alcool"
+     ]
     }
    ],
    "name": "Vins Blancs"
@@ -6276,8 +7076,10 @@
    "id": "cmx1vwna600s0pawi6btvoe2u",
    "items": [
     {
-     "allergens": [],
-     "description": "Les Petits Clément ''Syrah - Braucol''",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé assemblant syrah et braucol, à la robe saumonée claire. Une bouteille à partager bien fraîche, à l'apéritif ou au fil du repas.",
      "happyHour": null,
      "id": "m475c180056b2e8aea9c33a49",
      "imageSource": "AI_ENHANCED",
@@ -6288,11 +7090,19 @@
      "name": "Les Petits Clément ''Syrah - Braucol''",
      "optionGroups": [],
      "price": 23800,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "syrah",
+      "braucol",
+      "bouteille",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Le Haras de Coussan",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé français à la robe pâle et lumineuse, signé Jacques Boyer. Une bouteille élégante à partager bien fraîche, à l'apéritif ou au fil du repas.",
      "happyHour": null,
      "id": "m40a03e361402f89905e9b0e0",
      "imageSource": "UPLOAD",
@@ -6303,11 +7113,19 @@
      "name": "Le Haras de Coussan",
      "optionGroups": [],
      "price": 29000,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "France",
+      "bouteille",
+      "apéritif",
+      "à partager"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Tortue - Vignoble Uby''4 Cépages''",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé du Domaine Uby, Côtes de Gascogne, issu d'un assemblage de quatre cépages. Une bouteille à partager bien fraîche, à l'apéritif ou à table.",
      "happyHour": null,
      "id": "mbc5ef54d954d6248013f011a",
      "imageSource": "AI_GENERATED",
@@ -6318,11 +7136,19 @@
      "name": "Tortue - Vignoble Uby''4 Cépages''",
      "optionGroups": [],
      "price": 27800,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Côtes de Gascogne",
+      "Domaine Uby",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Terre Marine''Gris''",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Vin gris Terre Marine, vin de pays du Var mis en bouteille à la propriété à La Londe-les-Maures. Une robe pâle et lumineuse, à servir bien frais.",
      "happyHour": null,
      "id": "m3ca5e114420fe7c1162510ce",
      "imageSource": "AI_ENHANCED",
@@ -6333,11 +7159,19 @@
      "name": "Terre Marine''Gris''",
      "optionGroups": [],
      "price": 27800,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "vin gris",
+      "Var",
+      "Provence",
+      "à servir frais"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Les Fées Nature - Bio La Bastide de Levis",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé bio Les Fées Nature du domaine La Bastide de Levis, à la robe pâle saumonée. Une bouteille à partager bien fraîche, à l'apéritif ou au fil du repas.",
      "happyHour": null,
      "id": "m68c7fc275d6a89905c226835",
      "imageSource": "AI_GENERATED",
@@ -6348,11 +7182,19 @@
      "name": "Les Fées Nature - Bio La Bastide de Levis",
      "optionGroups": [],
      "price": 31900,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "bio",
+      "bouteille",
+      "à partager",
+      "apéritif"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Galets Bandol",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rosé de l'appellation Bandol, en Provence, à la robe pâle saumonée. Servi bien frais, il accompagne idéalement grillades, poissons et apéritifs entre amis.",
      "happyHour": null,
      "id": "mb2276adabce4533be3b43d58",
      "imageSource": "AI_GENERATED",
@@ -6363,11 +7205,19 @@
      "name": "Galets Bandol",
      "optionGroups": [],
      "price": 39400,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Bandol",
+      "Provence",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Cuvée du Golf Prestige",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rosé Côtes de Provence à la robe pâle et lumineuse, signé Les Vignerons de Grimaud. Idéal à servir bien frais à l'apéritif ou pour accompagner vos plats d'été.",
      "happyHour": null,
      "id": "mec3e09aedd628a00557fbb1c",
      "imageSource": "UPLOAD",
@@ -6378,11 +7228,19 @@
      "name": "Cuvée du Golf Prestige",
      "optionGroups": [],
      "price": 34900,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Côtes de Provence",
+      "France",
+      "bouteille",
+      "à servir frais"
+     ]
     },
     {
-     "allergens": [],
-     "description": "M de Minuty",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé AOP Côtes de Provence de la maison Minuty, à la robe pâle saumonée. Une bouteille élégante à partager, à servir bien frais à l'apéritif ou à table.",
      "happyHour": null,
      "id": "m9d5618f00bc243cb31f4c5d0",
      "imageSource": "AI_ENHANCED",
@@ -6393,11 +7251,19 @@
      "name": "M de Minuty",
      "optionGroups": [],
      "price": 48500,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Côtes de Provence",
+      "Minuty",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Cabernet d'Anjou",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé AOC Cabernet d'Anjou du Domaine des Chapelles, mis en bouteille à la propriété en Val de Loire. Une bouteille de 75 cl à partager.",
      "happyHour": null,
      "id": "m195f42715bdb3ed13c738f52",
      "imageSource": "UPLOAD",
@@ -6408,11 +7274,18 @@
      "name": "Cabernet d'Anjou",
      "optionGroups": [],
      "price": 27800,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Val de Loire",
+      "AOC",
+      "bouteille 75 cl"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Chateau de la Grille''Rosé de Saignée''",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé de saignée AOC Chinon signé Château de la Grille, servi en bouteille. Une robe rose pâle, à déguster bien frais à l'apéritif ou au cours du repas.",
      "happyHour": null,
      "id": "mee927bc8fe2b1e7018f9e6b0",
      "imageSource": "UPLOAD",
@@ -6423,11 +7296,19 @@
      "name": "Chateau de la Grille''Rosé de Saignée''",
      "optionGroups": [],
      "price": 38000,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Chinon",
+      "Loire",
+      "bouteille",
+      "alcool"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Bourgueil - Domaine Audebert et Fils",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Un rosé de Bourgueil signé Domaine Audebert et Fils, venu de la Vallée de la Loire. Une robe saumonée à servir bien frais, idéale pour accompagner vos repas.",
      "happyHour": null,
      "id": "m9e039a371aeb906735c4ce6e",
      "imageSource": "AI_GENERATED",
@@ -6438,11 +7319,19 @@
      "name": "Bourgueil - Domaine Audebert et Fils",
      "optionGroups": [],
      "price": 36600,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Loire",
+      "Bourgueil",
+      "bouteille",
+      "à servir frais"
+     ]
     },
     {
-     "allergens": [],
-     "description": "Tavel \"Les Mésillons\"",
+     "allergens": [
+      "sulfites"
+     ],
+     "description": "Rosé de Tavel « Les Mésillons », à la robe soutenue d'un rose profond. Un vin de la vallée du Rhône à servir frais, idéal pour accompagner un repas.",
      "happyHour": null,
      "id": "m447547a022ef25dc3694dc08",
      "imageSource": "AI_GENERATED",
@@ -6453,7 +7342,13 @@
      "name": "Tavel \"Les Mésillons\"",
      "optionGroups": [],
      "price": 28800,
-     "tags": []
+     "tags": [
+      "vin rosé",
+      "Tavel",
+      "vallée du Rhône",
+      "bouteille",
+      "alcool"
+     ]
     }
    ],
    "name": "Vins Rosés"
