@@ -18,18 +18,18 @@
   // le canvas reprend exactement l'image qu'il a téléchargée.
   const SCENES = {
     land: { SUN: [0.499, 0.498], HZ: 0.545, SEA_END: 0.70, TABLES: [[0.509,0.835],[0.846,0.716],[0.986,0.70]],
-            CITY: [0.57, 0.995, 0.488, 0.557], NOCITY: [0.885, 0.955, 0, 0.522], NL: 90, VIDEO: 'images/hero-mer-paysage-hd.mp4', VFIT: [-0.0031, 0.0222, 1.024], VCOL: [.027, 251, 250, 255] },
+            CITY: [0.57, 0.995, 0.488, 0.557], NOCITY: [0.885, 0.955, 0, 0.522], NL: 90, VIDEO: 'images/hero-mer-paysage-hd.mp4', VFIT: [-0.0031, 0.0222, 1.024], VCOL: [.027, 251, 250, 255], OPEN: [0, 0.62, 0.578, 0.665] },
     port: { SUN: [0.496, 0.472], HZ: 0.5165, SEA_END: 0.675, TABLES: [[0.524,0.82]],
             CITY: [0.48, 0.999, 0.474, 0.528], NOCITY: [0, 0, 0, 0], NL: 55,
-            VIDEO: 'images/hero-mer-portrait-hd.mp4', VFIT: [0.0056, 0, 1.016], VCOL: [.027, 249, 248, 255], MOBILE: true }
+            VIDEO: 'images/hero-mer-portrait-hd.mp4', VFIT: [0.0056, 0, 1.016], VCOL: [.027, 249, 248, 255], OPEN: [0, 1, 0.545, 0.668], MOBILE: true }
   };
   const IMG = document.getElementById('heroImg');
-  let SUN, HZ, SEA_END, TABLES, CITY, NOCITY, NL, VFIT, VCOL, loaded = '';
+  let SUN, HZ, SEA_END, TABLES, CITY, NOCITY, NL, VFIT, VCOL, OPEN, loaded = '';
   function useImg(){
     if (!IMG.complete || !IMG.naturalWidth || IMG.currentSrc === loaded) return;
     loaded = IMG.currentSrc;
     const S = SCENES[/paysage/.test(loaded) ? 'land' : 'port'];
-    SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES; CITY = S.CITY; NOCITY = S.NOCITY; NL = S.NL; VFIT = S.VFIT; VCOL = S.VCOL;
+    SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES; CITY = S.CITY; NOCITY = S.NOCITY; NL = S.NL; VFIT = S.VFIT; VCOL = S.VCOL; OPEN = S.OPEN;
     // Mer animée (vidéo) sur grand écran uniquement
     // sur mobile, pas de vidéo si l'utilisateur économise ses données ou si la connexion est lente
     const cn = navigator.connection, slow = cn && (cn.saveData || /(^|-)2g|3g/.test(cn.effectiveType||''));
@@ -81,8 +81,11 @@
     const sxc = sc.getContext('2d'); sxc.drawImage(IMG,0,0,sw,sh);
     const sid = sxc.getImageData(0,0,sw,sh), sd = sid.data;
     for (let y=0;y<sh;y++){ const fy = y/sh, band = smooth(HZ+.002, HZ+.012, fy) * (1 - smooth(SEA_END-.03, SEA_END, fy));
-      for (let i=0;i<sw;i++){ const k=(y*sw+i)*4, l=sd[k]*.3+sd[k+1]*.59+sd[k+2]*.11;
-        sd[k]=sd[k+1]=sd[k+2]=255; sd[k+3]=Math.round(band*smooth(55,95,l)*255); } }
+      // pleine mer (OPEN) : toute l'eau vient de la vidéo, creux sombres des vagues compris ;
+      // ailleurs, les zones sombres (rochers, côte) restent celles de la photo
+      for (let i=0;i<sw;i++){ const k=(y*sw+i)*4, l=sd[k]*.3+sd[k+1]*.59+sd[k+2]*.11, fx = i/sw;
+        const open = fx>=OPEN[0] && fx<=OPEN[1] && fy>=OPEN[2] && fy<=OPEN[3];
+        sd[k]=sd[k+1]=sd[k+2]=255; sd[k+3]=Math.round(band*(open ? 1 : smooth(55,95,l))*255); } }
     sxc.putImageData(sid,0,0);
     const sb = document.createElement('canvas'); sb.width = sw/2; sb.height = Math.round(sh/2);
     sb.getContext('2d').drawImage(sc,0,0,sb.width,sb.height); sxc.clearRect(0,0,sw,sh); sxc.drawImage(sb,0,0,sw,sh);
