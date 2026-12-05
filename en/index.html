@@ -443,7 +443,7 @@
     x.putImageData(id,0,0); mask = c;
     // couleur du ciel autour du soleil (pour effacer le soleil fixe de la photo)
     const raw = c.cloneNode(); const rx = raw.getContext('2d'); rx.drawImage(IMG,0,0,mw,mh);
-    const rd = rx.getImageData(0,0,mw,mh).data, cx0 = SUN[0]*mw, cy0 = SUN[1]*mh, rr = mw*0.085;
+    const rd = rx.getImageData(0,0,mw,mh).data, cx0 = SUN[0]*mw, cy0 = SUN[1]*mh, rr = mw*0.03;
     let acc=[0,0,0], n=0;
     for (let a=0;a<6.28;a+=0.05){ const px=Math.round(cx0+Math.cos(a)*rr), py=Math.round(cy0+Math.sin(a)*rr);
       if (px<0||py<0||px>=mw||py>=mh) continue; const k=(py*mw+px)*4, l=rd[k]*.3+rd[k+1]*.59+rd[k+2]*.11;
@@ -510,7 +510,7 @@
 
     // 1 bis · Effacer le soleil fixe de la photo (remplacé par un soleil animé)
     masked(off => {
-      const r1 = L.dw*0.05*z, r2 = L.dw*0.11*z;
+      const r1 = L.dw*0.016*z, r2 = L.dw*0.045*z;
       const g = off.createRadialGradient(sx,sy,0,sx,sy,r2);
       g.addColorStop(0, rgb(RING,1)); g.addColorStop(r1/r2, rgb(RING,1)); g.addColorStop(1, rgb(RING,0));
       off.fillStyle = g; off.fillRect(sx-r2,sy-r2,r2*2,r2*2);
@@ -535,7 +535,7 @@
     }
 
     // 4 · Le soleil descend vers l'horizon, passe derrière les palmes puis se couche dans la mer
-    const cr = Math.max(13, L.dw*0.02*z);
+    const cr = Math.max(7, L.dw*0.0085*z);
     const pd = smooth(.10, .80, t);
     const sunY = sy + (hyz + cr*2.2 - sy) * pd;
     const sunCol = mix(mix([255,250,236],[255,196,120],smooth(0,.6,pd)), [255,110,60], smooth(.6,1,pd));
@@ -549,7 +549,7 @@
     if (sv > 0){
       const R = Math.min(W,H), sy = sunY;
       let g = ctx.createRadialGradient(sx,sy,0,sx,sy,R*.55);
-      g.addColorStop(0, rgb(sunCol,.55*sv)); g.addColorStop(.12, rgb(mix(sunCol,[255,150,80],.4),.3*sv)); g.addColorStop(1,'rgba(255,150,80,0)');
+      g.addColorStop(0, rgb(sunCol,.4*sv)); g.addColorStop(.08, rgb(mix(sunCol,[255,150,80],.4),.2*sv)); g.addColorStop(1,'rgba(255,150,80,0)');
       ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
       // paillettes sur le chemin de lumière
       const pathW = L.dw*0.16*z;
