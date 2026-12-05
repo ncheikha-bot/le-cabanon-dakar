@@ -29,7 +29,7 @@
     SUN = S.SUN; HZ = S.HZ; SEA_END = S.SEA_END; TABLES = S.TABLES;
     ready = true; buildMask(); layout();
   }
-  let ready = false, W, H, DPR, L = {}, mask, starLayer, stars = [], sparks = [], RING = [232,214,180];
+  let ready = false, W, H, DPR, L = {}, mask, seaMask, seaLayer, starLayer, stars = [], sparks = [], RING = [232,214,180];
 
   const hex = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
   const mix = (a,b,k) => a.map((v,i) => Math.round(v+(b[i]-v)*k));
@@ -62,6 +62,15 @@
       if (px<0||py<0||px>=mw||py>=mh) continue; const k=(py*mw+px)*4, l=rd[k]*.3+rd[k+1]*.59+rd[k+2]*.11;
       if (l>150){ acc[0]+=rd[k]; acc[1]+=rd[k+1]; acc[2]+=rd[k+2]; n++; } }
     RING = n ? acc.map(v=>Math.round(v/n)) : [232,214,180];
+    // Masque de la mer : eau claire entre l'horizon et le rivage (exclut rochers et rambarde)
+    const sw = 480, sh = Math.round(sw*IMG.naturalHeight/IMG.naturalWidth);
+    const sc = document.createElement('canvas'); sc.width = sw; sc.height = sh;
+    const sxc = sc.getContext('2d'); sxc.drawImage(IMG,0,0,sw,sh);
+    const sid = sxc.getImageData(0,0,sw,sh), sd = sid.data;
+    for (let y=0;y<sh;y++){ const fy = y/sh, band = smooth(HZ+.004, HZ+.02, fy) * (1 - smooth(SEA_END-.03, SEA_END, fy));
+      for (let i=0;i<sw;i++){ const k=(y*sw+i)*4, l=sd[k]*.3+sd[k+1]*.59+sd[k+2]*.11;
+        sd[k]=sd[k+1]=sd[k+2]=255; sd[k+3]=Math.round(band*smooth(55,95,l)*255); } }
+    sxc.putImageData(sid,0,0); seaMask = sc;
   }
   // Sur écran large : on montre la photo de la cime des palmes jusqu'aux tables
   // (gens attablés compris) ; les côtés sont prolongés par un fond flou.
@@ -77,6 +86,7 @@
     L = { s: dh/ih, dw, dh, ox: (W - dw)/2, oy };
     L.px = fx => L.ox + fx*L.dw; L.py = fy => L.oy + fy*L.dh;
     starLayer = document.createElement('canvas'); starLayer.width = W; starLayer.height = H;
+    seaLayer = document.createElement('canvas'); seaLayer.width = W; seaLayer.height = H;
     stars = Array.from({length: Math.round(W*H/2600)}, () => ({x:Math.random()*W, y:Math.random()*L.py(HZ), r:Math.random()*1.2+.25, p:Math.random()*6.28}));
     const w0 = L.dw*0.05;
     sparks = Array.from({length: 140}, () => { const k = Math.pow(Math.random(),1.4); return {k, dx:(Math.random()-.5), p:Math.random()*6.28, sp:2+Math.random()*4, w0}; });
@@ -118,6 +128,22 @@
     ctx.save(); ctx.translate(sx,sy); ctx.scale(z,z); ctx.translate(-sx,-sy);
     ctx.drawImage(IMG, L.ox, L.oy, L.dw, L.dh);
     ctx.restore();
+    // 1 ter · Houle : la mer ondule doucement, plus fort près du rivage
+    if (!reduce){
+      const off = seaLayer.getContext('2d'), ih = IMG.naturalHeight, iw = IMG.naturalWidth;
+      off.globalCompositeOperation = 'source-over'; off.clearRect(0,0,W,H);
+      off.save(); off.translate(sx,sy); off.scale(z,z); off.translate(-sx,-sy);
+      const y0 = HZ*ih, y1 = SEA_END*ih, step = 2/L.s, amp = L.dw/1440;
+      for (let y=y0; y<y1; y+=step){
+        const k = (y-y0)/(y1-y0), d = 1/(k+.07);
+        const dx = amp*(.35 + 5*k*k) * (Math.sin(d*2.2 - time*1.25) + .45*Math.sin(d*5.1 + time*.8 + y*.002));
+        off.drawImage(IMG, 0, y, iw, step, L.ox+dx, L.oy+y*L.s, L.dw, step*L.s+.6);
+      }
+      off.restore();
+      off.globalCompositeOperation = 'destination-in';
+      off.drawImage(seaMask, L.ox+(L.ox-sx)*(z-1), L.oy+(L.oy-sy)*(z-1), L.dw*z, L.dh*z);
+      ctx.drawImage(seaLayer,0,0);
+    }
     const Z = (x,y) => [sx+(x-sx)*z, sy+(y-sy)*z];
     const [, hyz] = Z(0,hy), [, sez] = Z(0,se);
 
