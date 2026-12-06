@@ -8,7 +8,8 @@
    bougie apparaissent sur les tables.
    ───────────────────────────────────────────────────────────── */
 (() => {
-  const cv = document.getElementById('sky'), ctx = cv.getContext('2d');
+  const CTXOPT = /[?&]wrf\b/.test(location.search) ? {willReadFrequently:true} : undefined;
+  const cv = document.getElementById('sky'), ctx = cv.getContext('2d', CTXOPT);
   const hero = document.querySelector('.hero');
   const logo = document.getElementById('nightLogo'), quote = document.getElementById('nightQuote');
   const night = document.getElementById('heroNight');
@@ -35,18 +36,28 @@
     // Mer animée (vidéo) sur grand écran uniquement
     // sur mobile, pas de vidéo si l'utilisateur économise ses données ou si la connexion est lente
     const cn = navigator.connection, slow = cn && (cn.saveData || /(^|-)2g|3g/.test(cn.effectiveType||''));
-    const V = (S.HI && !slow && Q === 1 && innerWidth*(devicePixelRatio||1) >= 2200 && !/[?&]sd\b/.test(location.search)) ? S.HI : S;
+    const V = (S.HI && !slow && !lowPower && Q === 1 && innerWidth*(devicePixelRatio||1) >= 2200 && !/[?&]sd\b/.test(location.search)) ? S.HI : S;
     if (V !== S){ VFIT = V.VFIT; VCOL = V.VCOL; }
-    if (S.VIDEO && !reduce && !(S.MOBILE && slow)){
-      if (!VID){ VID = document.createElement('video'); VID.muted = true; VID.loop = true; VID.playsInline = true;
-        VID.setAttribute('playsinline',''); VID.preload = 'auto'; }
+    if (S.VIDEO && !reduce && !FF && !(S.MOBILE && slow) && !/[?&]nov\b/.test(location.search)){
+      if (!VID){ VID = document.createElement('video'); VID.muted = true; VID.defaultMuted = true; VID.loop = true; VID.autoplay = true; VID.playsInline = true;
+        VID.setAttribute('muted',''); VID.setAttribute('playsinline',''); VID.setAttribute('autoplay',''); VID.setAttribute('loop',''); VID.preload = 'auto';
+        VID.setAttribute('aria-hidden','true'); VID.tabIndex = -1;
+        // Safari ne lit une vidéo sans geste de l'utilisateur que si elle est dans la page et visible :
+        // on la place dans le hero, minuscule et quasi transparente (elle est redessinée dans le canvas)
+        VID.style.cssText = 'position:absolute;left:0;top:0;width:8px;height:8px;opacity:.01;pointer-events:none';
+        cv.parentNode.insertBefore(VID, cv); }
       if (!VID.src.endsWith(V.VIDEO)) VID.src = V.VIDEO;
       VID.play().catch(()=>{});
-    } else if (VID){ VID.pause(); VID = null; }
+    } else if (VID){ VID.pause(); VID.remove(); VID = null; }
     ready = true; buildMask(); layout();
   }
-  let Q = /Firefox\//.test(navigator.userAgent) ? .75 : 1;  // qualité de rendu, abaissée automatiquement si le navigateur n'arrive pas à suivre
-  let ready = false, W, H, DPR, L = {}, mask, trailMul, seaMask, seaLayer, VID = null, birds = [], lights = [], starLayer, stars = [], sparks = [], RING = [232,214,180];
+  // Firefox : dessiner une vidéo dans le canvas et le mode de fusion « screen » y sont très lents (mesuré : 11 images/s
+  // avec la vidéo, 25 à 30 sans). On y garde donc la mer fixe et un halo additif.
+  const FF = /Firefox\//.test(navigator.userAgent) && !/[?&]ffvideo\b/.test(location.search);
+  const QFIX = +((location.search.match(/[?&]q=([\d.]+)/)||[])[1]||0);
+  let lowPower = false;  // lecture vidéo refusée par le navigateur (mode économie d'énergie)
+  let Q = QFIX || (/Firefox\//.test(navigator.userAgent) ? .75 : 1);  // qualité de rendu, abaissée automatiquement si le navigateur n'arrive pas à suivre
+  let ready = false, W, H, DPR, L = {}, mask, trailMul, seaMask, cut, VID = null, birds = [], lights = [], starLayer, stars = [], sparks = [], RING = [232,214,180];
 
   const hex = h => [1,3,5].map(i => parseInt(h.slice(i,i+2),16));
   const mix = (a,b,k) => a.map((v,i) => Math.round(v+(b[i]-v)*k));
@@ -153,9 +164,18 @@
     L = { s: dh/ih, dw, dh, ox: (W - dw)/2, oy };
     L.px = fx => L.ox + fx*L.dw; L.py = fy => L.oy + fy*L.dh;
     starLayer = document.createElement('canvas'); starLayer.width = W; starLayer.height = H;
-    // la mer est dessinée à la définition réelle de l'écran (sinon elle paraît floue en Retina)
-    seaLayer = document.createElement('canvas'); seaLayer.width = Math.round(W*DPR); seaLayer.height = Math.round(H*DPR);
-    seaLayer.getContext('2d').setTransform(DPR,0,0,DPR,0,0);
+    // Bande de mer : la vidéo est dessinée directement sur l'image, puis on repose par-dessus tout ce qui
+    // n'est pas de l'eau (rochers, rivage) grâce à cette découpe de la photo, préparée une seule fois.
+    // Aucun calque ni masque par image : c'est ce qui rendait l'animation très lente dans Firefox.
+    { const b0 = Math.max(0, HZ - .03), b1 = Math.min(1, SEA_END + .03);
+      const cw = Math.round(W*DPR*1.1), fh = cw*ih/iw, chh = Math.max(1, Math.round((b1-b0)*fh));
+      cut = document.createElement('canvas'); cut.width = cw; cut.height = chh; cut.b0 = b0; cut.b1 = b1;
+      const c = cut.getContext('2d');
+      // image entière décalée (pas de rectangle source : avec srcset, les navigateurs ne le comptent pas tous dans la même unité)
+      c.drawImage(IMG, 0, -b0*fh, cw, fh);
+      c.globalCompositeOperation = 'destination-out';
+      c.drawImage(seaMask, 0, -b0*fh, cw, fh);
+      cut.b1 = b0 + chh/fh; }
     // Quelques oiseaux : un petit groupe et deux isolés, qui traversent lentement le ciel
     const by = L.py(HZ);
     birds = [[0,.62,0],[.03,.645,.6],[.055,.61,1.3],[.45,.70,2.1],[.72,.77,3.4]].map(([dx,fy,p],i) => ({
@@ -181,16 +201,29 @@
     return base + (1-base) * clamp(-hero.getBoundingClientRect().top / (span*.85));
   }
 
-  function masked(paint, z, sx, sy, op){
-    const off = starLayer.getContext('2d');
-    off.globalCompositeOperation = 'source-over'; off.clearRect(0,0,W,H);
+  // Dessine « paint » dans un calque, le découpe par le masque du ciel, puis le pose sur l'image.
+  // On ne travaille que dans le rectangle utile (rx,ry,rw,rh) : un calque plein écran coûte très cher sur certains navigateurs.
+  function masked(paint, z, sx, sy, op, rx, ry, rw, rh){
+    const x0 = Math.max(0, Math.floor(rx)), y0 = Math.max(0, Math.floor(ry));
+    const w = Math.min(W, Math.ceil(rx+rw)) - x0, h = Math.min(H, Math.ceil(ry+rh)) - y0;
+    if (w <= 0 || h <= 0) return;
+    const off = starLayer.getContext('2d', CTXOPT);
+    off.save(); off.beginPath(); off.rect(x0,y0,w,h); off.clip();
+    off.globalCompositeOperation = 'source-over'; off.clearRect(x0,y0,w,h);
     paint(off);
     off.globalCompositeOperation = 'destination-in';
     off.drawImage(mask, L.ox+(L.ox-sx)*(z-1), L.oy+(L.oy-sy)*(z-1), L.dw*z, L.dh*z);
-    ctx.globalCompositeOperation = op; ctx.drawImage(starLayer,0,0);
+    off.restore();
+    ctx.globalCompositeOperation = op; ctx.drawImage(starLayer, x0,y0,w,h, x0,y0,w,h);
   }
 
+  const BARE = (location.search.match(/[?&]only=(\w+)/)||[])[1];
+  const SKIP = new Set(((location.search.match(/[?&]skip=([\w,]+)/)||[])[1]||'').split(','));
+  let halo = null; const HALO_OP = (location.search.match(/[?&]halo=([\w-]+)/)||[])[1] || (FF ? 'lighter' : 'screen');
+  const PROF = {}; let pT = 0; const mark = k => { if (DBG){ const n = performance.now(); PROF[k] = (PROF[k]||0)*.9 + (n-pT)*.1; pT = n; } };
   function draw(now){
+    pT = performance.now();
+    if (BARE === 'none'){ window.__t = t = targetT(now); return; }
     if (!W || !H) return;  // onglet caché ou pas encore mis en page
     const tt = targetT(now);
     const fdt = Math.min(1000, Math.max(0, now - (draw.prev || now))); draw.prev = now;
@@ -204,38 +237,41 @@
     ctx.save(); ctx.translate(sx,sy); ctx.scale(z,z); ctx.translate(-sx,-sy);
     ctx.drawImage(IMG, L.ox, L.oy, L.dw, L.dh);
     ctx.restore();
+    mark('photo');
+    if (BARE === 'bare') return; if (BARE === 'none'){ return; }
     // 1 ter · La mer bouge : vidéo de la mer, limitée à l'eau (rochers et premier plan restent nets)
-    if (VID && VID.readyState >= 2){
-      const off = seaLayer.getContext('2d');
-      // on ne travaille que sur la bande de mer (bien plus léger qu'un calque plein écran)
-      const m = L.dh*.03, y0 = Math.max(0, Math.floor(sy+(hy-sy)*z - m)), y1 = Math.min(H, Math.ceil(sy+(se-sy)*z + m)), bh = y1 - y0;
-      if (bh > 0){
-        off.globalCompositeOperation = 'source-over'; off.clearRect(0,y0,W,bh);
-        off.save(); off.beginPath(); off.rect(0,y0,W,bh); off.clip();
-        off.save(); off.translate(sx,sy); off.scale(z,z); off.translate(-sx,-sy);
-        // recalage (la vidéo est cadrée un peu plus large que la photo) et mise au ton de la photo
-        const vx = L.ox + VFIT[0]*L.dw, vy = L.oy + VFIT[1]*L.dh, vw = L.dw*VFIT[2], vh = L.dh*VFIT[2];
-        off.drawImage(VID, vx, vy, vw, vh);
-        if (VCOL[0] >= .01){ off.globalCompositeOperation = 'lighter'; off.globalAlpha = VCOL[0]; off.drawImage(VID, vx, vy, vw, vh); }
-        off.globalAlpha = 1; off.globalCompositeOperation = 'multiply'; off.fillStyle = `rgb(${VCOL[1]},${VCOL[2]},${VCOL[3]})`; off.fillRect(vx, vy, vw, vh);
-        off.restore();
-        off.globalCompositeOperation = 'destination-in';
-        off.drawImage(seaMask, L.ox+(L.ox-sx)*(z-1), L.oy+(L.oy-sy)*(z-1), L.dw*z, L.dh*z);
-        off.restore();
-        ctx.drawImage(seaLayer, 0, y0*DPR, W*DPR, bh*DPR, 0, y0, W, bh);
-      }
+    if (VID && VID.readyState >= 2 && VID.videoHeight && cut && !SKIP.has('mer')){
+      ctx.save(); ctx.translate(sx,sy); ctx.scale(z,z); ctx.translate(-sx,-sy);
+      const by = L.oy + cut.b0*L.dh, bh = (cut.b1 - cut.b0)*L.dh;
+      // recalage (la vidéo est cadrée un peu plus large que la photo) : on n'en dessine que les lignes de la bande de mer
+      const vx = L.ox + VFIT[0]*L.dw, vy = L.oy + VFIT[1]*L.dh, vw = L.dw*VFIT[2], vh = L.dh*VFIT[2];
+      // on ne garde que la bande de mer (découpe), la vidéo est dessinée entière : plus rapide qu'un recadrage dans Safari
+      ctx.beginPath(); ctx.rect(L.ox, by, L.dw, bh); ctx.clip();
+      ctx.drawImage(VID, vx, vy, vw, vh);
+      // mise au ton de la photo
+      if (VCOL[0] >= .01){ ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = VCOL[0]; ctx.drawImage(VID, vx, vy, vw, vh); ctx.globalAlpha = 1; }
+      ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = `rgb(${VCOL[1]},${VCOL[2]},${VCOL[3]})`; ctx.fillRect(L.ox, by, L.dw, bh);
+      ctx.globalCompositeOperation = 'source-over';
+      // rochers et rivage reposés par-dessus la vidéo
+      ctx.drawImage(cut, L.ox, by, L.dw, bh);
+      ctx.restore();
     }
     const Z = (x,y) => [sx+(x-sx)*z, sy+(y-sy)*z];
     const [, hyz] = Z(0,hy), [, sez] = Z(0,se);
 
+    mark('mer');
+    if (!SKIP.has('efface')){
     // 1 bis · Effacer le soleil fixe de la photo (remplacé par un soleil animé)
     masked(off => {
       const r1 = L.dw*0.016*z, r2 = L.dw*0.045*z;
       const g = off.createRadialGradient(sx,sy,0,sx,sy,r2);
       g.addColorStop(0, rgb(RING,1)); g.addColorStop(r1/r2, rgb(RING,1)); g.addColorStop(1, rgb(RING,0));
       off.fillStyle = g; off.fillRect(sx-r2,sy-r2,r2*2,r2*2);
-    }, z, sx, sy, 'source-over');
+    }, z, sx, sy, 'source-over', sx-L.dw*0.045*z-2, sy-L.dw*0.045*z-2, L.dw*0.09*z+4, L.dw*0.09*z+4);
 
+    }
+    mark('efface');
+    if (!SKIP.has('teinte')){
     // 1 ter · Le reflet du soleil sur l'eau s'éteint à mesure qu'il se couche
     const ta = smooth(.45, .86, t);
     if (ta > 0){
@@ -248,11 +284,14 @@
     ctx.globalCompositeOperation = 'multiply';
     ctx.fillStyle = rgb(tint(t)); ctx.fillRect(0,0,W,H);
 
+    }
+    mark('teinte');
+    if (!SKIP.has('ciel')){
     // 3 · Couleur du crépuscule dans le ciel uniquement (masque)
     ctx.globalCompositeOperation = 'screen';
     const dk = dusk(t), da = smooth(.5,.76,t);
     if (da > 0){
-      const off = starLayer.getContext('2d');
+      const off = starLayer.getContext('2d', CTXOPT);
       off.globalCompositeOperation = 'source-over'; off.clearRect(0,0,W,H);
       const g = off.createLinearGradient(0,0,0,hyz);
       g.addColorStop(0, rgb(mix(dk,[0,0,0],.5),da)); g.addColorStop(1, rgb(mix(dk,[255,120,60],.25),da));
@@ -262,47 +301,67 @@
       ctx.drawImage(starLayer,0,0);
     }
 
+    }
+    mark('ciel');
+    if (!SKIP.has('soleil')){
     // 4 · Le soleil descend vers l'horizon, passe derrière les palmes puis se couche dans la mer
     const cr = Math.max(7, L.dw*0.0085*z);
     const pd = smooth(.10, .80, t);
     const sunY = sy + (hyz + cr*2.2 - sy) * pd;
     const sunCol = mix(mix([255,250,236],[255,196,120],smooth(0,.6,pd)), [255,110,60], smooth(.6,1,pd));
     const sv = (1 - smooth(.70,.88,t)) * (reduce ? 1 : (.92 + .08*Math.sin(time*1.3)));
-    masked(off => {
+    if (!SKIP.has('disque')) masked(off => {
       const g = off.createRadialGradient(sx,sunY,0,sx,sunY,cr*2.6);
       g.addColorStop(0, rgb(mix(sunCol,[255,255,255],.5),1)); g.addColorStop(.36, rgb(sunCol,1)); g.addColorStop(.42, rgb(sunCol,.55)); g.addColorStop(1, rgb(sunCol,0));
       off.fillStyle = g; off.fillRect(sx-cr*3,sunY-cr*3,cr*6,cr*6);
-    }, z, sx, sy, 'lighter');
+    }, z, sx, sy, 'lighter', sx-cr*3-2, sunY-cr*3-2, cr*6+4, cr*6+4);
     ctx.globalCompositeOperation = 'screen';
-    if (sv > 0){
-      const R = Math.min(W,H), sy = sunY;
-      let g = ctx.createRadialGradient(sx,sy,0,sx,sy,R*.55);
-      g.addColorStop(0, rgb(sunCol,.4*sv)); g.addColorStop(.08, rgb(mix(sunCol,[255,150,80],.4),.2*sv)); g.addColorStop(1,'rgba(255,150,80,0)');
-      ctx.fillStyle = g; ctx.fillRect(0,0,W,H);
+    if (sv > 0 && !SKIP.has('halo')){
+      // halo du soleil : préparé dans une petite vignette (refaite seulement quand sa couleur change) puis simplement posé,
+      // car un grand dégradé radial recalculé à chaque image est très coûteux dans Firefox
+      const R = Math.min(W,H), key = sunCol.map(v => Math.round(v/3)).join();
+      if (!halo){ halo = document.createElement('canvas'); halo.width = halo.height = 256; }
+      if (halo.key !== key){
+        halo.key = key; const h = halo.getContext('2d'); h.clearRect(0,0,256,256);
+        const g = h.createRadialGradient(128,128,0,128,128,128);
+        g.addColorStop(0, rgb(sunCol,.4)); g.addColorStop(.08, rgb(mix(sunCol,[255,150,80],.4),.2)); g.addColorStop(1,'rgba(255,150,80,0)');
+        h.fillStyle = g; h.fillRect(0,0,256,256);
+      }
+      ctx.globalCompositeOperation = HALO_OP; ctx.globalAlpha = Math.min(1, sv) * (HALO_OP === 'lighter' ? .8 : 1);
+      ctx.drawImage(halo, sx-R*.55, sunY-R*.55, R*1.1, R*1.1);
+      ctx.globalAlpha = 1;
     }
 
+    }
+    mark('soleil');
+    if (!SKIP.has('oiseaux')){
     // 4 bis · Oiseaux : silhouettes qui battent des ailes, rentrent avant la nuit (cachés par les palmes)
     const ba = 1 - smooth(.62, .8, t);
     if (ba > 0 && !reduce){
-      masked(off => {
-        off.strokeStyle = `rgba(28,20,24,${.85*ba})`; off.lineCap = 'round'; off.lineJoin = 'round';
-        for (const b of birds){
-          const span = 1.3, u = ((b.x0 + time*b.sp) % span + span) % span - .15;
-          const x = (b.dir > 0 ? u : 1 - u) * W, y = b.fy*H + Math.sin(time*.7 + b.p)*b.s*1.5;
+      // un petit calque par oiseau (et non un calque plein écran)
+      for (const b of birds){
+        const span = 1.3, u = ((b.x0 + time*b.sp) % span + span) % span - .15;
+        const x = (b.dir > 0 ? u : 1 - u) * W, y = b.fy*H + Math.sin(time*.7 + b.p)*b.s*1.5;
+        if (x < -b.s*2 || x > W + b.s*2) continue;
+        masked(off => {
           const w = Math.sin(time*b.flap + b.p), s = b.s;
+          off.strokeStyle = `rgba(28,20,24,${.85*ba})`; off.lineCap = 'round'; off.lineJoin = 'round';
           off.lineWidth = Math.max(1, s*.22);
           off.beginPath();
           off.moveTo(x - s, y - w*s*.55); off.quadraticCurveTo(x - s*.45, y - s*.15 - w*s*.25, x, y + s*.08);
           off.quadraticCurveTo(x + s*.45, y - s*.15 - w*s*.25, x + s, y - w*s*.55);
           off.stroke();
-        }
-      }, z, sx, sy, 'source-over');
+        }, z, sx, sy, 'source-over', x - b.s*1.4, y - b.s*1.2, b.s*2.8, b.s*2.4);
+      }
     }
 
+    }
+    mark('oiseaux');
+    if (!SKIP.has('nuit')){
     // 5 · Étoiles, seulement dans le ciel
     const sa = smooth(.72, 1, t);
     if (sa > 0){
-      const off = starLayer.getContext('2d');
+      const off = starLayer.getContext('2d', CTXOPT);
       off.globalCompositeOperation = 'source-over'; off.clearRect(0,0,W,H);
       for (const s of stars){ off.fillStyle = `rgba(255,246,230,${sa*(.4+.6*Math.abs(Math.sin(time*1.4+s.p)))})`; off.beginPath(); off.arc(s.x,s.y,s.r,0,6.28); off.fill(); }
       off.globalCompositeOperation = 'destination-in';
@@ -345,11 +404,16 @@
     }
     ctx.globalCompositeOperation = 'source-over';
 
+    }
+    mark('nuit');
+    if (!SKIP.has('vignette')){
     // Vignette
     const vg = ctx.createRadialGradient(W/2,H*.5,Math.min(W,H)*.35,W/2,H*.5,Math.max(W,H)*.85);
     vg.addColorStop(0,'rgba(8,17,25,0)'); vg.addColorStop(1,`rgba(8,17,25,${.18+.4*t})`);
     ctx.fillStyle = vg; ctx.fillRect(0,0,W,H);
 
+    }
+    mark('vignette');
     // Texte : s'efface quand la nuit tombe, la citation apparaît
     // Nuit tombée : le logo apparaît quand le soleil a disparu, puis la citation
     const lo = smooth(.86,.94,t), qo = smooth(.91,.99,t);
@@ -361,21 +425,54 @@
   const loop = now => {
     if (!visible){ running = false; return; }
     try { draw(now); } catch(e){ window.__heroErr = e.message; }
-    // Navigateur trop lent (moins de 25 images/s) : on allège le rendu par paliers, et on revient à la vidéo 1080p
+    // Navigateur trop lent (moins de 20 images/s) : on allège le rendu par paliers, et on revient à la vidéo 1080p
     const dt = now - last; last = now;
-    if (ready && dt > 0 && dt < 1000 && ++seen > 8){
+    // deux mesures lentes de suite (hors démarrage) avant d'alléger : évite de baisser la qualité pour un simple à-coup
+    if (ready && dt > 0 && dt < 1000 && now - since > 2500){
       sum += dt; n++;
       if (sum >= 1500 && n >= 6){
-        if (sum/n > 40 && Q > .5) lower();
+        if (sum/n > 50){ if (++bad >= 2 && Q > .5 && !QFIX) lower(now); } else bad = 0;
         sum = 0; n = 0;
       }
     }
+    // la vidéo de la mer doit tourner : si le navigateur l'a mise en pause, on la relance
+    if (VID && VID.paused && now - kick > 1000 && !document.hidden){ kick = now; const v = VID; v.play().then(() => { window.__heroPlay = 'ok'; }, e => { window.__heroPlay = e.name; if (e.name === 'NotAllowedError') scrub(v); }); }
+    if (DBG){
+      dbgN++; if (now - dbgT > 1000){ const fps = Math.round(dbgN*1000/(now-dbgT)); dbgN = 0; dbgT = now; dbgS = seeks; seeks = 0; dbgF.push(fps); if (dbgF.length === 9 && /[?&]report\b/.test(location.search)) fetch('/_fps?' + new URLSearchParams({fps: dbgF.slice(4).join('-'), q: Q, tag: (location.search.match(/tag=(\w+)/)||[])[1], ua: (navigator.userAgent.match(/Firefox|Version\/[\d.]+ Safari|Chrome/)||[''])[0]})).catch(()=>{});
+        DBG.textContent = Object.entries(PROF).map(([k,v]) => k+' '+v.toFixed(1)).join(' · ') + '\n' + `fps ${fps} · Q ${Q} · t ${t.toFixed(2)} · err ${window.__heroErr||'-'} · video ${VID ? VID.currentSrc.split('/').pop()+' rs'+VID.readyState+' ct'+VID.currentTime.toFixed(1)+(VID.paused?' PAUSE':'')+(VID.error?' E'+VID.error.code:'')+' play:'+(window.__heroPlay||'?')+' seeks/s '+dbgS+' m'+(+VID.muted)+' dom'+(+VID.isConnected) : 'aucune'} · ${W}x${H}@${DPR}`; }
+    }
     requestAnimationFrame(loop);
   };
-  let last = 0, seen = 0, sum = 0, n = 0;
-  const lower = () => { Q = Math.max(.5, Q*.75); window.__heroQ = Q; seen = 0; sum = 0; n = 0; loaded = ''; resize(); useImg(); };
+  // ?debug : petit relevé à l'écran pour diagnostiquer un navigateur (images/s, qualité, état de la vidéo)
+  let DBG = null, dbgN = 0, dbgT = 0, dbgS = 0; const dbgF = [];
+  if (/[?&]debug\b/.test(location.search)){ DBG = document.createElement('div');
+    DBG.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:99999;background:#000c;color:#0f0;font:12px/1.4 monospace;padding:6px 8px;max-width:90vw;white-space:pre-wrap';
+    document.body.appendChild(DBG); }
+  let last = 0, since = performance.now(), sum = 0, n = 0, bad = 0, kick = 0;
+  const lower = now => { Q = Math.max(.5, Q*.75); window.__heroQ = Q; since = now || performance.now(); sum = 0; n = 0; bad = 0; loaded = ''; resize(); useImg(); };
+  // Lecture refusée (mode économie d'énergie, lecture automatique désactivée) : on fait avancer la vidéo
+  // nous-mêmes, image par image, sans la « lire ». Dès que la lecture redevient possible, elle reprend normalement.
+  let scrubbing = null, seeks = 0, lastSeek = 0;
+  const scrub = v => {
+    // image par image, la 1080p suffit et se positionne plus vite que la 4K
+    if (!lowPower){ lowPower = true; if (/-4k\./.test(v.currentSrc)){ loaded = ''; useImg(); return; } }
+    if (scrubbing === v && performance.now() - lastSeek < 1500) return;  // déjà en cours
+    if (!isFinite(v.duration) || v.readyState < 1) return;               // pas encore chargée : on réessaiera
+    scrubbing = v; const t0 = performance.now();
+    const next = () => {
+      if (VID !== v || !v.paused || !visible || !isFinite(v.duration)){ scrubbing = null; return; }
+      seeks++; lastSeek = performance.now();
+      v.currentTime = ((performance.now() - t0)/1000) % Math.max(.1, v.duration - .05);
+    };
+    // une douzaine d'images par seconde suffit pour la houle et ménage la batterie
+    v.onseeked = () => { if (scrubbing === v) setTimeout(next, Math.max(0, 80 - (performance.now() - lastSeek))); };
+    next();
+  };
+  // au premier geste de l'utilisateur, on relance la vidéo si elle était bloquée
+  const wake = () => { if (VID && VID.paused) VID.play().catch(()=>{}); };
+  ['pointerdown','touchstart','keydown','wheel','scroll'].forEach(e => addEventListener(e, wake, {passive:true}));
   window.__heroLower = lower;
-  const start_ = () => { if (!running){ running = true; seen = 0; requestAnimationFrame(loop); } };
+  const start_ = () => { if (!running){ running = true; since = performance.now(); sum = 0; n = 0; requestAnimationFrame(loop); } };
   new IntersectionObserver(es => { visible = es[0].isIntersecting; if (visible) start_(); }).observe(hero);
   addEventListener('resize', resize);
   if (window.ResizeObserver) new ResizeObserver(() => { if (cv.clientWidth !== W || cv.clientHeight !== H) resize(); }).observe(cv);
