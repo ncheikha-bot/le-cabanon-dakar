@@ -425,7 +425,7 @@
     const cn = navigator.connection, slow = cn && (cn.saveData || /(^|-)2g|3g/.test(cn.effectiveType||''));
     const V = (S.HI && !slow && !lowPower && Q === 1 && innerWidth*(devicePixelRatio||1) >= 2200 && !/[?&]sd\b/.test(location.search)) ? S.HI : S;
     if (V !== S){ VFIT = V.VFIT; VCOL = V.VCOL; }
-    if (S.VIDEO && !reduce && !FF && !(S.MOBILE && slow) && !/[?&]nov\b/.test(location.search)){
+    if (S.VIDEO && !reduce && !(FF && FFNOV) && !(S.MOBILE && slow) && !/[?&]nov\b/.test(location.search)){
       if (!VID){ VID = document.createElement('video'); VID.muted = true; VID.defaultMuted = true; VID.loop = true; VID.autoplay = true; VID.playsInline = true;
         VID.setAttribute('muted',''); VID.setAttribute('playsinline',''); VID.setAttribute('autoplay',''); VID.setAttribute('loop',''); VID.preload = 'auto';
         VID.setAttribute('aria-hidden','true'); VID.tabIndex = -1;
@@ -433,7 +433,8 @@
         // on la place dans le hero, minuscule et quasi transparente (elle est redessinée dans le canvas)
         VID.style.cssText = 'position:absolute;left:0;top:0;width:8px;height:8px;opacity:.01;pointer-events:none';
         cv.parentNode.insertBefore(VID, cv); }
-      if (!VID.src.endsWith(V.VIDEO)) VID.src = V.VIDEO;
+      const VSRC = (location.search.match(/[?&]vsrc=([\w.\/-]+)/)||[])[1] || V.VIDEO;
+      if (!VID.src.endsWith(VSRC)) VID.src = VSRC;
       VID.play().catch(()=>{});
     } else if (VID){ VID.pause(); VID.remove(); VID = null; }
     ready = true; buildMask(); layout();
@@ -441,6 +442,11 @@
   // Firefox : dessiner une vidéo dans le canvas et le mode de fusion « screen » y sont très lents (mesuré : 11 images/s
   // avec la vidéo, 25 à 30 sans). On y garde donc la mer fixe et un halo additif.
   const FF = /Firefox\//.test(navigator.userAgent) && !/[?&]ffvideo\b/.test(location.search);
+  const FFNOV = /[?&]ffnov\b/.test(location.search);
+  // intervalle (ms) entre deux copies de la vidéo et échelle du tampon ; 0 = vidéo dessinée directement à chaque image
+  const SEA_MS = +((location.search.match(/[?&]seams=(\d+)/)||[])[1] || (FF ? 160 : 0));
+  const SEA_K = +((location.search.match(/[?&]seak=([\d.]+)/)||[])[1] || 1);
+  let seaBuf = null, seaOld = null, seaAt = 0, seaN = 0;
   const QFIX = +((location.search.match(/[?&]q=([\d.]+)/)||[])[1]||0);
   let lowPower = false;  // lecture vidéo refusée par le navigateur (mode économie d'énergie)
   let Q = QFIX || (/Firefox\//.test(navigator.userAgent) ? .75 : 1);  // qualité de rendu, abaissée automatiquement si le navigateur n'arrive pas à suivre
@@ -580,7 +586,9 @@
   }
 
   let t = 0, start = performance.now();
+  const TFIX = +((location.search.match(/[?&]t=([\d.]+)/)||[])[1]||0);
   function targetT(now){
+    if (TFIX) return TFIX;
     const intro = reduce ? 1 : smooth(0, 1, (now-start)/5000);
     const base = 0.22 * intro;
     const span = Math.max(1, hero.offsetHeight - innerHeight);
@@ -595,6 +603,9 @@
     const w = Math.min(W, Math.ceil(rx+rw)) - x0, h = Math.min(H, Math.ceil(ry+rh)) - y0;
     if (w <= 0 || h <= 0) return;
     const off = starLayer.getContext('2d', CTXOPT);
+    // on vide aussi une marge autour : quand le canvas n'est pas à une échelle entière (Firefox, Safari zoomé),
+    // le bord du rectangle est lissé avec les pixels voisins du calque, et d'anciens restes dessinaient un fin cadre
+    off.clearRect(x0-3,y0-3,w+6,h+6);
     off.save(); off.beginPath(); off.rect(x0,y0,w,h); off.clip();
     off.globalCompositeOperation = 'source-over'; off.clearRect(x0,y0,w,h);
     paint(off);
@@ -634,11 +645,31 @@
       const vx = L.ox + VFIT[0]*L.dw, vy = L.oy + VFIT[1]*L.dh, vw = L.dw*VFIT[2], vh = L.dh*VFIT[2];
       // on ne garde que la bande de mer (découpe), la vidéo est dessinée entière : plus rapide qu'un recadrage dans Safari
       ctx.beginPath(); ctx.rect(L.ox, by, L.dw, bh); ctx.clip();
+      if (SEA_MS){
+        // Firefox : copier une image de la vidéo dans le canvas y est coûteux. On ne le fait que quelques fois par seconde,
+        // dans un tampon de la taille de la bande de mer, que l'on repose ensuite à chaque image (très rapide).
+        const bw = Math.max(1, Math.round(L.dw*SEA_K)), bhh = Math.max(1, Math.round(bh*SEA_K));
+        if (!seaBuf){ seaBuf = document.createElement('canvas'); seaOld = document.createElement('canvas'); }
+        if (seaBuf.width !== bw || seaBuf.height !== bhh){ seaBuf.width = seaOld.width = bw; seaBuf.height = seaOld.height = bhh; seaAt = 0; seaN = 0; }
+        if (now - seaAt >= SEA_MS){
+          seaAt = now; seaN++; [seaBuf, seaOld] = [seaOld, seaBuf];
+          const c = seaBuf.getContext('2d');
+          c.globalCompositeOperation = 'copy'; c.globalAlpha = 1;
+          c.drawImage(VID, (vx-L.ox)*SEA_K, (vy-by)*SEA_K, vw*SEA_K, vh*SEA_K);
+          if (VCOL[0] >= .01){ c.globalCompositeOperation = 'lighter'; c.globalAlpha = VCOL[0]; c.drawImage(seaBuf, 0, 0); c.globalAlpha = 1; }
+          c.globalCompositeOperation = 'multiply'; c.fillStyle = `rgb(${VCOL[1]},${VCOL[2]},${VCOL[3]})`; c.fillRect(0, 0, bw, bhh);
+        }
+        // fondu entre les deux dernières copies : la houle reste fluide malgré le petit nombre d'images
+        const k = seaN > 1 ? Math.min(1, (now - seaAt)/SEA_MS) : 1;
+        if (k < 1) ctx.drawImage(seaOld, L.ox, by, L.dw, bh);
+        ctx.globalAlpha = k; ctx.drawImage(seaBuf, L.ox, by, L.dw, bh); ctx.globalAlpha = 1;
+      } else {
       ctx.drawImage(VID, vx, vy, vw, vh);
       // mise au ton de la photo
       if (VCOL[0] >= .01){ ctx.globalCompositeOperation = 'lighter'; ctx.globalAlpha = VCOL[0]; ctx.drawImage(VID, vx, vy, vw, vh); ctx.globalAlpha = 1; }
       ctx.globalCompositeOperation = 'multiply'; ctx.fillStyle = `rgb(${VCOL[1]},${VCOL[2]},${VCOL[3]})`; ctx.fillRect(L.ox, by, L.dw, bh);
       ctx.globalCompositeOperation = 'source-over';
+      }
       // rochers et rivage reposés par-dessus la vidéo
       ctx.drawImage(cut, L.ox, by, L.dw, bh);
       ctx.restore();
@@ -836,6 +867,26 @@
     DBG.style.cssText = 'position:fixed;left:8px;bottom:8px;z-index:99999;background:#000c;color:#0f0;font:12px/1.4 monospace;padding:6px 8px;max-width:90vw;white-space:pre-wrap';
     document.body.appendChild(DBG); }
   let last = 0, since = performance.now(), sum = 0, n = 0, bad = 0, kick = 0;
+  // ?probe : envoie au serveur local une vue du canvas autour du soleil (diagnostic d'un navigateur qu'on ne peut pas regarder)
+  if (/[?&]probe\b/.test(location.search)) setTimeout(async () => {
+    try {
+      const tag = (location.search.match(/[?&]tag=(\w+)/)||[])[1] || 'x';
+      if (/[?&]time\b/.test(location.search)){
+        // coût d'un dessin, mesuré sur 16 images espacées (la vidéo avance entre deux)
+        const ms = []; for (let i = 0; i < 16; i++){ await new Promise(r => setTimeout(r, 120)); const a0 = performance.now(); draw(a0); ctx.getImageData(0,0,1,1); ms.push(performance.now() - a0); }
+        ms.sort((x,y) => x-y);
+        await fetch(`/_probe?tag=${tag}&k=time&med=${ms[8].toFixed(1)}&min=${ms[0].toFixed(1)}&max=${ms[15].toFixed(1)}&Q=${Q}&vid=${VID ? VID.readyState+'_'+VID.paused+'_'+VID.currentTime.toFixed(2)+'_'+VID.videoWidth : 'none'}&hidden=${document.hidden}`).catch(()=>{});
+        return;
+      }
+      const now = performance.now(); for (let i = 0; i < 4; i++) draw(now);
+      const sc = cv.width / W, px = L.px(SUN[0]), py = L.py(SUN[1]), HW = 120;
+      const a = document.createElement('canvas'); a.width = a.height = Math.round(2*HW*sc);
+      a.getContext('2d').drawImage(cv, Math.round((px-HW)*sc), Math.round((py-HW*.6)*sc), a.width, a.height, 0, 0, a.width, a.height);
+      const d = a.toDataURL('image/jpeg', .85).split(',')[1], N = Math.ceil(d.length/6000);
+      await fetch(`/_probe?tag=${tag}&k=info&Q=${Q}&dpr=${devicePixelRatio}&W=${W}&H=${H}&t=${t.toFixed(3)}&n=${N}&err=${encodeURIComponent(window.__heroErr||'-')}`).catch(()=>{});
+      for (let i = 0; i < N; i++) await fetch(`/_probe?tag=${tag}&k=sun&i=${i}&n=${N}&d=${encodeURIComponent(d.slice(i*6000,(i+1)*6000))}`).catch(()=>{});
+    } catch(e){ fetch('/_probe?k=err&m=' + encodeURIComponent(e.message)).catch(()=>{}); }
+  }, 6000);
   const lower = now => { Q = Math.max(.5, Q*.75); window.__heroQ = Q; since = now || performance.now(); sum = 0; n = 0; bad = 0; loaded = ''; resize(); useImg(); };
   // Lecture refusée (mode économie d'énergie, lecture automatique désactivée) : on fait avancer la vidéo
   // nous-mêmes, image par image, sans la « lire ». Dès que la lecture redevient possible, elle reprend normalement.
