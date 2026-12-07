@@ -19,6 +19,36 @@ MAPS = 'https://maps.google.com/?q=Le+Cabanon+Dakar'
 ORK = 'https://le-cabanon.orkestro.sn'
 TBC = '<span class="tbc">[à confirmer]</span>'
 
+# ── Mesure Google (05_plan_de_mesure_dev.md § 5.3–5.5) ─────────────────────────
+# À renseigner dès que DSL les transmet. Tant que GA4_ID et ADS_ID sont vides,
+# aucune balise Google n'est émise (les clics et la réf. WhatsApp marchent quand même).
+GA4_ID = ''            # ex. 'G-ABC123XYZ'
+ADS_ID = ''            # ex. 'AW-123456789'
+ADS_CONV = {           # libellés de conversion Ads (partie après le « / »)
+    'whatsapp_click': '',    # ex. 'AbCdEfGhIj' → AW-123456789/AbCdEfGhIj
+    'phone_click': '',
+    'directions_click': '',
+}
+
+def gtag_head():
+    """Consent Mode v2 (refus par défaut) + gtag.js. Vide tant qu'aucun identifiant n'est renseigné."""
+    ids = [i for i in (GA4_ID, ADS_ID) if i]
+    if not ids:
+        return ''
+    conv = {k: f'{ADS_ID}/{v}' for k, v in ADS_CONV.items() if ADS_ID and v}
+    cfg = ''.join(f"gtag('config','{i}');" for i in ids)
+    return f'''<script>
+window.dataLayer=window.dataLayer||[];function gtag(){{dataLayer.push(arguments);}}
+gtag('consent','default',{{ad_storage:'denied',analytics_storage:'denied',ad_user_data:'denied',ad_personalization:'denied',wait_for_update:500}});
+(function(){{var K='cabanon-consent',on=function(c){{var v=c?'granted':'denied';gtag('consent','update',{{ad_storage:v,analytics_storage:v,ad_user_data:v,ad_personalization:v}});}};
+try{{var v=JSON.parse(localStorage.getItem(K));if(v&&Date.now()-v.t<182*864e5&&v.c==='accept')on(true);}}catch(e){{}}
+document.addEventListener('cabanon:consent',function(e){{on(e.detail==='accept');}});}})();
+window.CBN_CONV={json.dumps(conv)};
+</script>
+<script async src="https://www.googletagmanager.com/gtag/js?id={ids[0]}"></script>
+<script>gtag('js',new Date());{cfg}</script>
+'''
+
 def wa(msg='Bonjour Le Cabanon, je souhaite réserver une table.'):
     return WA + urllib.parse.quote(msg)
 
@@ -60,7 +90,7 @@ def head(p):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>{p['title']}</title>
+{gtag_head()}<title>{p['title']}</title>
 <meta name="description" content="{p['desc']}">
 <link rel="canonical" href="{canon}">
 <link rel="alternate" hreflang="fr" href="{canon}">
@@ -115,7 +145,7 @@ def footer(active):
       <p class="big">Réservez votre table <em style="color:var(--laiton-clair)">face à l'océan</em></p>
       <a class="btn btn-primary" href="{wa()}">{I_WA}Réserver sur WhatsApp</a>
     </div>
-    <div><h3>Le Cabanon Dakar</h3><p>Corniche des Almadies<br>Pointe des Almadies, Dakar, Sénégal<br><a href="{TEL}">{TEL_N}</a><br>WhatsApp <a href="{wa()}">{WA_N}</a><br><a href="{MAPS}">Itinéraire →</a></p></div>
+    <div><h3>Le Cabanon Dakar</h3><p>Corniche des Almadies<br>Pointe des Almadies, Dakar, Sénégal<br><a href="{TEL}">{TEL_N}</a><br>WhatsApp <a href="{wa()}">{WA_N}</a><br><a data-directions href="{MAPS}">Itinéraire →</a></p></div>
     <div><h3>Horaires</h3><ul><li>Mar – sam · 12h – minuit</li><li>Dimanche · 12h – 20h</li><li>Lundi · fermé</li></ul></div>
     <div class="nav-foot"><h3>Le site</h3><ul>{links}</ul></div>
     <div><h3>Suivre</h3><ul><li><a href="https://www.instagram.com/lecabanondakar/" rel="noopener" target="_blank">Instagram</a></li><li><a href="https://www.tiktok.com/@lecabanondakar" rel="noopener" target="_blank">TikTok</a></li><li><a href="https://www.facebook.com/lecabanondakar">Facebook</a></li><li><a href="https://www.tripadvisor.fr/Restaurant_Review-g293831-d14082560-Reviews-Le_Cabanon_Dakar-Dakar_Dakar_Region.html" rel="noopener" target="_blank">Tripadvisor</a></li><li><a href="{MAPS}">Google Maps</a></li></ul></div>
@@ -142,7 +172,7 @@ def footer(active):
 <nav class="mobile-bar" aria-label="Réserver">
   <a href="{wa()}">{I_WA}WhatsApp</a>
   <a href="{TEL}">{I_TEL}Appeler</a>
-  <a href="{MAPS}">{I_PIN}Itinéraire</a>
+  <a data-directions href="{MAPS}">{I_PIN}Itinéraire</a>
 </nav>
 '''
 
@@ -439,7 +469,7 @@ def page_index():
           <dt>Cuisine</dt><dd>Gastronomique et créative, produits locaux et de la mer</dd>
           <dt>Prix moyen</dt><dd>15 800 à 25 000 FCFA par personne, selon vos choix · menu lunch dès 12 800 FCFA</dd>
           <dt>Horaires</dt><dd>Mardi au samedi, 12h – minuit · Dimanche, 12h – 20h · Fermé le lundi</dd>
-          <dt>Adresse</dt><dd>Corniche des Almadies, Dakar · <a href="{MAPS}">Itinéraire Google Maps</a></dd>
+          <dt>Adresse</dt><dd>Corniche des Almadies, Dakar · <a data-directions href="{MAPS}">Itinéraire Google Maps</a></dd>
           <dt>Réserver</dt><dd><a href="{wa()}">WhatsApp {WA_N}</a> · téléphone <a href="{TEL}">{TEL_N}</a></dd>
         </dl>
       </div>
@@ -902,7 +932,7 @@ def page_cabanon():
           <dt>Prix moyen</dt><dd>15 800 à 25 000 FCFA par personne, selon vos choix</dd>
           <dt>Menu lunch</dt><dd>Du mardi au vendredi · entrée + plat ou plat + dessert 12 800 FCFA · entrée + plat + dessert 15 800 FCFA</dd>
           <dt>Horaires</dt><dd>Mardi au samedi, 12h – minuit · Dimanche, 12h – 20h · Fermé le lundi</dd>
-          <dt>Adresse</dt><dd>Corniche des Almadies, Dakar, Sénégal · repère : pointe des Almadies {TBC} · <a href="{MAPS}">Itinéraire</a></dd>
+          <dt>Adresse</dt><dd>Corniche des Almadies, Dakar, Sénégal · repère : pointe des Almadies {TBC} · <a data-directions href="{MAPS}">Itinéraire</a></dd>
           <dt>Parking</dt><dd>Parking accessible sur place</dd>
           <dt>Réservation</dt><dd><a href="{wa()}">WhatsApp {WA_N}</a> · téléphone <a href="{TEL}">{TEL_N}</a></dd>
           <dt>Capacité</dt><dd>120 couverts en terrasse, 50 en salle</dd>
@@ -1013,7 +1043,7 @@ def page_reserver():
       <div class="contact-list">
         <a class="contact" href="{wa()}">{I_WA}<div><b>WhatsApp</b><span>Le plus rapide · {WA_N}</span></div></a>
         <a class="contact" href="{TEL}">{I_TEL}<div><b>Appeler</b><span>{TEL_N} · pendant les heures d'ouverture</span></div></a>
-        <a class="contact" href="{MAPS}">{I_PIN}<div><b>Itinéraire</b><span>Corniche des Almadies, Dakar</span></div></a>
+        <a class="contact" data-directions href="{MAPS}">{I_PIN}<div><b>Itinéraire</b><span>Corniche des Almadies, Dakar</span></div></a>
         <a class="contact" href="mailto:lecabanondakar@gmail.com">{I_MAIL}<div><b>E-mail</b><span>lecabanondakar@gmail.com · groupes et devis</span></div></a>
       </div>
       <div class="sun-card compact" data-sun>
@@ -1053,7 +1083,7 @@ def page_reserver():
       <div class="sec-head"><div><span class="eyebrow">Venir au Cabanon</span><h2>Sur la pointe <em>des Almadies</em></h2></div></div>
       <p style="color:var(--texte-doux);margin-bottom:16px">Le Cabanon se trouve sur la Corniche des Almadies, à l'extrémité ouest de Dakar, à environ 20 minutes du Plateau et 10 minutes de Ngor et de Ouakam, hors heures de pointe.</p>
       <p style="color:var(--texte-doux);margin-bottom:16px">Repère : <strong>pointe des Almadies</strong>, côté océan {TBC}. Parking accessible sur place. Taxis et VTC déposent à l'entrée.</p>
-      <a class="btn btn-dark" href="{MAPS}">Ouvrir dans Google Maps</a>
+      <a class="btn btn-dark" data-directions href="{MAPS}">Ouvrir dans Google Maps</a>
     </div>
     <div class="map reveal"><iframe title="Le Cabanon Dakar sur Google Maps" src="https://maps.google.com/maps?q=Le%20Cabanon%20Dakar%20Almadies&z=14&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div>
   </div>

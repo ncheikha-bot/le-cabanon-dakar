@@ -49,6 +49,39 @@
     if (!read()) setTimeout(() => show(true), 1800);
   }
 
+  /* Mesure Google Ads (05_plan_de_mesure_dev.md § 5.4–5.5)
+     Référence de campagne : utm_content=G-xx (ou gclid seul → G-ADS), gardée 7 jours,
+     ajoutée au message WhatsApp pré-rempli. Sans référence, le message reste inchangé. */
+  let ref = null;
+  try {
+    const K = 'cbn_ref', q = new URLSearchParams(location.search), c = q.get('utm_content') || '';
+    if (/^(G-|PMX)/.test(c)) ref = c.indexOf('G-') === 0 ? c : 'G-' + c;
+    else if (q.get('gclid')) ref = 'G-ADS';
+    if (ref) localStorage.setItem(K, JSON.stringify({r: ref, t: Date.now()}));
+    else { const v = JSON.parse(localStorage.getItem(K) || 'null'); if (v && Date.now() - v.t < 7 * 864e5) ref = v.r; }
+  } catch (e) {}
+  window.CBN_REF = () => ref || 'WEB';
+  const isWA = h => /^https:\/\/(wa\.me|api\.whatsapp\.com)\//.test(h);
+  if (ref) document.querySelectorAll('a[href]').forEach(a => {
+    if (!isWA(a.href)) return;
+    try {
+      const u = new URL(a.href), t = u.searchParams.get('text') || '';
+      if (t.indexOf('(réf.') < 0 && t.indexOf('(ref.') < 0) { u.searchParams.set('text', (t ? t + ' ' : '') + (EN ? '(ref. ' : '(réf. ') + ref + ')'); a.href = u.toString().replace(/\+/g, '%20'); }
+    } catch (e) {}
+  });
+  const where = a => a.dataset.location
+    || (a.closest('.mobile-bar') ? 'sticky_bar' : a.closest('header') ? 'header' : a.closest('footer') ? 'footer'
+      : a.closest('.page-hero, .hero, .hero-intro') ? 'hero' : a.closest('.cta-band') ? 'cta_band' : a.closest('.contact, .contacts') ? 'contact' : 'body');
+  document.addEventListener('click', e => {
+    const a = e.target.closest && e.target.closest('a[href]'); if (!a) return;
+    const h = a.getAttribute('href');
+    const ev = isWA(h) ? 'whatsapp_click' : /^tel:/.test(h) ? 'phone_click' : a.hasAttribute('data-directions') ? 'directions_click' : null;
+    if (!ev || typeof window.gtag !== 'function') return;
+    window.gtag('event', ev, {link_location: where(a), page_path: location.pathname, lang: EN ? 'en' : 'fr', ref: window.CBN_REF(), transport_type: 'beacon'});
+    const conv = (window.CBN_CONV || {})[ev];
+    if (conv) window.gtag('event', 'conversion', {send_to: conv, transport_type: 'beacon'});
+  }, true);
+
   /* Révélations au scroll */
   const io = new IntersectionObserver(es => es.forEach(e => {
     if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); }
