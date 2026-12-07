@@ -1317,66 +1317,6 @@
      "allergens": [
       "poisson"
      ],
-     "description": "Thiof de la pêche du jour, cuit entier au four à bois pour une peau saisie et une chair fondante, parfumée par la fumée du bois.",
-     "happyHour": null,
-     "id": "m02a1c218d4e787122bb509ef",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/bf90dfcc-bb55-4245-a545-05542fb78e35.webp",
-     "isAvailable": true,
-     "isChefSuggestion": false,
-     "menuCourses": [],
-     "name": "Pêche du jour au four à bois",
-     "optionGroups": [
-      {
-       "maxSelect": 1,
-       "minSelect": 1,
-       "name": "GARNITURES",
-       "options": [
-        {
-         "name": "FRITES",
-         "priceDelta": 0
-        },
-        {
-         "name": "PUREE",
-         "priceDelta": 0
-        },
-        {
-         "name": "GRATIN DE POMME DE TERRE",
-         "priceDelta": 0
-        },
-        {
-         "name": "LEGUMES",
-         "priceDelta": 0
-        },
-        {
-         "name": "RIZ",
-         "priceDelta": 0
-        },
-        {
-         "name": "ALLOCO",
-         "priceDelta": 0
-        },
-        {
-         "name": "SALADE",
-         "priceDelta": 0
-        }
-       ],
-       "required": true
-      }
-     ],
-     "price": 15800,
-     "tags": [
-      "poisson",
-      "pêche du jour",
-      "four à bois",
-      "grill",
-      "thiof"
-     ]
-    },
-    {
-     "allergens": [
-      "poisson"
-     ],
      "description": "Badèche fraîchement pêchée, cuite entière au four à bois pour une peau grillée et une chair blanche fondante. Selon l'arrivage du jour.",
      "happyHour": null,
      "id": "md2e483dd6f3546142f93cb42",
@@ -1430,6 +1370,66 @@
       "pêche du jour",
       "four à bois",
       "grillé"
+     ]
+    },
+    {
+     "allergens": [
+      "poisson"
+     ],
+     "description": "Filet de Coryphène du jour, cuit entier au four à bois pour une peau saisie et une chair fondante.",
+     "happyHour": null,
+     "id": "m02a1c218d4e787122bb509ef",
+     "imageSource": "AI_ENHANCED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/bf90dfcc-bb55-4245-a545-05542fb78e35.webp",
+     "isAvailable": true,
+     "isChefSuggestion": false,
+     "menuCourses": [],
+     "name": "Pêche du jour Coryphène",
+     "optionGroups": [
+      {
+       "maxSelect": 1,
+       "minSelect": 1,
+       "name": "GARNITURES",
+       "options": [
+        {
+         "name": "FRITES",
+         "priceDelta": 0
+        },
+        {
+         "name": "PUREE",
+         "priceDelta": 0
+        },
+        {
+         "name": "GRATIN DE POMME DE TERRE",
+         "priceDelta": 0
+        },
+        {
+         "name": "LEGUMES",
+         "priceDelta": 0
+        },
+        {
+         "name": "RIZ",
+         "priceDelta": 0
+        },
+        {
+         "name": "ALLOCO",
+         "priceDelta": 0
+        },
+        {
+         "name": "SALADE",
+         "priceDelta": 0
+        }
+       ],
+       "required": true
+      }
+     ],
+     "price": 15800,
+     "tags": [
+      "poisson",
+      "pêche du jour",
+      "four à bois",
+      "grill",
+      "thiof"
      ]
     },
     {
@@ -4130,12 +4130,12 @@
      "description": "Champagne Brut de la maison Louis Roederer, servi bien frais à table. Une bulle fine pour accompagner vos célébrations et vos moments à partager.",
      "happyHour": null,
      "id": "mae6b811d75a9645e4421e218",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/08feeab3-af02-4acb-b9cc-f16881a004a9.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/9495e4b0-ced7-4c1c-9b4b-a8d152eae373.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Louis Roederer",
+     "name": "Louis Roederer - Brut",
      "optionGroups": [],
      "price": 195000,
      "tags": [
@@ -4200,11 +4200,11 @@
      "happyHour": null,
      "id": "md69a93b6bb94f9dd47dc6b87",
      "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/3634667a-2791-4bd7-8356-dbf026b718f1.webp",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/becdd39f-68c2-4353-a9ec-e86db10e760c.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Bollinger",
+     "name": "Bollinger rosé",
      "optionGroups": [],
      "price": 210000,
      "tags": [
@@ -4265,7 +4265,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Champagne millésimé 2015 de la maison Louis Roederer, fondée en 1776. Une bouteille d'une seule année de récolte, à partager pour vos célébrations.",
+     "description": "Champagne rosé millésimé 2015 de la maison Louis Roederer, fondée en 1776. Une bouteille d'une seule année de récolte, à partager pour vos célébrations.",
      "happyHour": null,
      "id": "ma2e5d9a93b7a432835cff1d2",
      "imageSource": "AI_ENHANCED",
@@ -4273,7 +4273,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Louis Roederer - 2015",
+     "name": "Louis Roederer rosé - 2015",
      "optionGroups": [],
      "price": 239000,
      "tags": [
@@ -4291,8 +4291,8 @@
      "description": "Champagne rosé de la maison Ruinart, fondée en 1729. Des bulles fines à partager pour accompagner vos célébrations.",
      "happyHour": null,
      "id": "m1501071533a8c591b3cf368a",
-     "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/d50e3db6-eaae-4c1a-b318-7dea9728db65.webp",
+     "imageSource": "AI_GENERATED",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/0838dec6-eab8-4578-9397-4d33d4d24fd8.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -4315,11 +4315,11 @@
      "happyHour": null,
      "id": "mf3b90ca6e197c4ec2d6ae802",
      "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/f839ba8c-33f5-4ca5-9156-f309fa819a61.webp",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/ac3df8aa-ae82-4083-bdc5-0a9a08a0e523.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Veuve Cliquot",
+     "name": "Veuve Cliquot rosé",
      "optionGroups": [],
      "price": 170000,
      "tags": [
@@ -4342,7 +4342,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Corner DOGG - Valdobbiadenne",
+     "name": "Procecco Corner DOGG - Valdobbiadenne",
      "optionGroups": [],
      "price": 38000,
      "tags": [
@@ -4396,7 +4396,7 @@
      "menuCourses": [],
      "name": "Coupe de Champagne",
      "optionGroups": [],
-     "price": 14000,
+     "price": 12000,
      "tags": [
       "champagne",
       "vin au verre",
@@ -4525,14 +4525,14 @@
      "description": "Un gris de la gamme Terre Marine servi au verre : nez frais et agrumé, sur des notes de framboise et d'amande fraîche. À déguster bien frais.",
      "happyHour": null,
      "id": "m206e13afb8099b8ae3500350",
-     "imageSource": "AI_GENERATED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/e4393acd-6e86-49e9-898c-b242a40327d8.webp",
+     "imageSource": "UPLOAD",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/08c0053d-1277-43e0-bf6f-e9c92228b13e.jpg",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
      "name": "V.v Terre Marine Gris",
      "optionGroups": [],
-     "price": 9800,
+     "price": 5900,
      "tags": [
       "vin",
       "vin gris",
@@ -4644,7 +4644,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Les Petits Clément, un vin rouge qui associe le merlot et le duras, cépage du Sud-Ouest. Une bouteille à partager autour d'un repas.",
+     "description": "Côtes du Tarn, Les Petits Clément, un vin rouge qui associe le merlot et le duras, cépage du Sud-Ouest. Une bouteille à partager autour d'un repas.",
      "happyHour": null,
      "id": "m770656541d137b6713576f57",
      "imageSource": "AI_ENHANCED",
@@ -4667,7 +4667,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Vin rouge de cépage Merlot signé Famille Cros-Pujol, mis en bouteille à la propriété en France. Une bouteille à partager pour accompagner votre repas.",
+     "description": "Pays d'Oc, Vin rouge de cépage Merlot signé Famille Cros-Pujol, mis en bouteille à la propriété en France. Une bouteille à partager pour accompagner votre repas.",
      "happyHour": null,
      "id": "m0e3cf15f5f666e75a02d1233",
      "imageSource": "AI_ENHANCED",
@@ -4690,7 +4690,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Vin rouge du Château La Négly, cuvée « La Côte », AOP La Clape en Languedoc. Une bouteille de la Famille Paux-Rosset à partager autour d'un repas.",
+     "description": "AOP La Clape en Languedoc, Vin rouge du Château La Négly, cuvée « La Côte ». Une bouteille de la Famille Paux-Rosset à partager autour d'un repas.",
      "happyHour": null,
      "id": "m18e117058e72c0ea9db49472",
      "imageSource": "UPLOAD",
@@ -4713,7 +4713,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Bouteille de Purple « The Original » Malbec du Château Lagrezette, un vin rouge issu du cépage malbec. À partager autour d'un bon repas.",
+     "description": "Cahors, Bouteille de Purple « The Original » Malbec du Château Lagrezette, un vin rouge issu du cépage malbec. À partager autour d'un bon repas.",
      "happyHour": null,
      "id": "md21eb31ff3c219cbb6b2c831",
      "imageSource": "UPLOAD",
@@ -4802,7 +4802,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Vin rouge bio du Domaine des Homs, cuvée Paul millésime 2019, AOP Minervois signée par le vigneron Jean-Marc de Crozals. Une bouteille languedocienne à partager à table.",
+     "description": "AOP Minervois, Vin rouge bio du Domaine des Homs, cuvée Paul millésime 2019, signée par le vigneron Jean-Marc de Crozals. Une bouteille languedocienne à partager à table.",
      "happyHour": null,
      "id": "mf71f1a99b891f12e02168969",
      "imageSource": "UPLOAD",
@@ -4846,7 +4846,7 @@
     },
     {
      "allergens": [],
-     "description": "Mas de Daumas Gassac 2017/2019",
+     "description": "Hérault, Fins arômes de garrigue, thym, romarin ainsi que des notes de fruits rouges et de réglisse. Un Must !",
      "happyHour": null,
      "id": "m4cc2dffcd447fc0d7b69ff55",
      "imageSource": "AI_ENHANCED",
@@ -4886,7 +4886,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Saint-Nicolas-de-Bourgueil AOC « La Gardière », millésime 2014, signé Jacques & Vincent Mabileau et mis en bouteille au domaine. Un rouge de Loire à partager à table.",
+     "description": "Loire, Saint-Nicolas-de-Bourgueil AOC « La Gardière », millésime 2014, signé Jacques & Vincent Mabileau et mis en bouteille au domaine. Un rouge de Loire à partager à table.",
      "happyHour": null,
      "id": "mbdbfe432275c1a1978f5cf36",
      "imageSource": "AI_ENHANCED",
@@ -5299,7 +5299,7 @@
      "menuCourses": [],
      "name": "Chorey Lés Beaunes - Nuiton Beaunoy 2018/19",
      "optionGroups": [],
-     "price": 56800,
+     "price": 69800,
      "tags": [
       "vin rouge",
       "Bourgogne",
@@ -5402,7 +5402,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Château Haut-Bessac, millésime 2022 : un vin rouge servi en bouteille, à partager à table pour accompagner viandes et plats mijotés.",
+     "description": "Bordeaux, Graves de vayres, Château Haut-Bessac, millésime 2022 : un vin rouge servi en bouteille, à partager à table pour accompagner viandes et plats mijotés.",
      "happyHour": null,
      "id": "m11a7fd70b521b4d99ed755e8",
      "imageSource": "AI_GENERATED",
@@ -5447,7 +5447,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un Pauillac rouge millésime 2018, Château Les Artigues, pour accompagner viandes rouges et plats en sauce. Bouteille à partager à table.",
+     "description": "Un Médoc rouge millésime 2018, Château Les Artigues, pour accompagner viandes rouges et plats en sauce. Bouteille à partager à table.",
      "happyHour": null,
      "id": "mac559b4a7a1003961c621007",
      "imageSource": "UPLOAD",
@@ -5470,7 +5470,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un rouge du Haut-Médoc classé Cru Bourgeois, millésime 2018, mis en bouteille au château. Idéal pour accompagner viandes rouges et grillades.",
+     "description": "Haut-Médoc classé Cru Bourgeois, millésime 2018, mis en bouteille au château. Idéal pour accompagner viandes rouges et grillades.",
      "happyHour": null,
      "id": "mdacae820c61983f888c0a98d",
      "imageSource": "UPLOAD",
@@ -5539,7 +5539,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un rouge de Saint-Estèphe millésime 2018, signé Héritiers Castéja et mis en bouteille au château. Une bouteille de Bordeaux à partager autour d'une viande grillée ou d'un repas entre amis.",
+     "description": "Saint-Estèphe millésime 2018, signé Héritiers Castéja et mis en bouteille au château. Une bouteille de Bordeaux à partager autour d'une viande grillée ou d'un repas entre amis.",
      "happyHour": null,
      "id": "m86f2a054397f5083173293e7",
      "imageSource": "UPLOAD",
@@ -5723,7 +5723,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un rouge de l'appellation Margaux signé Château Pontac-Lynch, Cru Bourgeois du Bordelais, millésime 2014. Mis en bouteille au château, idéal pour accompagner vos viandes.",
+     "description": "Margaux signé Château Pontac-Lynch, Cru Bourgeois du Bordelais, millésime 2014. Mis en bouteille au château, idéal pour accompagner vos viandes.",
      "happyHour": null,
      "id": "m161bb0f6023e4441288da8f3",
      "imageSource": "UPLOAD",
@@ -5792,7 +5792,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un vin rouge de Bordeaux du Château Pierrefitte, cuvée La Valellé, millésime 2015. Une bouteille à partager pour accompagner vos viandes et vos plats mijotés.",
+     "description": "Bordeaux, Lalande-de-Pomerol du Château Pierrefitte, cuvée La Valellé, millésime 2015. Une bouteille à partager pour accompagner vos viandes et vos plats mijotés.",
      "happyHour": null,
      "id": "m82ca90b44dadb6b1f3bbbc70",
      "imageSource": "AI_GENERATED",
@@ -5883,7 +5883,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Malbec argentin millésime 2019 signé Compagnie Bénédictine Baron Edmond de Rothschild, présenté en bouteille. Un vin rouge à servir avec vos viandes grillées.",
+     "description": "ARGENTINE, Malbec millésime 2019 signé Compagnie Bénédictine Baron Edmond de Rothschild, présenté en bouteille. Un vin rouge à servir avec vos viandes grillées.",
      "happyHour": null,
      "id": "m8928b95ef758fd27f8b36794",
      "imageSource": "UPLOAD",
@@ -5906,7 +5906,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un Montepulciano d'Abruzzo DOC, vin rouge italien des Abruzzes, à partager autour d'un repas. Une bouteille Terre degli Eremi pour accompagner vos plats.",
+     "description": "ITALIE, Un Montepulciano d'Abruzzo DOC, vin rouge italien des Abruzzes, à partager autour d'un repas. Une bouteille Terre degli Eremi pour accompagner vos plats.",
      "happyHour": null,
      "id": "m8daa5eb7be3bfed923f371ce",
      "imageSource": "AI_ENHANCED",
@@ -5929,7 +5929,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Vin rouge des Pouilles issu du cépage Primitivo, signé Vigneti del Salento. Une bouteille IGP Puglia du sud de l'Italie, à partager autour d'un repas.",
+     "description": "ITALIE, Vin rouge des Pouilles issu du cépage Primitivo, signé Vigneti del Salento. Une bouteille IGP Puglia du sud de l'Italie, à partager autour d'un repas.",
      "happyHour": null,
      "id": "m0cd9050dfba19f7b8dfe468b",
      "imageSource": "UPLOAD",
@@ -5974,7 +5974,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Nero d'Avola « Terre di Zagara », vin rouge de Sicile en DOC Sicilia. Une bouteille de cépage sicilien emblématique, à partager autour d'un repas.",
+     "description": "ITALIE, Nero d'Avola « Terre di Zagara », vin rouge de Sicile en DOC Sicilia. Une bouteille de cépage sicilien emblématique, à partager autour d'un repas.",
      "happyHour": null,
      "id": "m5e480af69d932b4db52c52fe",
      "imageSource": "UPLOAD",
@@ -5997,7 +5997,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Rouge de Vénétie élaboré selon la méthode Ripasso : une seconde macération sur les marcs d'Amarone lui donne un vin souple et corsé. Millésime 2016, signé Bottega.",
+     "description": "ITALIE, Rouge de Vénétie élaboré selon la méthode Ripasso : une seconde macération sur les marcs d'Amarone lui donne un vin souple et corsé. Millésime 2016, signé Bottega.",
      "happyHour": null,
      "id": "m8ef95f96b3b2d4ed02761832",
      "imageSource": "UPLOAD",
@@ -6020,7 +6020,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Vin rouge de Toscane IGT signé Marchesi Antinori, millésime 2023. Une bouteille italienne de caractère pour accompagner viandes grillées, pâtes et fromages.",
+     "description": "ITALIE, Vin rouge de Toscane IGT signé Marchesi Antinori, millésime 2023. Une bouteille italienne de caractère pour accompagner viandes grillées, pâtes et fromages.",
      "happyHour": null,
      "id": "m43aa87d154ee3a63eec88f8f",
      "imageSource": "UPLOAD",
@@ -6043,7 +6043,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Chianti Classico DOCG du domaine Rocca di Castagnoli, maison toscane fondée en 1730. Un rouge italien à partager autour d'un repas, servi en bouteille.",
+     "description": "ITALIE, Chianti Classico DOCG du domaine Rocca di Castagnoli, maison toscane fondée en 1730. Un rouge italien à partager autour d'un repas, servi en bouteille.",
      "happyHour": null,
      "id": "maabb81966b272108a1e69974",
      "imageSource": "UPLOAD",
@@ -6066,7 +6066,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un vin rouge sec de Crète signé Lyrarakis, assemblage Cabernet-Merlot élevé en fût de chêne. Bouteille de 75 cl, 13 % vol., à partager autour d'une viande grillée.",
+     "description": "Crète, Un vin rouge sec signé Lyrarakis, assemblage Cabernet-Merlot élevé en fût de chêne. Bouteille de 75 cl, 13 % vol., à partager autour d'une viande grillée.",
      "happyHour": null,
      "id": "mbddd6036048a492f99111215",
      "imageSource": "AI_ENHANCED",
@@ -6089,7 +6089,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Vin rouge libanais de la Vallée de la Bekaa, mis en bouteille au Château Ksara. Millésime 2018, 13 % vol., bouteille de 75 cl à partager à table.",
+     "description": "LIBAN, Vin rouge de la Vallée de la Bekaa, mis en bouteille au Château Ksara. Millésime 2018, 13 % vol., bouteille de 75 cl à partager à table.",
      "happyHour": null,
      "id": "mf4acf07ee6afdbfa83389ba2",
      "imageSource": "AI_ENHANCED",
@@ -6112,7 +6112,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Comte de M 2008, le grand vin rouge du Château Kefraya, élevé dans la vallée de la Bekaa au Liban. Un millésime mûri en bouteille, à servir pour un repas d'exception.",
+     "description": "LIBAN, Comte de M 2008, le grand vin rouge du Château Kefraya, élevé dans la vallée de la Bekaa au Liban. Un millésime mûri en bouteille, à servir pour un repas d'exception.",
      "happyHour": null,
      "id": "meacbc5b021ee5586b2ab5ccb",
      "imageSource": "UPLOAD",
@@ -6135,7 +6135,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Comte de M 2008 du Château Kefraya, grand vin rouge de la vallée de la Bekaa au Liban, servi en magnum 1,5 L. Un millésime à partager autour d'une belle table.",
+     "description": "LIBAN, Comte de M 2008 du Château Kefraya, grand vin rouge de la vallée de la Bekaa au Liban, servi en magnum 1,5 L. Un millésime à partager autour d'une belle table.",
      "happyHour": null,
      "id": "md4fd16954cb16e4d28af73d3",
      "imageSource": "UPLOAD",
@@ -6165,7 +6165,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Assemblage Sauvignon et Mauzac des Côtes du Tarn, à la robe or-vert. Un nez de pomme et une bouche fruitée, pour accompagner vos plats ou se partager à l'apéritif.",
+     "description": "Côtes du Tarn, Assemblage Sauvignon et Mauzac à la robe or-vert. Un nez de pomme et une bouche fruitée, pour accompagner vos plats ou se partager à l'apéritif.",
      "happyHour": null,
      "id": "m99944751b472f820c55760af",
      "imageSource": "AI_ENHANCED",
@@ -6175,7 +6175,7 @@
      "menuCourses": [],
      "name": "Les Petits Clément\"Sauvignon - Mauzac\"",
      "optionGroups": [],
-     "price": 23800,
+     "price": 24900,
      "tags": [
       "vin blanc",
       "Côtes du Tarn",
@@ -6302,7 +6302,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Chardonnay de Bourgogne Tonnerre signé Domaine Dampt Frères, cuvée Chevalier d'Éon millésime 2023. Un vin blanc bourguignon à servir frais, idéal avec poissons et volailles.",
+     "description": "Bourgogne, Chardonnay, signé Domaine Dampt Frères, cuvée Chevalier d'Éon. Un vin blanc bourguignon à servir frais, idéal avec poissons et volailles.",
      "happyHour": null,
      "id": "m33068130e7ea7246f9361f4e",
      "imageSource": "UPLOAD",
@@ -6325,7 +6325,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Chablis Vieilles Vignes du Domaine Dampt Frères, millésime 2019 ou 2021 selon disponibilité. Un vin blanc de Bourgogne issu de vieilles vignes, à servir frais.",
+     "description": "Chablis Vieilles Vignes du Domaine Dampt Frères, millésime selon disponibilité. Un vin blanc de Bourgogne issu de vieilles vignes, à servir frais.",
      "happyHour": null,
      "id": "m3bc167fab9f254fd52392ba2",
      "imageSource": "UPLOAD",
@@ -6484,7 +6484,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Grand Cru blanc de Bourgogne signé Domaine Marguerite Carillon, millésime 2013. Une bouteille d'exception issue de la colline de Corton, à partager lors d'un repas raffiné.",
+     "description": "Corton-Charlemagne Grand Cru, blanc de Bourgogne signé Domaine Marguerite Carillon, millésime 2013. Une bouteille d'exception issue de la colline de Corton, à partager lors d'un repas raffiné.",
      "happyHour": null,
      "id": "me040d82ea1028c615e1985a0",
      "imageSource": "UPLOAD",
@@ -6538,7 +6538,7 @@
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Meursault\"Charmes\" 1er Cru-Chateau de Meursault 2015",
+     "name": "Meursault \"Charmes\" 1er Cru-Chateau de Meursault 2015",
      "optionGroups": [],
      "price": 165000,
      "tags": [
@@ -6781,7 +6781,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Sancerre blanc 2021 du Domaine Reverdy-Ducroux, cuvée Les Caillottes. Un vin de Loire à servir frais, idéal avec poissons, fruits de mer ou fromage de chèvre.",
+     "description": "Loire, Sancerre blanc 2021 du Domaine Reverdy-Ducroux, cuvée Les Caillottes. Un vin de Loire à servir frais, idéal avec poissons, fruits de mer ou fromage de chèvre.",
      "happyHour": null,
      "id": "me59976b082bba168c1729c15",
      "imageSource": "AI_ENHANCED",
@@ -6804,7 +6804,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Pouilly-Fumé « Le Grand Plateau » de la maison Guy Saget, millésime 2021 : un vin blanc de la Loire à servir frais, en bouteille.",
+     "description": "Loire, Pouilly-Fumé « Le Grand Plateau » de la maison Guy Saget, millésime 2021 : un vin blanc de la Loire à servir frais, en bouteille.",
      "happyHour": null,
      "id": "m5844da4c0f023146b9c4c6ce",
      "imageSource": "AI_ENHANCED",
@@ -6827,7 +6827,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Cuvée « 101 Rangs » du Château de Tracy, millésime 2016 : un Pouilly-Fumé blanc de la Loire, servi en bouteille. Idéal pour accompagner poissons et fruits de mer.",
+     "description": "Loire, Cuvée « 101 Rangs » du Château de Tracy, millésime 2016 : un Pouilly-Fumé blanc de la Loire, servi en bouteille. Idéal pour accompagner poissons et fruits de mer.",
      "happyHour": null,
      "id": "m6902aa0d7e27b845e1b8110f",
      "imageSource": "UPLOAD",
@@ -6850,15 +6850,15 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un vin blanc de la gamme Les Petits Cléments, élaboré à partir du cépage Muscat Petit Grain. Une bouteille à partager, à servir bien frais.",
+     "description": "Côtes du Tarn, Un vin blanc de la gamme Les Petits Cléments, élaboré à partir du cépage Muscat Petit Grain. Légèrement moelleux, Une bouteille à partager, à servir bien frais.",
      "happyHour": null,
      "id": "m57b23515333a77e9d9982f1b",
      "imageSource": "AI_ENHANCED",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/b035cdc7-442e-4410-a2cf-13e981f3778e.webp",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/60570ed9-41df-453b-bdfe-1a62b6cb6c4e.webp",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
-     "name": "Les Petits Cléments\"Muscat Petit Grain\"",
+     "name": "Les Petits Cléments \"Muscat Petit Grain\"",
      "optionGroups": [],
      "price": 27800,
      "tags": [
@@ -6872,7 +6872,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Caprice d'Amélie de Jean Dellac, un vin blanc à la robe jaune pâle, servi en bouteille. À déguster bien frais, seul ou pour accompagner votre repas.",
+     "description": "Pays d'Oc, Moelleux, Caprice d'Amélie de Jean Dellac, un vin blanc à la robe jaune pâle, servi en bouteille. À déguster bien frais, seul ou pour accompagner votre dessert.",
      "happyHour": null,
      "id": "m9d73514c10093bda185a3164",
      "imageSource": "AI_GENERATED",
@@ -6963,7 +6963,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Tokaji vendanges tardives 2017 du domaine Kikelet (Berecz Stéphanie), vin blanc liquoreux de Hongrie en bouteille de 50 cl, idéal au dessert ou en apéritif.",
+     "description": "Hongrie, Tokaji vendanges tardives 2017 du domaine Kikelet (Berecz Stéphanie), vin blanc liquoreux de Hongrie en bouteille de 50 cl, idéal au dessert ou en apéritif.",
      "happyHour": null,
      "id": "m6e6edc7b3f3b2b48c7de1415",
      "imageSource": "AI_ENHANCED",
@@ -7032,7 +7032,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Le Chardonnay Escudo Rojo signé Baron Philippe de Rothschild, un vin blanc chilien servi bien frais, idéal pour accompagner poissons, volailles ou un moment de partage.",
+     "description": "CHILI, Le Chardonnay Escudo Rojo signé Baron Philippe de Rothschild, un vin blanc chilien servi bien frais, idéal pour accompagner poissons, volailles ou un moment de partage.",
      "happyHour": null,
      "id": "md1449f3f673acec49dac9aca",
      "imageSource": "AI_GENERATED",
@@ -7084,7 +7084,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Rosé assemblant syrah et braucol, à la robe saumonée claire. Une bouteille à partager bien fraîche, à l'apéritif ou au fil du repas.",
+     "description": "Côtes du Tarn, Rosé assemblant syrah et braucol, à la robe saumonée claire. Une bouteille à partager bien fraîche, à l'apéritif ou au fil du repas.",
      "happyHour": null,
      "id": "m475c180056b2e8aea9c33a49",
      "imageSource": "AI_ENHANCED",
@@ -7107,7 +7107,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Rosé français à la robe pâle et lumineuse, signé Jacques Boyer. Une bouteille élégante à partager bien fraîche, à l'apéritif ou au fil du repas.",
+     "description": "Pays d'Oc, rosé à la robe pâle et lumineuse, signé Jacques Boyer. Une bouteille élégante à partager bien fraîche, à l'apéritif ou au fil du repas.",
      "happyHour": null,
      "id": "m40a03e361402f89905e9b0e0",
      "imageSource": "UPLOAD",
@@ -7130,7 +7130,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Rosé du Domaine Uby, Côtes de Gascogne, issu d'un assemblage de quatre cépages. Une bouteille à partager bien fraîche, à l'apéritif ou à table.",
+     "description": "Côtes de Gascogne, Rosé du Domaine Uby, issu d'un assemblage de quatre cépages. Une bouteille à partager bien fraîche, à l'apéritif ou à table.",
      "happyHour": null,
      "id": "mbc5ef54d954d6248013f011a",
      "imageSource": "AI_GENERATED",
@@ -7153,7 +7153,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Vin gris Terre Marine, vin de pays du Var mis en bouteille à la propriété à La Londe-les-Maures. Une robe pâle et lumineuse, à servir bien frais.",
+     "description": "Var, Vin gris Terre Marine, mis en bouteille à la propriété à La Londe-les-Maures. Une robe pâle et lumineuse, à servir bien frais.",
      "happyHour": null,
      "id": "m3ca5e114420fe7c1162510ce",
      "imageSource": "AI_ENHANCED",
@@ -7163,7 +7163,7 @@
      "menuCourses": [],
      "name": "Terre Marine''Gris''",
      "optionGroups": [],
-     "price": 27800,
+     "price": 29800,
      "tags": [
       "vin rosé",
       "vin gris",
@@ -7176,7 +7176,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Rosé bio Les Fées Nature du domaine La Bastide de Levis, à la robe pâle saumonée. Une bouteille à partager bien fraîche, à l'apéritif ou au fil du repas.",
+     "description": "Comté Tolosan, Rosé bio Les Fées Nature du domaine La Bastide de Levis, à la robe pâle saumonée. Une bouteille à partager bien fraîche, à l'apéritif ou au fil du repas.",
      "happyHour": null,
      "id": "m68c7fc275d6a89905c226835",
      "imageSource": "AI_GENERATED",
@@ -7199,7 +7199,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un rosé de l'appellation Bandol, en Provence, à la robe pâle saumonée. Servi bien frais, il accompagne idéalement grillades, poissons et apéritifs entre amis.",
+     "description": "Bandol en Provence, rosé à la robe pâle saumonée. Servi bien frais, il accompagne idéalement grillades, poissons et apéritifs entre amis.",
      "happyHour": null,
      "id": "mb2276adabce4533be3b43d58",
      "imageSource": "AI_GENERATED",
@@ -7209,7 +7209,7 @@
      "menuCourses": [],
      "name": "Galets Bandol",
      "optionGroups": [],
-     "price": 39400,
+     "price": 39700,
      "tags": [
       "vin rosé",
       "Bandol",
@@ -7222,7 +7222,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Un rosé Côtes de Provence à la robe pâle et lumineuse, signé Les Vignerons de Grimaud. Idéal à servir bien frais à l'apéritif ou pour accompagner vos plats d'été.",
+     "description": "Côtes de Provence, Un rosé à la robe pâle et lumineuse, signé Les Vignerons de Grimaud. Idéal à servir bien frais à l'apéritif ou pour accompagner vos plats d'été.",
      "happyHour": null,
      "id": "mec3e09aedd628a00557fbb1c",
      "imageSource": "UPLOAD",
@@ -7245,7 +7245,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Rosé AOP Côtes de Provence de la maison Minuty, à la robe pâle saumonée. Une bouteille élégante à partager, à servir bien frais à l'apéritif ou à table.",
+     "description": "AOP Côtes de Provence, Rosé de la maison Minuty, à la robe pâle saumonée. Une bouteille élégante à partager, à servir bien frais à l'apéritif ou à table.",
      "happyHour": null,
      "id": "m9d5618f00bc243cb31f4c5d0",
      "imageSource": "AI_ENHANCED",
@@ -7336,7 +7336,7 @@
      "allergens": [
       "sulfites"
      ],
-     "description": "Rosé de Tavel « Les Mésillons », à la robe soutenue d'un rose profond. Un vin de la vallée du Rhône à servir frais, idéal pour accompagner un repas.",
+     "description": "Côtes du Rhône, Rosé de Tavel « Les Mésillons », à la robe soutenue d'un rose profond. Un vin de la vallée du Rhône à servir frais, idéal pour accompagner un repas.",
      "happyHour": null,
      "id": "m447547a022ef25dc3694dc08",
      "imageSource": "AI_GENERATED",
@@ -8354,7 +8354,7 @@
      "happyHour": null,
      "id": "mc0ac72b28f459a1b4d2050b5",
      "imageSource": "UPLOAD",
-     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/8dc35609-764d-45da-90ee-f93da05fa21f.jpg",
+     "imageUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/37ca215a-8db2-48fc-bab4-104ac48a2f16.jpg",
      "isAvailable": true,
      "isChefSuggestion": false,
      "menuCourses": [],
@@ -11137,6 +11137,7 @@
   "whatsapp": null
  },
  "currency": "XOF",
+ "hotels": [],
  "ordering": {
   "message": "Les commandes en ligne sont fermées pour le moment.",
   "open": false,
@@ -11159,7 +11160,7 @@
   "city": "Dakar",
   "coverUrl": null,
   "description": null,
-  "logoUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/a439b622-50f7-4196-abe9-b260373b432f.png",
+  "logoUrl": "https://api.orkestro.sn/v1/uploads/cmvdptxp000vxpaqmw2jwbv6q/86c338d2-5690-4235-a961-9cb1706ecdae.png",
   "name": "Le Cabanon",
   "phone": "+221338204300"
  },

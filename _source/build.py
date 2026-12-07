@@ -337,10 +337,10 @@ def page_index():
       <p>Venez vivre l'expérience Cabanon.</p>
     </div>
     <div class="fcards">
-      <a class="fcard reveal" href="carte.html"><img src="images/le-cabanon-dakar-gambas-alloco.jpg" alt="Gambas grillées et alloco" loading="lazy"><span class="lbl"><b>La carte</b><small>La mer, la terre, le Sénégal</small></span></a>
-      <a class="fcard reveal" href="bar.html" style="transition-delay:.1s"><img src="images/le-cabanon-dakar-cocktail-passion-palmiers.jpg" alt="Cocktail aux fruits de la passion sous les palmiers" loading="lazy"><span class="lbl"><b>Le bar</b><small>Cocktails et mocktails</small></span></a>
-      <a class="fcard reveal" href="vins.html" style="transition-delay:.2s"><img src="images/le-cabanon-dakar-vin-blanc-terrasse.jpg" alt="Bouteille de vin blanc en terrasse" loading="lazy"><span class="lbl"><b>Les vins</b><small>Une cave pensée pour la mer</small></span></a>
-      <a class="fcard reveal" href="evenements.html" style="transition-delay:.3s"><img src="images/le-cabanon-dakar-evenement-table-fleurs-jardin.jpg" alt="Table de réception fleurie dans le jardin du Cabanon" loading="lazy"><span class="lbl"><b>Événements</b><small>Privatiser le Cabanon</small></span></a>
+      <a class="fcard reveal" href="carte.html"><span class="ph"><img src="images/le-cabanon-dakar-gambas-alloco.jpg" alt="Gambas grillées et alloco" loading="lazy"></span><span class="lbl"><i aria-hidden="true">01</i><b>La carte</b><small>La mer, la terre, le Sénégal</small><em aria-hidden="true">→</em></span></a>
+      <a class="fcard reveal" href="bar.html" style="transition-delay:.1s"><span class="ph"><img src="images/le-cabanon-dakar-cocktail-passion-palmiers.jpg" alt="Cocktail aux fruits de la passion sous les palmiers" loading="lazy"></span><span class="lbl"><i aria-hidden="true">02</i><b>Le bar</b><small>Cocktails et mocktails</small><em aria-hidden="true">→</em></span></a>
+      <a class="fcard reveal" href="vins.html" style="transition-delay:.2s"><span class="ph"><img src="images/le-cabanon-dakar-vin-blanc-terrasse.jpg" alt="Bouteille de vin blanc en terrasse" loading="lazy"></span><span class="lbl"><i aria-hidden="true">03</i><b>Les vins</b><small>Une cave pensée pour la mer</small><em aria-hidden="true">→</em></span></a>
+      <a class="fcard reveal" href="evenements.html" style="transition-delay:.3s"><span class="ph"><img src="images/le-cabanon-dakar-evenement-table-fleurs-jardin.jpg" alt="Table de réception fleurie dans le jardin du Cabanon" loading="lazy"></span><span class="lbl"><i aria-hidden="true">04</i><b>Événements</b><small>Privatiser le Cabanon</small><em aria-hidden="true">→</em></span></a>
     </div>
   </div>
 </section>
